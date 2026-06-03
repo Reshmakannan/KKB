@@ -1,0 +1,804 @@
+/* ═══════════════════════════════════════════════════════════
+   HERO.CSS  —  Cinematic, Luxury Hero Section
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Keyframes ──────────────────────────────────────────── */
+
+@keyframes bgSlideDown {
+  from {
+    transform: translateY(-6%) scale(1.06);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0%) scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes bgZoomSettle {
+  from { transform: translateY(0%) scale(1.06); }
+  to   { transform: translateY(0%) scale(1);    }
+}
+
+@keyframes contentReveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes lineExpand {
+  from { transform: scaleX(0); opacity: 0; }
+  to   { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes sideRuleFade {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0);     }
+}
+
+@keyframes scrollPulse {
+  0%   { transform: scaleY(0); opacity: 0; transform-origin: top; }
+  50%  { transform: scaleY(1); opacity: 1; transform-origin: top; }
+  100% { transform: scaleY(0); opacity: 0; transform-origin: bottom; }
+}
+
+@keyframes titleShimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+/* ─── Hero Shell ─────────────────────────────────────────── */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 680px;
+  max-height: 1000px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ─── Background ─────────────────────────────────────────── */
+.hero__bg-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  background-size: contain;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: #1a0405;
+  transform: translateY(-6%) scale(1.06);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.hero--loaded .hero__bg {
+  animation:
+    bgSlideDown  0.9s cubic-bezier(0.22, 0.61, 0.36, 1)  0.1s forwards,
+    bgZoomSettle 1.6s cubic-bezier(0.33, 0, 0.15, 1)     1.0s forwards;
+}
+
+/* ─── Overlays ───────────────────────────────────────────── */
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero__overlay--dark {
+  background: rgba(20, 3, 4, 0.28);
+  z-index: 1;
+}
+
+.hero__overlay--vignette {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 35%,
+    rgba(10, 2, 2, 0.65) 100%
+  );
+  z-index: 2;
+}
+
+/* Gradient starts heavy from ~52% so face above is untouched */
+.hero__overlay--gradient {
+  background: linear-gradient(
+    to bottom,
+    rgba(54, 4, 5, 0.00)  0%,
+    rgba(54, 4, 5, 0.00) 48%,
+    rgba(54, 4, 5, 0.60) 62%,
+    rgba(54, 4, 5, 0.90) 78%,
+    rgba(20, 2, 3, 0.98) 100%
+  );
+  z-index: 3;
+}
+
+/* ─── Side Rules ─────────────────────────────────────────── */
+.hero__side-rule {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  opacity: 0;
+}
+
+.hero--loaded .hero__side-rule {
+  animation: sideRuleFade 0.7s ease 2.2s forwards;
+}
+
+.hero__side-rule--left  { left: clamp(18px, 3vw, 44px); }
+.hero__side-rule--right { right: clamp(18px, 3vw, 44px); }
+
+.hero__side-rule::before,
+.hero__side-rule::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(to bottom, transparent, var(--clr-gold), transparent);
+}
+
+.hero__side-text {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--clr-gold-light);
+  writing-mode: vertical-rl;
+  opacity: 0.75;
+}
+
+/* ─── Content Block ──────────────────────────────────────── */
+/* Pinned to bottom; padding-top pushes content below 55% face line */
+.hero__content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  width: 100%;
+  max-width: 900px;
+  padding: 0 clamp(1.5rem, 6vw, 5rem) 4.5rem;
+}
+
+/* ─── Ornament ───────────────────────────────────────────── */
+.hero__ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 0.8rem;
+  opacity: 0;
+}
+
+.hero--loaded .hero__ornament {
+  animation: contentReveal 0.7s ease 1.6s forwards;
+}
+
+.hero__ornament-line {
+  display: block;
+  height: 1px;
+  width: 48px;
+  background: linear-gradient(to right, transparent, var(--clr-gold));
+  transform: scaleX(0);
+  transform-origin: right;
+}
+
+.hero__ornament-line:last-child {
+  background: linear-gradient(to left, transparent, var(--clr-gold));
+  transform-origin: left;
+}
+
+.hero--loaded .hero__ornament-line {
+  animation: lineExpand 0.6s ease 1.9s forwards;
+}
+
+.hero__ornament-diamond {
+  display: block;
+  width: 6px;
+  height: 6px;
+  background: var(--clr-gold);
+  transform: rotate(45deg);
+}
+
+/* ─── Honorific ──────────────────────────────────────────── */
+.hero__honorific {
+  font-family: var(--font-body);
+  font-size: clamp(0.58rem, 1.1vw, 0.68rem);
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--clr-gold-light);
+  margin-bottom: 0.75rem;
+  opacity: 0;
+}
+
+.hero--loaded .hero__honorific {
+  animation: contentReveal 0.8s ease 1.75s forwards;
+}
+
+/* ─── Main Title — single line ───────────────────────────── */
+.hero__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  margin-bottom: 0.9rem;
+  white-space: nowrap;          /* force single line */
+  opacity: 0;
+
+  /* Gold shimmer */
+  background: linear-gradient(
+    105deg,
+    var(--clr-white)        0%,
+    var(--clr-gold-light)  30%,
+    var(--clr-white)       45%,
+    var(--clr-ivory)       60%,
+    var(--clr-gold)        78%,
+    var(--clr-white)      100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  /* fluid font: shrinks so it always fits one line */
+  font-size: clamp(1.6rem, 5.2vw, 4.2rem);
+}
+
+/* italic last name portion */
+.hero__title em {
+  font-style: italic;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero--loaded .hero__title {
+  animation: contentReveal 0.9s ease 1.9s forwards,
+             titleShimmer  4.5s linear 2.8s infinite;
+}
+
+/* ─── Roles ──────────────────────────────────────────────── */
+.hero__roles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin-bottom: 1rem;
+  opacity: 0;
+}
+
+.hero--loaded .hero__roles {
+  animation: contentReveal 0.8s ease 2.1s forwards;
+}
+
+.hero__role {
+  font-family: var(--font-body);
+  font-size: clamp(0.62rem, 1.2vw, 0.75rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--clr-gold-light);
+}
+
+.hero__role-sep {
+  color: var(--clr-gold);
+  opacity: 0.55;
+  font-size: 0.9rem;
+}
+
+/* ─── Gold Divider ───────────────────────────────────────── */
+.hero__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+  opacity: 0;
+}
+
+.hero--loaded .hero__divider {
+  animation: contentReveal 0.7s ease 2.25s forwards;
+}
+
+.hero__divider-line {
+  display: block;
+  width: 64px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--clr-gold-dark));
+}
+
+.hero__divider-line:last-child {
+  background: linear-gradient(to left, transparent, var(--clr-gold-dark));
+}
+
+.hero__divider-icon {
+  font-size: 0.55rem;
+  color: var(--clr-gold);
+}
+
+/* ─── Description — 2 lines ──────────────────────────────── */
+.hero__description {
+  font-family: var(--font-body);
+  font-size: clamp(0.78rem, 1.4vw, 0.88rem);
+  font-weight: 300;
+  line-height: 1.75;
+  color: rgba(255, 248, 230, 0.68);
+  max-width: 480px;
+  margin: 0 auto 1.8rem;
+
+  /* clamp to exactly 2 lines */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  opacity: 0;
+}
+
+.hero--loaded .hero__description {
+  animation: contentReveal 0.9s ease 2.4s forwards;
+}
+
+/* ─── CTA Button ─────────────────────────────────────────── */
+.hero__cta-wrap {
+  opacity: 0;
+}
+
+.hero--loaded .hero__cta-wrap {
+  animation: contentReveal 0.8s ease 2.6s forwards;
+}
+
+.hero__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.68rem 1.9rem;
+  border: 1px solid rgba(244, 199, 100, 0.45);
+  color: var(--clr-gold-light);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.35s ease, border-color 0.35s ease;
+  cursor: pointer;
+}
+
+.hero__cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    rgba(244, 199, 100, 0.08),
+    rgba(244, 199, 100, 0.18)
+  );
+  transform: translateX(-105%);
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero__cta:hover::before  { transform: translateX(0); }
+.hero__cta:hover {
+  color: var(--clr-gold);
+  border-color: rgba(244, 199, 100, 0.75);
+}
+
+.hero__cta-arrow {
+  width: 15px;
+  height: 15px;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.hero__cta:hover .hero__cta-arrow { transform: translateX(4px); }
+
+/* ─── Scroll Indicator ───────────────────────────────────── */
+.hero__scroll {
+  position: absolute;
+  bottom: 1.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+}
+
+.hero--loaded .hero__scroll {
+  animation: contentReveal 0.7s ease 2.9s forwards;
+}
+
+.hero__scroll-label {
+  font-family: var(--font-body);
+  font-size: 0.56rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--clr-gold-light);
+  opacity: 0.5;
+}
+
+.hero__scroll-bar {
+  display: block;
+  width: 1px;
+  height: 34px;
+  background: linear-gradient(to bottom, var(--clr-gold), transparent);
+  animation: scrollPulse 2s ease-in-out 3.2s infinite;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   1024px Responsive Optimization
+   ═══════════════════════════════════════════════════════════ */
+
+@media (max-width: 1024px) {
+
+  .hero {
+    min-height: 720px;
+  }
+
+  .hero__bg {
+    background-size: cover;
+    background-position: center top;
+  }
+
+  /* Side rules smaller */
+  .hero__side-rule--left {
+    left: 18px;
+  }
+
+  .hero__side-rule--right {
+    right: 18px;
+  }
+
+  .hero__side-rule::before,
+  .hero__side-rule::after {
+    height: 60px;
+  }
+
+  .hero__side-text {
+    font-size: 0.52rem;
+    letter-spacing: 0.22em;
+  }
+
+  /* Content positioning */
+  .hero__content {
+    max-width: 760px;
+    padding: 0 2.5rem 4rem;
+  }
+
+  .hero__ornament {
+    margin-bottom: 0.7rem;
+  }
+
+  .hero__ornament-line {
+    width: 40px;
+  }
+
+  .hero__honorific {
+    font-size: 0.62rem;
+    margin-bottom: 0.65rem;
+  }
+
+  /* Title remains single line */
+  .hero__title {
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    line-height: 1;
+    margin-bottom: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .hero__roles {
+    gap: 0.3rem 0.75rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero__role {
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+  }
+
+  .hero__divider {
+    margin-bottom: 0.9rem;
+  }
+
+  .hero__divider-line {
+    width: 52px;
+  }
+
+  .hero__description {
+    max-width: 430px;
+    font-size: 0.8rem;
+    line-height: 1.7;
+    margin-bottom: 1.6rem;
+  }
+
+  .hero__cta {
+    padding: 0.72rem 1.7rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+  }
+
+  .hero__scroll {
+    bottom: 1.4rem;
+  }
+
+  .hero__scroll-label {
+    font-size: 0.52rem;
+  }
+
+  .hero__scroll-bar {
+    height: 28px;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   768px Responsive Optimization (Tablets)
+   ═══════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+
+  .hero {
+    min-height: 680px;
+    height: 100vh;
+    align-items: flex-end;
+  }
+
+  .hero__bg {
+    background-size: cover;
+    background-position: center top;
+  }
+
+  /* Hide decorative side rules */
+  .hero__side-rule {
+    display: none;
+  }
+
+  /* Content */
+  .hero__content {
+    max-width: 100%;
+    padding: 0 2rem 3.5rem;
+  }
+
+  /* Ornament */
+  .hero__ornament {
+    gap: 10px;
+    margin-bottom: 0.7rem;
+  }
+
+  .hero__ornament-line {
+    width: 34px;
+  }
+
+  .hero__ornament-diamond {
+    width: 5px;
+    height: 5px;
+  }
+
+  /* Honorific */
+  .hero__honorific {
+    font-size: 0.56rem;
+    letter-spacing: 0.28em;
+    margin-bottom: 0.7rem;
+  }
+
+  /* Main Title */
+  .hero__title {
+    font-size: clamp(2rem, 7vw, 3rem);
+    line-height: 1.05;
+    white-space: nowrap;
+    margin-bottom: 0.8rem;
+  }
+
+  /* Roles */
+  .hero__roles {
+    gap: 0.25rem 0.6rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero__role {
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+  }
+
+  .hero__role-sep {
+    font-size: 0.7rem;
+  }
+
+  /* Divider */
+  .hero__divider {
+    gap: 8px;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero__divider-line {
+    width: 42px;
+  }
+
+  .hero__divider-icon {
+    font-size: 0.48rem;
+  }
+
+  /* Description */
+  .hero__description {
+    max-width: 400px;
+    font-size: 0.78rem;
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+    -webkit-line-clamp: 2;
+  }
+
+  /* CTA */
+  .hero__cta {
+    padding: 0.72rem 1.6rem;
+    font-size: 0.64rem;
+    letter-spacing: 0.18em;
+    gap: 8px;
+  }
+
+  .hero__cta-arrow {
+    width: 13px;
+    height: 13px;
+  }
+
+  /* Scroll */
+  .hero__scroll {
+    bottom: 1.2rem;
+  }
+
+  .hero__scroll-label {
+    font-size: 0.5rem;
+    letter-spacing: 0.25em;
+  }
+
+  .hero__scroll-bar {
+    height: 24px;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   425px Responsive Optimization (Large Mobile)
+   ═══════════════════════════════════════════════════════════ */
+
+@media (max-width: 425px) {
+
+  .hero {
+    min-height: 100vh;
+    height: 100vh;
+    max-height: none;
+    align-items: flex-end;
+  }
+
+  .hero__bg {
+    background-size: cover;
+    background-position: center top;
+    transform: scale(1.02);
+  }
+
+  /* Hide side decorations */
+  .hero__side-rule {
+    display: none;
+  }
+
+  /* Content */
+  .hero__content {
+    max-width: 100%;
+    padding: 0 1.25rem 3rem;
+  }
+
+  /* Ornament */
+  .hero__ornament {
+    gap: 8px;
+    margin-bottom: 0.55rem;
+  }
+
+  .hero__ornament-line {
+    width: 26px;
+  }
+
+  .hero__ornament-diamond {
+    width: 4px;
+    height: 4px;
+  }
+
+  /* Honorific */
+  .hero__honorific {
+    font-size: 0.48rem;
+    letter-spacing: 0.22em;
+    margin-bottom: 0.6rem;
+  }
+
+  /* Title */
+  .hero__title {
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    line-height: 1.08;
+    white-space: normal;
+    margin-bottom: 0.75rem;
+    text-align: center;
+  }
+
+  /* Roles */
+  .hero__roles {
+    gap: 0.2rem 0.45rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero__role {
+    font-size: 0.54rem;
+    letter-spacing: 0.12em;
+  }
+
+  .hero__role-sep {
+    font-size: 0.6rem;
+  }
+
+  /* Divider */
+  .hero__divider {
+    gap: 6px;
+    margin-bottom: 0.85rem;
+  }
+
+  .hero__divider-line {
+    width: 30px;
+  }
+
+  .hero__divider-icon {
+    font-size: 0.42rem;
+  }
+
+  /* Description */
+  .hero__description {
+    max-width: 320px;
+    font-size: 0.72rem;
+    line-height: 1.6;
+    margin-bottom: 1.3rem;
+    -webkit-line-clamp: 2;
+  }
+
+  /* CTA */
+  .hero__cta {
+    padding: 0.7rem 1.35rem;
+    font-size: 0.58rem;
+    letter-spacing: 0.16em;
+    gap: 7px;
+  }
+
+  .hero__cta-arrow {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* Scroll Indicator */
+  .hero__scroll {
+    bottom: 0.9rem;
+  }
+
+  .hero__scroll-label {
+    font-size: 0.46rem;
+    letter-spacing: 0.22em;
+  }
+
+  .hero__scroll-bar {
+    height: 20px;
+  }
+}

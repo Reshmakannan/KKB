@@ -1,0 +1,347 @@
+/* ═══════════════════════════════════════════════════════════
+   Products & Industries — Full-Viewport Slider Section
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Section: exactly one viewport tall ─────────────────── */
+.pi-section {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  min-height: 300px;
+  overflow: hidden;
+  background: var(--clr-crimson-deep);
+}
+
+/* ─── Slides container ───────────────────────────────────── */
+.pi-slides {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ─── Individual slide ───────────────────────────────────── */
+.pi-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transform: scale(1.04);
+  transition:
+    opacity 0.9s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+.pi-slide.active {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+}
+
+.pi-slide.exit-left {
+  opacity: 0;
+  transform: scale(0.97) translateX(-3%);
+}
+
+.pi-slide.exit-right {
+  opacity: 0;
+  transform: scale(0.97) translateX(3%);
+}
+
+/* ─── Background image ───────────────────────────────────── */
+.pi-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  /* Ken Burns subtle zoom per slide */
+  animation: kenBurns 12s ease-in-out infinite alternate;
+}
+
+@keyframes kenBurns {
+  from { transform: scale(1);     }
+  to   { transform: scale(1.06);  }
+}
+
+/* ─── Overlay gradient — dark at bottom for legibility ────── */
+.pi-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(54, 4, 5, 0.25) 0%,
+      rgba(54, 4, 5, 0.15) 30%,
+      rgba(54, 4, 5, 0.55) 65%,
+      rgba(54, 4, 5, 0.88) 100%
+    );
+}
+
+/* Crimson vignette edges */
+.pi-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(54,4,5,0.45) 100%);
+}
+
+/* ─── Content layer ──────────────────────────────────────── */
+.pi-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 7vw 7vh;
+  z-index: 3;
+}
+
+/* Slide number badge */
+.pi-slide-num {
+  position: absolute;
+  top: 2rem;
+  right: 7vw;
+  font-family: var(--font-display);
+  font-size: 5rem;
+  font-weight: 700;
+  color: rgba(244, 199, 100, 0.12);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Section eyebrow — shown in active slide only */
+.pi-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+  margin-bottom: 1rem;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s ease 0.1s, transform 0.6s ease 0.1s;
+}
+.pi-section-label::before {
+  content: '';
+  width: 28px; height: 1px;
+  background: var(--clr-gold);
+  opacity: 0.7;
+}
+
+.pi-slide.active .pi-section-label {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Emoji badge */
+.pi-emoji {
+  font-size: 1.6rem;
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s ease 0.15s, transform 0.6s ease 0.15s;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+}
+.pi-slide.active .pi-emoji {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Main heading */
+.pi-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+  font-weight: 700;
+  color: var(--clr-white);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s ease 0.2s, transform 0.65s cubic-bezier(0.34,1.2,0.64,1) 0.2s;
+  max-width: 680px;
+}
+.pi-slide.active .pi-heading {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Gold italic accent on heading */
+.pi-heading em {
+  color: var(--clr-gold);
+  font-style: italic;
+}
+
+/* Tagline */
+.pi-tagline {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clr-gold-light);
+  margin-bottom: 1rem;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease 0.28s, transform 0.6s ease 0.28s;
+}
+.pi-slide.active .pi-tagline {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Gold divider */
+.pi-divider {
+  width: 48px;
+  height: 1.5px;
+  background: linear-gradient(to right, var(--clr-gold), transparent);
+  margin-bottom: 1rem;
+  opacity: 0;
+  transition: opacity 0.5s ease 0.35s;
+}
+.pi-slide.active .pi-divider {
+  opacity: 1;
+}
+
+/* Body text */
+.pi-body {
+  font-family: var(--font-body);
+  font-size: clamp(0.82rem, 1.2vw, 0.95rem);
+  font-weight: 300;
+  color: rgba(255, 248, 230, 0.82);
+  line-height: 1.8;
+  max-width: 560px;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.65s ease 0.38s, transform 0.65s ease 0.38s;
+}
+.pi-slide.active .pi-body {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Header strip (fixed top of section) ────────────────── */
+.pi-header-strip {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  z-index: 10;
+  padding: 2rem 7vw;
+  display: flex;
+  flex-direction: column;
+  pointer-events: none;
+}
+
+.pi-title {
+  font-family: var(--font-display);
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+  font-weight: 600;
+  color: var(--clr-gold);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.9;
+  margin-bottom: 0.2rem;
+}
+
+.pi-subtitle {
+  font-family: var(--font-body);
+  font-size: clamp(0.72rem, 1vw, 0.82rem);
+  font-weight: 300;
+  color: rgba(255, 248, 230, 0.65);
+  max-width: 540px;
+  line-height: 1.6;
+}
+
+/* ─── Navigation arrows ──────────────────────────────────── */
+.pi-nav {
+  position: absolute;
+  bottom: 7vh;
+  right: 7vw;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.pi-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 248, 230, 0.08);
+  border: 1.5px solid rgba(244, 199, 100, 0.35);
+  color: var(--clr-gold-light);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.28s ease, border-color 0.28s ease, transform 0.22s ease;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.pi-btn:hover {
+  background: rgba(244, 199, 100, 0.18);
+  border-color: rgba(244, 199, 100, 0.75);
+  transform: scale(1.08);
+  color: var(--clr-gold);
+}
+
+.pi-btn:active { transform: scale(0.96); }
+
+.pi-btn svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ─── Dot indicators ─────────────────────────────────────── */
+/*  */
+
+/* Progress bar */
+.pi-progress {
+  position: absolute;
+  bottom: 0; left: 0;
+  height: 2px;
+  background: linear-gradient(to right, var(--clr-gold-dark), var(--clr-gold));
+  z-index: 10;
+  transition: width 0.15s linear;
+  box-shadow: 0 0 8px rgba(244, 199, 100, 0.4);
+}
+
+/* ─── Slide counter ────────────────────────────────────────
+.pi-counter {
+  position: absolute;
+  bottom: calc(7vh + 10px);
+  left: calc(7vw + 120px);
+  z-index: 10;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  color: rgba(244, 199, 100, 0.55);
+  letter-spacing: 0.1em;
+}
+
+.pi-counter span { color: var(--clr-gold); font-weight: 600; } */
+
+/* ─── Responsive ─────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .pi-content { padding: 0 6vw 10vh; }
+  .pi-header-strip { padding: 1.5rem 6vw; }
+  .pi-nav { bottom: 4vh; right: 6vw; }
+  .pi-dots { bottom: calc(4vh + 10px); left: 6vw; }
+  .pi-counter { left: calc(6vw + 110px); bottom: calc(4vh + 9px); }
+  .pi-subtitle { display: none; }
+}

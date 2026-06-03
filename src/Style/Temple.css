@@ -1,0 +1,473 @@
+/* ============================================================
+   Temple.css  –  Temple & Heritage Preservation Section
+   Uses App.css variables:
+     --clr-crimson, --clr-crimson-deep, --clr-gold,
+     --clr-gold-light, --clr-gold-dark, --clr-ivory,
+     --clr-ivory-dark, --clr-white, --clr-ink, --clr-ink-muted,
+     --font-display, --font-body
+   ============================================================ */
+
+/* ── Section Wrapper ────────────────────────────────────────── */
+.temple-section {
+  padding: 6rem 2rem 5rem;
+  background: linear-gradient(
+    160deg,
+    var(--clr-ivory) 0%,
+    var(--clr-ivory-dark) 50%,
+    var(--clr-ivory) 100%
+  );
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle background pattern */
+.temple-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(107, 12, 14, 0.04) 0%, transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(244, 199, 100, 0.08) 0%, transparent 45%);
+  pointer-events: none;
+}
+
+/* ── Section Header ─────────────────────────────────────────── */
+.temple-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 4rem;
+  position: relative;
+}
+
+.temple-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--clr-gold-dark);
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, var(--clr-gold-dark), var(--clr-crimson));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.temple-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--clr-crimson-deep);
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.temple-subtitle {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--clr-ink-muted);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+/* gold ornamental divider */
+.temple-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.temple-divider span:first-child,
+.temple-divider span:last-child {
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--clr-gold-dark));
+}
+
+.temple-divider span:last-child {
+  background: linear-gradient(90deg, var(--clr-gold-dark), transparent);
+}
+
+.temple-divider-diamond {
+  display: block !important;
+  width: 8px !important;
+  height: 8px !important;
+  background: var(--clr-gold-dark) !important;
+  transform: rotate(45deg);
+}
+
+/* ── Temple Cards Grid ──────────────────────────────────────── */
+.temple-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  max-width: 1100px;
+  margin: 0 auto 4rem;
+  border: 2px solid var(--clr-gold-dark);
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(54, 4, 5, 0.15);
+}
+
+/* ── Individual Card ────────────────────────────────────────── */
+.temple-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 300px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.temple-card:hover {
+  z-index: 2;
+  transform: scale(1.01);
+}
+
+/* border between cards */
+.temple-card:nth-child(1),
+.temple-card:nth-child(2) {
+  border-bottom: 2px solid var(--clr-gold-dark);
+}
+
+.temple-card:nth-child(1) {
+  border-right: 1px solid var(--clr-gold-dark);
+}
+
+.temple-card:nth-child(2) {
+  border-left: 1px solid var(--clr-gold-dark);
+}
+
+.temple-card:nth-child(3) {
+  border-right: 1px solid var(--clr-gold-dark);
+}
+
+.temple-card:nth-child(4) {
+  border-left: 1px solid var(--clr-gold-dark);
+}
+
+/* ── EVEN card: image LEFT (black bg), info RIGHT (gold bg) ── */
+.card-even .temple-card__image-cell {
+  background: #111111;
+  order: 1;
+}
+
+.card-even .temple-card__info-cell {
+  background: var(--clr-gold);
+  order: 2;
+}
+
+/* ── ODD card: info LEFT (gold bg), image RIGHT (black bg) ── */
+.card-odd .temple-card__image-cell {
+  background: #111111;
+  order: 2;
+}
+
+.card-odd .temple-card__info-cell {
+  background: var(--clr-gold);
+  order: 1;
+}
+
+/* ── Image Cell ─────────────────────────────────────────────── */
+.temple-card__image-cell {
+  position: relative;
+  overflow: hidden;
+  min-height: 260px;
+}
+
+.temple-card__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.5s ease;
+  /* Photo bleeds beyond the cell edges to mimic the reference */
+  transform: scale(1.05);
+  transform-origin: center;
+}
+
+.temple-card:hover .temple-card__photo {
+  transform: scale(1.12);
+}
+
+/* placeholder when no image provided */
+.temple-card__photo-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  position: relative;
+}
+
+.placeholder-initials {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 600;
+  color: var(--clr-gold);
+  opacity: 0.7;
+  letter-spacing: 0.05em;
+  z-index: 2;
+  position: relative;
+}
+
+.placeholder-ornament {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 1px solid rgba(244, 199, 100, 0.2);
+  border-radius: 50%;
+}
+
+/* card number badge */
+.temple-card__number {
+  position: absolute;
+  bottom: 12px;
+  right: 14px;
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: rgba(244, 199, 100, 0.18);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  z-index: 2;
+}
+
+/* ── Info Cell ──────────────────────────────────────────────── */
+.temple-card__info-cell {
+  padding: 2rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.7rem;
+  position: relative;
+}
+
+.temple-card__tag {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--clr-crimson-deep);
+  opacity: 0.75;
+}
+
+.temple-card__name {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  font-weight: 700;
+  color: var(--clr-crimson-deep);
+  line-height: 1.25;
+}
+
+.temple-card__desc {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--clr-crimson-deep);
+  line-height: 1.75;
+  opacity: 0.85;
+}
+
+/* social icons row (decorative dots, matching reference) */
+.temple-card__social {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--clr-gold);
+  border-radius: 4px;
+  font-size: 0.5rem;
+  color: var(--clr-gold);
+  opacity: 0.6;
+  transition: opacity var(--transition), background var(--transition);
+  cursor: default;
+}
+
+.temple-card__info-cell:hover .social-icon {
+  opacity: 1;
+  background: rgba(54, 4, 5, 0.08);
+}
+
+/* ── Religious Trust Activities Container ───────────────────── */
+.trust-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--clr-crimson-deep);
+  border: 2px solid var(--clr-gold-dark);
+  padding: 3rem 3rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 16px 50px rgba(54, 4, 5, 0.25);
+}
+
+/* ornamental corners */
+.trust-container::before,
+.trust-container::after {
+  content: '✦';
+  position: absolute;
+  font-size: 1.2rem;
+  color: var(--clr-gold);
+  opacity: 0.35;
+}
+
+.trust-container::before { top: 14px; left: 18px; }
+.trust-container::after  { bottom: 14px; right: 18px; }
+
+.trust-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.trust-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+  opacity: 0.7;
+  margin-bottom: 0.5rem;
+}
+
+.trust-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  font-weight: 700;
+  color: var(--clr-gold-light);
+  letter-spacing: 0.01em;
+}
+
+/* Trust cards row */
+.trust-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.trust-card {
+  padding: 1.5rem 2rem;
+  position: relative;
+  border-left: 1px solid rgba(244, 199, 100, 0.15);
+  transition: background var(--transition);
+}
+
+.trust-card:first-child {
+  border-left: none;
+}
+
+.trust-card:hover {
+  background: rgba(244, 199, 100, 0.04);
+}
+
+/* gold accent line at top of each trust card */
+.trust-card__line {
+  position: absolute;
+  top: 0;
+  left: 2rem;
+  right: 2rem;
+  height: 2px;
+  background: linear-gradient(90deg, var(--clr-gold-dark), transparent);
+  opacity: 0.5;
+}
+
+.trust-card__icon {
+  font-size: 1.6rem;
+  margin-bottom: 0.8rem;
+  color: var(--clr-gold-light); 
+  display: block;
+  filter: drop-shadow(0 2px 6px rgba(244, 199, 100, 0.3));
+}
+
+.trust-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.trust-card__title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--clr-gold-light);
+  line-height: 1.3;
+}
+
+.trust-card__detail {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: rgba(249, 219, 150, 0.75);
+  line-height: 1.75;
+}
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .temple-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .temple-card:nth-child(1),
+  .temple-card:nth-child(2),
+  .temple-card:nth-child(3) {
+    border-bottom: 2px solid var(--clr-gold-dark);
+    border-right: none;
+    border-left: none;
+  }
+
+  .trust-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-card {
+    border-left: none;
+    border-top: 1px solid rgba(244, 199, 100, 0.15);
+    padding: 1.5rem 1rem;
+  }
+
+  .trust-card:first-child {
+    border-top: none;
+  }
+
+  .trust-container {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .temple-card {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .card-even .temple-card__image-cell,
+  .card-odd .temple-card__image-cell {
+    order: 1;
+    min-height: 200px;
+  }
+
+  .card-even .temple-card__info-cell,
+  .card-odd .temple-card__info-cell {
+    order: 2;
+  }
+
+  .temple-section {
+    padding: 4rem 1rem 3rem;
+  }
+}

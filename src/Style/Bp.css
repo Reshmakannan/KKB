@@ -1,0 +1,269 @@
+/* ═══════════════════════════════════════════════════════════
+   BPortfolio.css  —  Business Portfolio Section
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Keyframes ────────────────────────────────────────────── */
+@keyframes bp-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(42px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bp-line-grow {
+  from { width: 0; }
+  to   { width: 48px; }
+}
+
+@keyframes bp-bar-reveal {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+/* ── Section ──────────────────────────────────────────────── */
+.bp-section {
+  background-color: var(--clr-ivory);
+  padding: 3.5rem 2rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative vertical rule — left edge accent */
+.bp-deco-line {
+  position: absolute;
+  left: 0;
+  top: 10%;
+  bottom: 10%;
+  width: 3px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--clr-crimson) 30%,
+    var(--clr-gold) 70%,
+    transparent
+  );
+  opacity: 0.25;
+  border-radius: 2px;
+}
+
+.bp-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* ── Header ───────────────────────────────────────────────── */
+.bp-header {
+  margin-bottom: 2.5rem;
+  max-width: 600px;
+}
+
+.bp-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--clr-crimson);
+  margin-bottom: 0.45rem;
+}
+
+.bp-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  font-weight: 700;
+  color: var(--clr-ink);
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  margin-bottom: 0.7rem;
+}
+
+.bp-subhead {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  color: var(--clr-ink-light);
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+/* ── Grid ─────────────────────────────────────────────────── */
+.bp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+/* ── Card ─────────────────────────────────────────────────── */
+.bp-card {
+  background: var(--clr-white);
+  border: 1px solid var(--clr-border);
+  border-radius: 6px;
+  padding: 1.6rem 1.5rem 1.4rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 2px 16px var(--clr-shadow);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+  /* scroll-reveal: start hidden */
+  opacity: 0;
+  transform: translateY(44px);
+}
+
+/* Triggered by IntersectionObserver */
+.bp-card--visible {
+  animation: bp-fade-up 0.55s cubic-bezier(0.22, 0.9, 0.36, 1) var(--bp-delay, 0s) both;
+}
+
+.bp-card:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+/* Coloured bottom bar — accent stripe */
+.bp-card-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--bp-accent);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 0.35s cubic-bezier(0.22, 0.9, 0.36, 1);
+}
+
+.bp-card:hover .bp-card-bar,
+.bp-card--visible .bp-card-bar {
+  animation: bp-bar-reveal 0.5s cubic-bezier(0.22, 0.9, 0.36, 1) calc(var(--bp-delay, 0s) + 0.3s) both;
+}
+
+/* ── Card Top ─────────────────────────────────────────────── */
+.bp-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bp-num {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--clr-ivory-dark, #e8e4de);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  user-select: none;
+}
+
+.bp-tag {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bp-accent);
+  background: color-mix(in srgb, var(--bp-accent) 10%, transparent);
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+  border: 1px solid color-mix(in srgb, var(--bp-accent) 25%, transparent);
+}
+
+/* ── Card Body ────────────────────────────────────────────── */
+.bp-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.bp-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--clr-ink);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.bp-tagline {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--bp-accent);
+  letter-spacing: 0.01em;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+.bp-desc {
+  font-family: var(--font-body);
+  font-size: 0.79rem;
+  font-weight: 300;
+  color: #5a5a5a;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ── Points List ──────────────────────────────────────────── */
+.bp-points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--clr-border);
+}
+
+.bp-point {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.bp-point-label {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bp-accent);
+}
+
+.bp-point-value {
+  font-family: var(--font-body);
+  font-size: 0.77rem;
+  font-weight: 300;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .bp-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bp-grid .bp-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 580px) {
+  .bp-section {
+    padding: 2.5rem 1rem 3rem;
+  }
+
+  .bp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bp-grid .bp-card:last-child {
+    grid-column: auto;
+  }
+}

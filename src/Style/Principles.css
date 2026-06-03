@@ -1,0 +1,369 @@
+/* ═══════════════════════════════════════════════════════════
+   Principles.css  —  A Vision for the People
+   Uses App.css variables: --clr-*, --font-*, --transition
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Section Wrapper ───────────────────────────────────────── */
+.principles-section {
+  position: relative;
+  padding: 7rem 2rem 6rem;
+  background: linear-gradient(
+    160deg,
+    var(--clr-ivory) 0%,
+    #fff4d6 100%
+  );
+  overflow: hidden;
+}
+
+/* ── Soft ambient circles ──────────────────────────────────── */
+.principles-bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.principles-bg-circle--1 {
+  width: 520px;
+  height: 520px;
+  top: -180px;
+  left: -180px;
+  background: radial-gradient(
+    circle,
+    rgba(244, 199, 100, 0.12) 0%,
+    transparent 70%
+  );
+}
+.principles-bg-circle--2 {
+  width: 400px;
+  height: 400px;
+  bottom: -120px;
+  right: -100px;
+  background: radial-gradient(
+    circle,
+    rgba(107, 12, 14, 0.07) 0%,
+    transparent 70%
+  );
+}
+
+/* ── Large background ornament ─────────────────────────────── */
+.principles-bg-ornament {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 28rem;
+  color: rgba(244, 199, 100, 0.045);
+  pointer-events: none;
+  font-family: var(--font-display);
+  user-select: none;
+  line-height: 1;
+}
+
+/* ── Inner container ───────────────────────────────────────── */
+.principles-inner {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Header Block
+   ═══════════════════════════════════════════════════════════ */
+.principles-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+/* Eyebrow / sub-label */
+.principles-eyebrow {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.72rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--clr-gold-dark);
+
+  /* animation state */
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease 0.1s, transform 0.7s ease 0.1s;
+}
+.principles-eyebrow.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Divider */
+.principles-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease 0.2s, transform 0.7s ease 0.2s;
+}
+.principles-divider.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+.divider-line {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--clr-gold-dark),
+    transparent
+  );
+}
+.divider-gem {
+  font-size: 0.6rem;
+  color: var(--clr-gold-dark);
+  animation: gem-pulse 3s ease-in-out infinite;
+}
+@keyframes gem-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+/* Main title */
+.principles-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-weight: 600;
+  color: var(--clr-crimson-deep);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s;
+}
+.principles-title.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+.principles-title em {
+  font-style: italic;
+  color: var(--clr-crimson);
+}
+
+/* Tagline */
+.principles-tagline {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.95rem;
+  color: var(--clr-ink-light);
+  letter-spacing: 0.04em;
+  max-width: 420px;
+
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease 0.5s, transform 0.7s ease 0.5s;
+}
+/* Tagline piggybacks on title's in-view (same parent triggers) */
+.principles-title.in-view ~ .principles-tagline,
+.principles-header:has(.principles-title.in-view) .principles-tagline {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Fallback: animate with a sibling trick via JS class on section */
+.principles-section.in-view .principles-tagline {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Shapes Row
+   ═══════════════════════════════════════════════════════════ */
+.principles-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+/* ── Single Principle shape ─────────────────────────────────── */
+.principle-shape {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  flex: 1 1 0;
+  max-width: 190px;
+
+  /* Slide-in animation: alternates left / right */
+  opacity: 0;
+  transform: translateX(calc(var(--slide-dir, 1) * 60px));
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--i) * 0.12s + 0.2s),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--i) * 0.12s + 0.2s);
+}
+
+/* Alternate slide direction per item */
+.principle-shape:nth-child(odd)  { --slide-dir: -1; }
+.principle-shape:nth-child(even) { --slide-dir:  1; }
+
+.principle-shape.in-view {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ── Hexagon container ─────────────────────────────────────── */
+.shape-hex {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  /* CSS hexagon via clip-path */
+  clip-path: polygon(
+    50% 0%,
+    93% 25%,
+    93% 75%,
+    50% 100%,
+    7% 75%,
+    7% 25%
+  );
+  background: linear-gradient(
+    145deg,
+    var(--clr-gold-light) 0%,
+    var(--clr-gold) 50%,
+    var(--clr-gold-dark) 100%
+  );
+  transition: transform var(--transition), filter var(--transition);
+}
+
+.principle-shape:hover .shape-hex {
+  transform: translateY(-6px) scale(1.06);
+  filter: drop-shadow(0 10px 22px rgba(201, 148, 42, 0.45));
+}
+
+/* Inner hex — creates the double-border illusion */
+.shape-hex-inner {
+  position: absolute;
+  inset: 4px;
+  clip-path: polygon(
+    50% 0%,
+    93% 25%,
+    93% 75%,
+    50% 100%,
+    7% 75%,
+    7% 25%
+  );
+  background: linear-gradient(
+    160deg,
+    var(--clr-ivory) 0%,
+    #fafafa 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Icon inside hex */
+.shape-icon {
+  font-size: 1.9rem;
+  color: var(--clr-crimson);
+  line-height: 1;
+  display: block;
+  animation: float-icon 4s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 0.5s);
+  transform-origin: center;
+}
+@keyframes float-icon {
+  0%, 100% { transform: translateY(0)   scale(1);    }
+  50%       { transform: translateY(-4px) scale(1.08); }
+}
+
+/* ── Connector dot below hex ───────────────────────────────── */
+.shape-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--clr-gold-dark);
+  flex-shrink: 0;
+  opacity: 0.7;
+}
+
+/* ── Text block ────────────────────────────────────────────── */
+.shape-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  text-align: center;
+}
+
+.shape-label {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--clr-crimson-deep);
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  transition: color var(--transition);
+}
+.principle-shape:hover .shape-label {
+  color: var(--clr-crimson);
+}
+
+.shape-sub {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 300;
+  color: var(--clr-ink-light);
+  letter-spacing: 0.03em;
+  line-height: 1.45;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Footer Flourish
+   ═══════════════════════════════════════════════════════════ */
+.principles-footer-ornament {
+  font-size: 0.55rem;
+  color: var(--clr-gold-dark);
+  letter-spacing: 0.5em;
+  opacity: 0.6;
+  user-select: none;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Responsive
+   ═══════════════════════════════════════════════════════════ */
+@media (max-width: 860px) {
+  .principles-row {
+    gap: 1.2rem;
+  }
+  .shape-hex {
+    width: 88px;
+    height: 88px;
+  }
+  .shape-label {
+    font-size: 0.88rem;
+  }
+  .shape-sub {
+    display: none;
+  }
+}
+
+@media (max-width: 580px) {
+  .principles-row {
+    flex-wrap: wrap;
+    gap: 2rem 1.5rem;
+    justify-content: center;
+  }
+  .principle-shape {
+    max-width: 140px;
+    flex: 0 0 calc(33% - 1rem);
+  }
+  .shape-sub { display: none; }
+}

@@ -1,38 +1,94 @@
+/* ─── Google Fonts ───────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap');
+
+/* ─── Global CSS Variables ───────────────────────────────── */
+:root {
+  /* ── Brand Palette ── */
+  --clr-crimson:        #6B0C0E;
+  --clr-crimson-deep:   #360405;
+  --clr-gold:           #F4C764;
+  --clr-gold-light:     #F9DB96;
+  --clr-gold-dark:      #C9942A;
+  --clr-ivory:          #FFF8E6;
+  --clr-ivory-dark:     #F5EDCF;
+  --clr-white:          #FFFFFF;
+
+  /* ── Semantic Aliases ── */
+  --clr-cream:          #FFF8E6;
+  --clr-cream-dark:     #F5EDCF;
+  --clr-ink:            #360405;
+  --clr-ink-muted:      #6B0C0E;
+  --clr-ink-light:      #9A3A3C;
+  --clr-border:         rgba(244, 199, 100, 0.22);
+  --clr-shadow:         rgba(54, 4, 5, 0.18);
+
+  /* ── Typography ── */
+  --font-display:       'Cormorant Garamond', Georgia, serif;
+  --font-body:          'Jost', sans-serif;
+
+  /* ── Spacing ── */
+  --section-padding:    6rem 2rem;
+  --max-width:          1200px;
+
+  /* ── Transitions ── */
+  --transition:         0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─── Reset & Base ───────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--clr-ivory);
+  color: var(--clr-ink);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img  { max-width: 100%; display: block; }
+a    { text-decoration: none; color: inherit; }
+ul   { list-style: none; }
+
+/* ─── App Wrapper ────────────────────────────────────────── */
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background-color: var(--clr-ivory);
 }
 
-.App-link {
-  color: #61dafb;
+/* ─── Main Content ───────────────────────────────────────── */
+.main-content {
+  padding-top: 76px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* ─── Section Base ───────────────────────────────────────── */
+section {
+  padding: var(--section-padding);
 }
+
+/* ─── Scrollbar ──────────────────────────────────────────── */
+::-webkit-scrollbar       { width: 5px; }
+::-webkit-scrollbar-track { background: var(--clr-ivory-dark); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, var(--clr-gold), var(--clr-gold-dark));
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--clr-gold-dark); }
+
+/* ─── Selection ──────────────────────────────────────────── */
+::selection {
+  background: rgba(244, 199, 100, 0.28);
+  color: var(--clr-crimson-deep);
+}
+

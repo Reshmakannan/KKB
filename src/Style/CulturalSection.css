@@ -1,0 +1,687 @@
+/* ═══════════════════════════════════════════════════════════
+   CulturalSection.css
+   Imported by CulturalSection.jsx
+   All variables from App.css are available globally.
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── 1. SECTION SHELL ────────────────────────────────────── */
+.cs-section {
+  position: relative;
+  padding: 8rem 2rem 7rem;
+  background: var(--clr-crimson-deep);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* diagonal hatch + radial glows */
+.cs-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 75% 55% at 10% 15%, rgba(244,199,100,0.07) 0%, transparent 65%),
+    radial-gradient(ellipse 55% 65% at 90% 85%, rgba(107,12,14,0.5)   0%, transparent 65%),
+    repeating-linear-gradient(
+      -52deg,
+      transparent 0px, transparent 38px,
+      rgba(244,199,100,0.02) 38px, rgba(244,199,100,0.02) 39px
+    );
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Tamil watermark */
+.cs-section::after {
+  content: 'தமிழ்';
+  position: absolute;
+  right: -1rem;
+  bottom: 5rem;
+  font-family: var(--font-display);
+  font-size: clamp(9rem, 20vw, 20rem);
+  font-weight: 700;
+  color: rgba(244,199,100,0.035);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+  transform: translateY(var(--par-y, 0px));
+  transition: transform 0.1s linear;
+}
+
+/* ── 2. INNER WRAPPER ────────────────────────────────────── */
+.cs-inner {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* ── 3. HEADER ───────────────────────────────────────────── */
+.cs-header {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 2rem;
+  margin-bottom: 5.5rem;
+}
+
+.cs-header-accent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  padding-top: 0.45rem;
+}
+
+.cs-dot {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--clr-gold);
+  animation: cs-pulse 2.6s ease-in-out infinite;
+}
+
+.cs-line {
+  display: block;
+  width: 2px;
+  height: 90px;
+  background: linear-gradient(to bottom, var(--clr-gold), transparent);
+  border-radius: 2px;
+}
+
+@keyframes cs-pulse {
+  0%,100% { box-shadow: 0 0 0 0   rgba(244,199,100,0.55); transform: scale(1);   }
+  50%      { box-shadow: 0 0 0 8px rgba(244,199,100,0);    transform: scale(1.25); }
+}
+
+.cs-header-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cs-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+  opacity: 0.8;
+}
+
+.cs-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+  font-weight: 600;
+  color: var(--clr-ivory);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.cs-title em {
+  font-style: italic;
+  color: var(--clr-gold);
+}
+
+.cs-subtitle {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 300;
+  color: rgba(255,248,230,0.48);
+  letter-spacing: 0.03em;
+  max-width: 42ch;
+  line-height: 1.65;
+  margin-top: 0.3rem;
+}
+
+/* ── 4. CKK BANNER ───────────────────────────────────────── */
+.cs-banner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2.5rem;
+  padding: 2.2rem 2.8rem;
+  margin-bottom: 4.5rem;
+  background: linear-gradient(125deg, rgba(244,199,100,0.09) 0%, rgba(244,199,100,0.03) 100%);
+  border: 1px solid rgba(244,199,100,0.15);
+  border-left: 4px solid var(--clr-gold);
+  border-radius: 0 14px 14px 0;
+  position: relative;
+  overflow: hidden;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.cs-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(244,199,100,0.055) 0%, transparent 55%);
+  pointer-events: none;
+}
+
+.cs-banner:hover {
+  background: linear-gradient(125deg, rgba(244,199,100,0.13) 0%, rgba(244,199,100,0.05) 100%);
+  border-left-color: var(--clr-gold-light);
+}
+
+.cs-banner-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cs-banner-tag {
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+  opacity: 0.75;
+}
+
+.cs-banner-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 600;
+  color: var(--clr-ivory);
+  line-height: 1.15;
+}
+
+.cs-banner-desc {
+  font-family: var(--font-body);
+  font-size: 0.87rem;
+  font-weight: 300;
+  color: rgba(255,248,230,0.58);
+  line-height: 1.7;
+  max-width: 60ch;
+}
+
+.cs-banner-desc strong {
+  color: rgba(255,248,230,0.85);
+  font-weight: 500;
+}
+
+.cs-monogram {
+  position: relative;
+  z-index: 1;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(244,199,100,0.28);
+  background: radial-gradient(circle at 40% 35%, rgba(244,199,100,0.12), transparent 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--clr-gold);
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.cs-banner:hover .cs-monogram {
+  transform: rotate(10deg) scale(1.07);
+  border-color: rgba(244,199,100,0.55);
+  box-shadow: 0 0 24px rgba(244,199,100,0.15);
+}
+
+/* ── 5. GRID ─────────────────────────────────────────────── */
+.cs-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.4rem;
+  margin-bottom: 4rem;
+}
+
+/* ── 6. CARD BASE ────────────────────────────────────────── */
+.cs-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+  padding: 2rem;
+  background: rgba(255,248,230,0.028);
+  border: 1px solid rgba(244,199,100,0.11);
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: default;
+  transition:
+    background   0.35s cubic-bezier(0.4,0,0.2,1),
+    border-color 0.35s cubic-bezier(0.4,0,0.2,1),
+    box-shadow   0.35s cubic-bezier(0.4,0,0.2,1);
+}
+
+.cs-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(244,199,100,0.07) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.cs-card:hover {
+  background: rgba(255,248,230,0.048);
+  border-color: rgba(244,199,100,0.26);
+  box-shadow: 0 22px 55px rgba(54,4,5,0.5), 0 0 0 1px rgba(244,199,100,0.07) inset;
+}
+
+.cs-card:hover::after { opacity: 1; }
+
+/* column spans */
+.cs-card--literary     { grid-column: span 7; }
+.cs-card--scholarships { grid-column: span 5; }
+.cs-card--debates      { grid-column: span 5; }
+.cs-card--programs     { grid-column: span 7; }
+.cs-card--canada       { grid-column: span 12; }
+
+/* ── 7. CARD INTERNALS ───────────────────────────────────── */
+.cs-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+}
+
+.cs-card-icon {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, rgba(244,199,100,0.14), rgba(244,199,100,0.04));
+  border: 1px solid rgba(244,199,100,0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.cs-card:hover .cs-card-icon {
+  transform: rotate(-6deg) scale(1.1);
+  background: linear-gradient(135deg, rgba(244,199,100,0.22), rgba(244,199,100,0.08));
+}
+
+.cs-card-tag {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+  opacity: 0.65;
+  margin-bottom: 0.25rem;
+}
+
+.cs-card-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 1.8vw, 1.42rem);
+  font-weight: 600;
+  color: var(--clr-ivory);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+.cs-card-body {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 300;
+  color: rgba(255,248,230,0.52);
+  line-height: 1.72;
+}
+
+.cs-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cs-card-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 300;
+  color: rgba(255,248,230,0.6);
+  line-height: 1.55;
+}
+
+.cs-card-list li::before {
+  content: '';
+  display: block;
+  width: 5px;
+  height: 5px;
+  min-width: 5px;
+  border-radius: 50%;
+  background: var(--clr-gold);
+  opacity: 0.55;
+  margin-top: 0.48em;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.cs-card:hover .cs-card-list li::before {
+  opacity: 1;
+  transform: scale(1.35);
+}
+
+/* amount badge */
+.cs-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.28rem 0.85rem;
+  background: linear-gradient(135deg, rgba(244,199,100,0.14), rgba(244,199,100,0.05));
+  border: 1px solid rgba(244,199,100,0.22);
+  border-radius: 7px;
+  width: fit-content;
+  margin-top: 0.2rem;
+}
+
+.cs-badge-value {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--clr-gold-light);
+  letter-spacing: 0.01em;
+}
+
+.cs-badge-label {
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 400;
+  color: rgba(244,199,100,0.55);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ── 8. PROGRAM CHIPS (debates card) ─────────────────────── */
+.cs-programs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+}
+
+.cs-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  padding: 0.9rem 1rem;
+  background: rgba(244,199,100,0.055);
+  border: 1px solid rgba(244,199,100,0.1);
+  border-radius: 11px;
+  transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.cs-chip:hover {
+  background: rgba(244,199,100,0.1);
+  border-color: rgba(244,199,100,0.22);
+  transform: translateY(-3px);
+}
+
+.cs-chip-icon { font-size: 1.1rem; }
+
+.cs-chip-name {
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--clr-ivory);
+  letter-spacing: 0.02em;
+}
+
+.cs-chip-desc {
+  font-family: var(--font-body);
+  font-size: 0.71rem;
+  font-weight: 300;
+  color: rgba(255,248,230,0.42);
+  line-height: 1.4;
+}
+
+/* ── 9. CANADA CARD ──────────────────────────────────────── */
+.cs-card--canada {
+  flex-direction: row;
+  align-items: center;
+  gap: 3.5rem;
+  padding: 2.5rem 3rem;
+  background: linear-gradient(
+    125deg,
+    rgba(244,199,100,0.068)  0%,
+    rgba(107,12,14,0.28)    45%,
+    rgba(54,4,5,0.38)      100%
+  );
+  border-color: rgba(244,199,100,0.18);
+}
+
+.cs-leaf {
+  position: absolute;
+  right: 2.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 6rem;
+  opacity: 0.06;
+  pointer-events: none;
+  user-select: none;
+  line-height: 1;
+}
+
+.cs-canada-main {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cs-canada-divider {
+  width: 1px;
+  height: 90px;
+  background: linear-gradient(to bottom, transparent, rgba(244,199,100,0.3), transparent);
+  flex-shrink: 0;
+}
+
+.cs-canada-stat {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
+.cs-canada-amount {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  color: var(--clr-gold);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  white-space: nowrap;
+  transition: text-shadow 0.3s ease;
+}
+
+.cs-canada-amount:hover {
+  text-shadow: 0 0 22px rgba(244,199,100,0.6), 0 0 40px rgba(244,199,100,0.25);
+}
+
+.cs-canada-label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: rgba(255,248,230,0.45);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: right;
+  max-width: 14ch;
+  line-height: 1.45;
+}
+
+/* ── 10. ORNAMENT DIVIDER ────────────────────────────────── */
+.cs-ornament {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  max-width: 320px;
+  margin: 0 auto 3.5rem;
+}
+
+.cs-orn-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(244,199,100,0.32), transparent);
+}
+
+.cs-orn-symbol {
+  font-size: 0.85rem;
+  color: var(--clr-gold);
+  opacity: 0.6;
+  letter-spacing: 0.35em;
+}
+
+/* ── 11. SPEND STRIP ─────────────────────────────────────── */
+.cs-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1.8rem 2.8rem;
+  background: linear-gradient(
+    100deg,
+    rgba(244,199,100,0.075) 0%,
+    rgba(244,199,100,0.028) 55%,
+    transparent 100%
+  );
+  border-top:    1px solid rgba(244,199,100,0.14);
+  border-bottom: 1px solid rgba(244,199,100,0.14);
+  border-radius: 10px;
+  margin-top: 3rem;
+}
+
+.cs-strip-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cs-strip-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.63rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+  opacity: 0.7;
+}
+
+.cs-strip-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-weight: 600;
+  color: var(--clr-ivory);
+  letter-spacing: -0.01em;
+}
+
+.cs-strip-right {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.cs-strip-amount {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.5vw, 3rem);
+  font-weight: 700;
+  color: var(--clr-gold);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  transition: text-shadow 0.3s ease;
+}
+
+.cs-strip-amount:hover {
+  text-shadow: 0 0 22px rgba(244,199,100,0.6);
+}
+
+.cs-strip-unit {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: rgba(244,199,100,0.5);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ── 12. ENTRANCE ANIMATIONS ─────────────────────────────── */
+.cs-animate {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity   0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cs-animate.cs-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cs-animate[data-delay="1"] { transition-delay: 0.08s; }
+.cs-animate[data-delay="2"] { transition-delay: 0.16s; }
+.cs-animate[data-delay="3"] { transition-delay: 0.25s; }
+.cs-animate[data-delay="4"] { transition-delay: 0.34s; }
+.cs-animate[data-delay="5"] { transition-delay: 0.43s; }
+.cs-animate[data-delay="6"] { transition-delay: 0.53s; }
+.cs-animate[data-delay="7"] { transition-delay: 0.63s; }
+
+/* ── 13. RESPONSIVE ──────────────────────────────────────── */
+@media (max-width: 960px) {
+  .cs-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cs-card--literary,
+  .cs-card--scholarships,
+  .cs-card--debates,
+  .cs-card--programs {
+    grid-column: span 1;
+  }
+
+  .cs-card--canada {
+    grid-column: span 2;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .cs-leaf           { display: none; }
+
+  .cs-canada-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(244,199,100,0.25), transparent);
+  }
+
+  .cs-canada-stat    { align-items: flex-start; }
+  .cs-canada-label   { text-align: left; }
+
+  .cs-banner         { grid-template-columns: 1fr; }
+  .cs-monogram       { display: none; }
+  .cs-programs       { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 600px) {
+  .cs-section   { padding: 5.5rem 1.25rem 5rem; }
+  .cs-grid      { grid-template-columns: 1fr; }
+  .cs-card--canada { grid-column: span 1; }
+  .cs-programs  { grid-template-columns: 1fr; }
+  .cs-strip     { flex-direction: column; align-items: flex-start; }
+  .cs-header    { gap: 1.4rem; }
+}

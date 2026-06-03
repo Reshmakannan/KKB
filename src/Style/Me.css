@@ -1,0 +1,326 @@
+/* ═══════════════════════════════════════════════════════════
+   Manufacturing Excellence — Arc Layout
+   Matches the "Our Features" arc/fan icon design
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Section shell ──────────────────────────────────────── */
+.mfg-section {
+  position: relative;
+  padding: 5rem 2rem 4rem;
+  background: linear-gradient(170deg, var(--clr-ivory) 0%, var(--clr-ivory-dark) 100%);
+  overflow: hidden;
+}
+
+/* Subtle top-center radial glow */
+.mfg-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 45% at 50% 0%, rgba(244,199,100,0.12) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.mfg-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ─── Header ─────────────────────────────────────────────── */
+.mfg-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+.mfg-header.mfg-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mfg-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--clr-gold-dark);
+  margin-bottom: 0.65rem;
+}
+.mfg-eyebrow::before,
+.mfg-eyebrow::after {
+  content: '';
+  width: 24px; height: 1px;
+  background: var(--clr-gold-dark);
+  opacity: 0.65;
+}
+
+.mfg-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--clr-crimson-deep);
+  line-height: 1.12;
+  margin-bottom: 0.8rem;
+}
+.mfg-title em {
+  color: var(--clr-gold-dark);
+  font-style: italic;
+}
+
+.mfg-subtitle {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--clr-ink-muted);
+  max-width: 580px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* ─── Arc Stage ──────────────────────────────────────────── */
+.mfg-stage {
+  position: relative;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* ─── Pillars row ────────────────────────────────────────── */
+.mfg-pillars {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;      /* bottom-aligned so icons sit at different heights */
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  padding-bottom: 1.5rem;
+}
+
+/* ─── Single pillar ──────────────────────────────────────── */
+.mfg-pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  max-width: 260px;
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+.mfg-pillar.mfg-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Height offset — mimics the arc: outer taller, inner shorter */
+.pillar-tall { padding-bottom: 0; }
+.pillar-mid  { padding-bottom: 3.5rem; }   /* push icon+text down so it looks shorter */
+
+/* ─── Icon circle ────────────────────────────────────────── */
+.mfg-icon-wrap {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.4rem;
+  flex-shrink: 0;
+}
+
+.mfg-icon-circle {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: var(--clr-ivory);
+  border: 2px solid var(--clr-crimson);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  box-shadow:
+    0 4px 18px rgba(107, 12, 14, 0.12),
+    0 0 0 4px rgba(107, 12, 14, 0.06);
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.mfg-pillar:hover .mfg-icon-circle {
+  box-shadow:
+    0 8px 28px rgba(107, 12, 14, 0.2),
+    0 0 0 6px rgba(107, 12, 14, 0.09);
+  transform: translateY(-4px);
+  border-color: var(--clr-gold-dark);
+}
+
+.mfg-icon-svg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  color: var(--clr-crimson);
+  transition: color 0.3s ease;
+}
+.mfg-pillar:hover .mfg-icon-svg { color: var(--clr-gold-dark); }
+
+.mfg-icon-svg svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Dashed orbit ring — the partial ring seen in the design */
+.mfg-icon-orbit {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(107, 12, 14, 0.22);
+  animation: orbitSpin 18s linear infinite;
+  z-index: 1;
+}
+.mfg-pillar:nth-child(2) .mfg-icon-orbit { animation-direction: reverse; animation-duration: 14s; }
+.mfg-pillar:nth-child(3) .mfg-icon-orbit { animation-duration: 22s; }
+.mfg-pillar:nth-child(4) .mfg-icon-orbit { animation-direction: reverse; animation-duration: 16s; }
+
+@keyframes orbitSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ─── Text block ─────────────────────────────────────────── */
+.mfg-pillar-text {
+  text-align: center;
+  padding: 0 0.75rem;
+}
+
+.mfg-pillar-num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--clr-gold-dark);
+  margin-bottom: 0.3rem;
+  opacity: 0.8;
+}
+
+.mfg-pillar-heading {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--clr-crimson-deep);
+  line-height: 1.2;
+  margin-bottom: 0.3rem;
+}
+
+.mfg-pillar-tagline {
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--clr-gold-dark);
+  margin-bottom: 0.55rem;
+  opacity: 0.9;
+}
+
+/* thin gold divider */
+.mfg-pillar-text::after {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--clr-gold-dark), transparent);
+  margin: 0.45rem auto 0.55rem;
+}
+
+.mfg-pillar-body {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 300;
+  color: var(--clr-ink-muted);
+  line-height: 1.75;
+}
+
+/* ─── Connector line along arc bottom ───────────────────── */
+/* A thin gold line at the bottom of the stage, under all pillars */
+.mfg-stage::after {
+  content: '';
+  position: absolute;
+  bottom: 1rem; left: 10%; right: 10%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(244,199,100,0.4) 20%, rgba(244,199,100,0.4) 80%, transparent);
+  z-index: 1;
+}
+
+/* ─── Badges ─────────────────────────────────────────────── */
+.mfg-badges {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.75s ease 0.7s, transform 0.75s ease 0.7s;
+}
+.mfg-badges.mfg-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mfg-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--clr-ink-muted);
+  padding: 0.4rem 0.9rem;
+  border: 1px solid rgba(244,199,100,0.32);
+  border-radius: 100px;
+  background: rgba(255,248,230,0.55);
+}
+.mfg-badge-dot {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--clr-gold-dark);
+  flex-shrink: 0;
+}
+
+/* ─── Responsive ─────────────────────────────────────────── */
+@media (max-width: 860px) {
+  .mfg-pillars { gap: 0; }
+  .mfg-pillar  { max-width: 200px; }
+  .pillar-mid  { padding-bottom: 2.5rem; }
+  .mfg-icon-circle { width: 62px; height: 62px; }
+  .mfg-icon-wrap   { width: 76px; height: 76px; }
+  .mfg-icon-svg    { width: 28px; height: 28px; }
+  .mfg-pillar-heading { font-size: 0.98rem; }
+  .mfg-pillar-body    { font-size: 0.72rem; }
+}
+
+@media (max-width: 600px) {
+  .mfg-pillars {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding-bottom: 0;
+  }
+  .mfg-pillar     { max-width: 46%; }
+  .pillar-mid     { padding-bottom: 0; }
+  .mfg-arc-backdrop { display: none; }
+  .mfg-stage::after { display: none; }
+  .mfg-stage      { min-height: auto; }
+}

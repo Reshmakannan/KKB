@@ -1,0 +1,528 @@
+/* ═══════════════════════════════════════════════════════════
+   AboutHero.css — Dark luxury hero (compact, no tags/CTAs)
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Section shell ─────────────────────────────────────── */
+.about-hero {
+  position: relative;
+  min-height: 100vh;          /* reduced from 100vh */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%,   rgba(107,12,14,0.38) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 50% at 10% 80%,  rgba(244,199,100,0.07) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 45% at 90% 20%,  rgba(107,12,14,0.22) 0%, transparent 55%),
+    linear-gradient(170deg, #1a0203 0%, #0d0101 40%, #200405 70%, #140203 100%);
+}
+
+/* ── Ambient layers ─────────────────────────────────────── */
+.ah-bg-layer { position: absolute; inset: 0; pointer-events: none; }
+
+.ah-bg-vignette {
+  background: radial-gradient(ellipse 100% 80% at 50% 50%,
+    transparent 40%, rgba(0,0,0,0.55) 100%);
+  z-index: 1;
+}
+
+.ah-bg-grain {
+  z-index: 2;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+.ah-bg-radial {
+  background: radial-gradient(ellipse 55% 35% at 50% 50%,
+    rgba(244,199,100,0.05) 0%, transparent 70%);
+  z-index: 2;
+}
+
+/* ── Corner ornaments ───────────────────────────────────── */
+.ah-ornament {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  z-index: 3;
+  opacity: 0;
+  transition: opacity 1s ease 0.3s;
+}
+.about-hero.in-view .ah-ornament { opacity: 1; }
+.ah-ornament--tl { top: 1.5rem; left: 1.5rem; }
+.ah-ornament--tr { top: 1.5rem; right: 1.5rem; }
+
+/* ── Floating particles ─────────────────────────────────── */
+.ah-particle {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--clr-gold);
+  pointer-events: none;
+  z-index: 3;
+  animation: ah-float linear infinite;
+}
+.ah-particle--1  { width:3px; height:3px; top:15%; left:8%;   opacity:.5;  animation-duration:9s;  animation-delay:0s;   }
+.ah-particle--2  { width:2px; height:2px; top:30%; left:18%;  opacity:.3;  animation-duration:12s; animation-delay:-3s;  }
+.ah-particle--3  { width:4px; height:4px; top:55%; left:5%;   opacity:.4;  animation-duration:10s; animation-delay:-6s;  }
+.ah-particle--4  { width:2px; height:2px; top:72%; left:22%;  opacity:.25; animation-duration:14s; animation-delay:-2s;  }
+.ah-particle--5  { width:3px; height:3px; top:20%; left:78%;  opacity:.45; animation-duration:11s; animation-delay:-4s;  }
+.ah-particle--6  { width:5px; height:5px; top:40%; left:88%;  opacity:.3;  animation-duration:8s;  animation-delay:-1s;  }
+.ah-particle--7  { width:2px; height:2px; top:65%; left:70%;  opacity:.35; animation-duration:13s; animation-delay:-5s;  }
+.ah-particle--8  { width:3px; height:3px; top:80%; left:85%;  opacity:.2;  animation-duration:15s; animation-delay:-7s;  }
+.ah-particle--9  { width:4px; height:4px; top:10%; left:45%;  opacity:.4;  animation-duration:10s; animation-delay:-2s;  }
+.ah-particle--10 { width:2px; height:2px; top:48%; left:55%;  opacity:.25; animation-duration:16s; animation-delay:-8s;  }
+.ah-particle--11 { width:3px; height:3px; top:60%; left:38%;  opacity:.3;  animation-duration:11s; animation-delay:-1s;  }
+.ah-particle--12 { width:2px; height:2px; top:85%; left:50%;  opacity:.2;  animation-duration:18s; animation-delay:-9s;  }
+
+@keyframes ah-float {
+  0%   { transform: translateY(0)     rotate(0deg);   }
+  50%  { transform: translateY(-26px) rotate(180deg); }
+  100% { transform: translateY(0)     rotate(360deg); }
+}
+
+/* ── Content wrapper ────────────────────────────────────── */
+.ah-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  max-width: 820px;
+  width: 100%;
+  padding: 8rem 2rem 9rem;    /* less top/bottom padding */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+/* ── Eyebrow ────────────────────────────────────────────── */
+.ah-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.7s ease 0.1s, transform 0.7s ease 0.1s;
+}
+.about-hero.in-view .ah-eyebrow { opacity: 1; transform: translateY(0); }
+
+.ah-eyebrow__line {
+  flex: 1;
+  max-width: 56px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--clr-gold), transparent);
+}
+.ah-eyebrow__text {
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+}
+
+/* ── Headline ───────────────────────────────────────────── */
+.ah-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.05;
+  display: flex;
+  flex-direction: column;
+  gap: 0.08em;
+}
+.ah-title__row {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.28em;
+  flex-wrap: wrap;
+}
+
+.ah-word {
+  display: inline-block;
+  font-size: clamp(2.8rem, 7vw, 6rem);   /* slightly smaller than before */
+  color: var(--clr-white);
+  opacity: 0;
+  transform: scale(0.55) translateY(20px);
+  transition:
+    opacity   0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+.ah-word--serif {
+  font-style: italic;
+  color: var(--clr-gold);
+  font-weight: 700;
+}
+.ah-word--1 { transition-delay: 0.20s; }
+.ah-word--2 { transition-delay: 0.32s; }
+.ah-word--3 { transition-delay: 0.44s; }
+.ah-word--4 { transition-delay: 0.56s; }
+.ah-word--5 { transition-delay: 0.68s; }
+.ah-word--6 { transition-delay: 0.80s; }
+.about-hero.in-view .ah-word { opacity: 1; transform: scale(1) translateY(0); }
+
+/* ── Subtitle ───────────────────────────────────────────── */
+.ah-subtitle {
+  font-family: var(--font-body);
+  font-size: clamp(0.85rem, 1.4vw, 1rem);
+  font-weight: 300;
+  line-height: 1.85;
+  color: rgba(255,248,230,0.58);
+  max-width: 540px;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.8s ease 0.95s, transform 0.8s ease 0.95s;
+}
+.about-hero.in-view .ah-subtitle { opacity: 1; transform: translateY(0); }
+
+/* ══════════════════════════════════════════════════════════
+   STATS — single straight horizontal line
+   ══════════════════════════════════════════════════════════ */
+.ah-stats {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0;                        /* gaps handled by dividers */
+  width: 100%;
+  max-width: 560px;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(244,199,100,0.14);
+}
+
+.ah-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  flex: 1;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.7s ease var(--stat-delay), transform 0.7s ease var(--stat-delay);
+}
+.about-hero.in-view .ah-stat { opacity: 1; transform: translateY(0); }
+
+.ah-stat__num {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  font-weight: 600;
+  color: var(--clr-gold);
+  line-height: 1;
+}
+.ah-stat__label {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,248,230,0.4);
+  white-space: nowrap;
+}
+
+/* Thin vertical gold divider between stats */
+.ah-stat-divider {
+  width: 1px;
+  height: 38px;
+  background: linear-gradient(to bottom, transparent, rgba(244,199,100,0.35), transparent);
+  flex-shrink: 0;
+}
+
+/* ══════════════════════════════════════════════════════════
+   BOTTOM WAVE CURVE
+   ══════════════════════════════════════════════════════════ */
+.ah-wave-wrap {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  line-height: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+.ah-wave {
+  display: block;
+  width: 100%;
+  height: 110px;
+  opacity: 0;
+  transition: opacity 0.8s ease 0.5s;
+}
+.about-hero.in-view .ah-wave { opacity: 1; }
+
+/* ══════════════════════════════════════════════════════════
+   1024px Responsive
+   ══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+
+  .about-hero {
+    min-height: 90vh;
+  }
+
+  .ah-content {
+    max-width: 720px;
+    padding: 7rem 2rem 8rem;
+    gap: 1.4rem;
+  }
+
+  .ah-ornament {
+    width: 80px;
+    height: 80px;
+  }
+
+  .ah-ornament--tl {
+    top: 1rem;
+    left: 1rem;
+  }
+
+  .ah-ornament--tr {
+    top: 1rem;
+    right: 1rem;
+  }
+
+  .ah-eyebrow {
+    gap: 0.8rem;
+  }
+
+  .ah-eyebrow__line {
+    max-width: 48px;
+  }
+
+  .ah-eyebrow__text {
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+  }
+
+  .ah-title {
+    gap: 0.05em;
+  }
+
+  .ah-word {
+    font-size: clamp(2.5rem, 6vw, 4.8rem);
+  }
+
+  .ah-subtitle {
+    max-width: 500px;
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+
+  .ah-stats {
+    max-width: 520px;
+    padding-top: 0.8rem;
+  }
+
+  .ah-stat__num {
+    font-size: 1.7rem;
+  }
+
+  .ah-stat__label {
+    font-size: 0.56rem;
+    letter-spacing: 0.15em;
+  }
+
+  .ah-stat-divider {
+    height: 32px;
+  }
+
+  .ah-wave {
+    height: 90px;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════
+   768px Responsive
+   ══════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  .about-hero {
+    min-height: auto;
+  }
+
+  .ah-content {
+    max-width: 100%;
+    padding: 6.5rem 1.5rem 7rem;
+    gap: 1.25rem;
+  }
+
+  /* Corner ornaments */
+  .ah-ornament {
+    width: 60px;
+    height: 60px;
+  }
+
+  .ah-ornament--tl {
+    top: 0.8rem;
+    left: 0.8rem;
+  }
+
+  .ah-ornament--tr {
+    top: 0.8rem;
+    right: 0.8rem;
+  }
+
+  /* Eyebrow */
+  .ah-eyebrow {
+    gap: 0.7rem;
+  }
+
+  .ah-eyebrow__line {
+    max-width: 36px;
+  }
+
+  .ah-eyebrow__text {
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+  }
+
+  /* Heading */
+  .ah-title {
+    gap: 0.1em;
+  }
+
+  .ah-title__row {
+    gap: 0.18em;
+  }
+
+  .ah-word {
+    font-size: clamp(2.2rem, 8vw, 3.8rem);
+    line-height: 1.08;
+  }
+
+  /* Subtitle */
+  .ah-subtitle {
+    max-width: 90%;
+    font-size: 0.9rem;
+    line-height: 1.8;
+  }
+
+  /* Stats */
+  .ah-stats {
+    max-width: 100%;
+    padding-top: 1rem;
+  }
+
+  .ah-stat__num {
+    font-size: 1.4rem;
+  }
+
+  .ah-stat__label {
+    font-size: 0.52rem;
+    letter-spacing: 0.12em;
+  }
+
+  .ah-stat-divider {
+    height: 28px;
+  }
+
+  /* Wave */
+  .ah-wave {
+    height: 70px;
+  }
+
+  /* Reduce floating particles */
+  .ah-particle--9,
+  .ah-particle--10,
+  .ah-particle--11,
+  .ah-particle--12 {
+    display: none;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════
+   425px Responsive
+   ══════════════════════════════════════════════════════════ */
+@media (max-width: 425px) {
+
+  .about-hero {
+    min-height: auto;
+  }
+
+  .ah-content {
+    padding: 5.5rem 1.2rem 5rem;
+    gap: 1rem;
+  }
+
+  /* Hide ornaments on mobile */
+  .ah-ornament {
+    display: none;
+  }
+
+  /* Eyebrow */
+  .ah-eyebrow {
+    gap: 0.5rem;
+  }
+
+  .ah-eyebrow__line {
+    max-width: 24px;
+  }
+
+  .ah-eyebrow__text {
+    font-size: 0.55rem;
+    letter-spacing: 0.15em;
+    text-align: center;
+  }
+
+  /* Title */
+  .ah-title {
+    gap: 0.12em;
+  }
+
+  .ah-title__row {
+    gap: 0.12em;
+  }
+
+  .ah-word {
+    font-size: clamp(1.9rem, 10vw, 2.8rem);
+    line-height: 1.1;
+    text-align: center;
+  }
+
+  /* Subtitle */
+  .ah-subtitle {
+    max-width: 100%;
+    font-size: 0.82rem;
+    line-height: 1.7;
+    padding: 0 0.2rem;
+  }
+
+  /* Stats */
+  .ah-stats {
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 220px;
+    margin: 0 auto;
+    padding-top: 1rem;
+  }
+
+  .ah-stat {
+    width: 100%;
+  }
+
+  .ah-stat__num {
+    font-size: 1.35rem;
+  }
+
+  .ah-stat__label {
+    font-size: 0.5rem;
+    letter-spacing: 0.12em;
+  }
+
+  .ah-stat-divider {
+    width: 50px;
+    height: 1px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(244, 199, 100, 0.35),
+      transparent
+    );
+  }
+
+  /* Hide extra particles */
+  .ah-particle:nth-child(n) {
+    display: none;
+  }
+
+  .ah-wave {
+    height: 50px;
+  }
+}
