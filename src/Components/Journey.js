@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import '../Style/Journey.css';
+import { useLanguage } from "../Context/Languagecontext";
 
-// ── Image imports (place your 8 PNGs in src/assets/journey/)
+// ── Image imports ──
 import img1979 from '../Assets/arun-kumar.jpg';
 import img1997 from '../Assets/arun-kumar.jpg';
 import img1999 from '../Assets/arun-kumar.jpg';
@@ -11,73 +12,6 @@ import img2010 from '../Assets/arun-kumar.jpg';
 import img2015 from '../Assets/arun-kumar.jpg';
 import img2024 from '../Assets/arun-kumar.jpg';
 
-const journeyData = [
-  {
-    year: 1979,
-    title: 'Birth & Humble Beginnings',
-    subtitle: 'Rooted in Vision & Values',
-    description:
-      'Born into a family steeped in textile tradition and community leadership, Arun Kumar Balusamy inherited discipline, integrity, and business ethics from his father — renowned entrepreneur K.K. Balusamy. Success was never handed; it was earned.',
-    image: img1979,
-  },
-  {
-    year: 1997,
-    title: 'School — Erode Hindu Kalvi Nilayam',
-    subtitle: 'Character Forged in Discipline',
-    description:
-      'His schooling years built a foundation of strong interpersonal skills, competitive spirit, and natural leadership. Focused, practical, and driven — these traits shaped the entrepreneur he was destined to become.',
-    image: img1997,
-  },
-  {
-    year: 1999,
-    title: 'PSG College of Arts & Science',
-    subtitle: 'Passion Beyond Academics',
-    description:
-      "Pursuing BBM/BBA at one of Tamil Nadu's premier institutions, he discovered a deep interest in fabrics, market operations, and business administration — combining academic rigour with real-world industry insight.",
-    image: img1999,
-  },
-  {
-    year: 2000,
-    title: 'Label Assistant — K.K. Balusamy & Co.',
-    subtitle: 'Ground Level to the Top',
-    description:
-      'He entered the family business not as an heir, but as a label assistant — mixing glue, handling labels, mastering operations. Through tireless dedication and continuous learning, he rose entirely on merit.',
-    image: img2000,
-  },
-  {
-    year: 2005,
-    title: 'Rise as Visionary Leader',
-    subtitle: '"Never Say No" Mindset',
-    description:
-      'Expanding the company into knitted garments, formal wear, dhotis, home textiles, and weaving units — he led product development, strategic planning, financial growth, and B2C evolution with courage and unconventional thinking.',
-    image: img2005,
-  },
-  {
-    year: 2010,
-    title: 'Social Responsibility',
-    subtitle: 'Empowering Communities',
-    description:
-      "Serving as Trustee of the Young Merchants Welfare Association and President of AIMPA's Youth Wing, he mentored thousands of workers into independent entrepreneurs and organized world-record youth forums.",
-    image: img2010,
-  },
-  {
-    year: 2015,
-    title: 'Managing Director',
-    subtitle: 'Leadership Through Action',
-    description:
-      'Today he serves as Managing Director, Trustee, Proprietor, Partner, and Joint Secretary — leading with courage and relentless execution. His journey from label assistant to MD remains a benchmark of meritocratic leadership.',
-    image: img2015,
-  },
-  {
-    year: 2024,
-    title: 'Legacy & Continuing Vision',
-    subtitle: 'Impact Beyond Business',
-    description:
-      'A devoted family man, avid reader, fitness enthusiast — Arun Kumar Balusamy stands as a symbol of entrepreneurial passion, visionary leadership, and lasting social commitment, inspiring the next generation of industrialists.',
-    image: img2024,
-  },
-];
-
 export default function Journey() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [animating, setAnimating] = useState(false);
@@ -86,6 +20,9 @@ export default function Journey() {
 
   const contentRef = useRef(null);
   const sectionRef = useRef(null);
+
+  const { t, lang } = useLanguage();
+  const jData = t.journey;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -112,6 +49,66 @@ export default function Journey() {
       }
     };
   }, []);
+
+  /* ── Localized Structural Array Mapping ── */
+  const journeyData = [
+    {
+      year: 1979,
+      title: jData?.nodes?.node1?.title || 'Birth & Humble Beginnings',
+      subtitle: jData?.nodes?.node1?.subtitle || 'Rooted in Vision & Values',
+      description: jData?.nodes?.node1?.description || '',
+      image: img1979,
+    },
+    {
+      year: 1997,
+      title: jData?.nodes?.node2?.title || 'School — Erode Hindu Kalvi Nilayam',
+      subtitle: jData?.nodes?.node2?.subtitle || 'Character Forged in Discipline',
+      description: jData?.nodes?.node2?.description || '',
+      image: img1997,
+    },
+    {
+      year: 1999,
+      title: jData?.nodes?.node3?.title || 'PSG College of Arts & Science',
+      subtitle: jData?.nodes?.node3?.subtitle || 'Passion Beyond Academics',
+      description: jData?.nodes?.node3?.description || '',
+      image: img1999,
+    },
+    {
+      year: 2000,
+      title: jData?.nodes?.node4?.title || 'Label Assistant — K.K. Balusamy & Co.',
+      subtitle: jData?.nodes?.node4?.subtitle || 'Ground Level to the Top',
+      description: jData?.nodes?.node4?.description || '',
+      image: img2000,
+    },
+    {
+      year: 2005,
+      title: jData?.nodes?.node5?.title || 'Rise as Visionary Leader',
+      subtitle: jData?.nodes?.node5?.subtitle || '"Never Say No" Mindset',
+      description: jData?.nodes?.node5?.description || '',
+      image: img2005,
+    },
+    {
+      year: 2010,
+      title: jData?.nodes?.node6?.title || 'Social Responsibility',
+      subtitle: jData?.nodes?.node6?.subtitle || 'Empowering Communities',
+      description: jData?.nodes?.node6?.description || '',
+      image: img2010,
+    },
+    {
+      year: 2015,
+      title: jData?.nodes?.node7?.title || 'Managing Director',
+      subtitle: jData?.nodes?.node7?.subtitle || 'Leadership Through Action',
+      description: jData?.nodes?.node7?.description || '',
+      image: img2015,
+    },
+    {
+      year: 2024,
+      title: jData?.nodes?.node8?.title || 'Legacy & Continuing Vision',
+      subtitle: jData?.nodes?.node8?.subtitle || 'Impact Beyond Business',
+      description: jData?.nodes?.node8?.description || '',
+      image: img2024,
+    },
+  ];
 
   const handleSelect = (idx) => {
     if (idx === activeIndex || animating) return;
@@ -141,13 +138,13 @@ export default function Journey() {
   return (
     <section
       ref={sectionRef}
-      className={`journey-section ${isVisible ? 'animate' : ''}`}
+      className={`journey-section ${isVisible ? 'animate' : ''}${lang === 'ta' ? ' journey-section--tamil' : ''}`}
       id="journey"
     >
       {/* Section Header */}
       <div className="journey-header">
-        <span className="journey-eyebrow">Our Story</span>
-        <h2 className="journey-title"> Journey</h2>
+        <span className="journey-eyebrow">{jData?.eyebrow}</span>
+        <h2 className="journey-title"> {jData?.title}</h2>
         <div className="journey-title-bar" />
       </div>
 
@@ -181,24 +178,22 @@ export default function Journey() {
       {/* Year Badge + Back + Next */}
       <div className="journey-badge-row">
         <div className="journey-year-badge">
-          {/* ── Back button (new) ── */}
           <button
             className="badge-back"
             onClick={handleBack}
             disabled={activeIndex === 0}
-            aria-label="Previous year"
+            aria-label={jData?.prevLabel || "Previous year"}
           >
             ‹
           </button>
 
           <span>{active.year}</span>
 
-          {/* ── Next button (unchanged) ── */}
           <button
             className="badge-next"
             onClick={handleNext}
             disabled={activeIndex === journeyData.length - 1}
-            aria-label="Next year"
+            aria-label={jData?.nextLabel || "Next year"}
           >
             ›
           </button>
@@ -263,7 +258,7 @@ export default function Journey() {
                   key={idx}
                   className={`dot ${idx === activeIndex ? 'active' : ''}`}
                   onClick={() => handleSelect(idx)}
-                  aria-label={`Step ${idx + 1}`}
+                  aria-label={`${jData?.stepLabel || "Step"} ${idx + 1}`}
                 />
               ))}
             </div>

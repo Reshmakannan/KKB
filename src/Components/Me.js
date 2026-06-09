@@ -1,71 +1,24 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState, useMemo } from 'react';
 import '../Style/Me.css';
+import { useLanguage } from '../Context/Languagecontext';
 
-const PILLARS = [
-  {
-    id: 'p1',
-    num: '01',
-    emoji: '🏅',
-    heading: 'Quality First',
-    tagline: 'Commitment to superior products and standards.',
-    body: 'We adhere to stringent international quality benchmarks at every stage of production. Through rigorous testing, precision engineering, and continuous monitoring, we ensure every product meets the highest standards of reliability and performance.',
-    heightClass: 'pillar-tall',   // outer-left — tallest
-    delay: 0.05,
-  },
-  {
-    id: 'p2',
-    num: '02',
-    emoji: '🏗️',
-    heading: 'Modern Infrastructure',
-    tagline: 'Advanced manufacturing facilities and machinery.',
-    body: 'Our facilities are equipped with next-generation automation and cutting-edge industrial machinery. This robust technological backbone optimises production efficiency, minimises downtime, and scales operations seamlessly to meet global demands.',
-    heightClass: 'pillar-mid',    // inner-left — shorter
-    delay: 0.15,
-  },
-  {
-    id: 'p3',
-    num: '03',
-    emoji: '👥',
-    heading: 'Skilled Workforce',
-    tagline: 'The people who drive production excellence.',
-    body: 'Operational excellence is powered by our people. Our team of highly trained engineers, technicians, and specialists combine deep technical expertise with a culture of continuous improvement, ensuring precision in execution and safety in operations.',
-    heightClass: 'pillar-mid',    // inner-right — shorter
-    delay: 0.25,
-  },
-  {
-    id: 'p4',
-    num: '04',
-    emoji: '🌱',
-    heading: 'Sustainable Growth',
-    tagline: 'Responsible and eco-conscious business practices.',
-    body: 'We believe in manufacturing with a purpose. By integrating eco-friendly processes, optimising resource consumption, minimising waste, and utilising energy-efficient technologies, we drive industrial growth that respects and preserves the environment.',
-    heightClass: 'pillar-tall',   // outer-right — tallest
-    delay: 0.35,
-  },
+// Structural design and animation layout schema metadata kept separate from content translations
+const PILLARS_LAYOUT_CONFIG = [
+  { id: 'p1', num: '01', heightClass: 'pillar-tall', delay: 0.05 },
+  { id: 'p2', num: '02', heightClass: 'pillar-mid',  delay: 0.15 },
+  { id: 'p3', num: '03', heightClass: 'pillar-mid',  delay: 0.25 },
+  { id: 'p4', num: '04', heightClass: 'pillar-tall', delay: 0.35 },
 ];
 
-/* SVG icon paths per pillar */
+/* Vector assets retained within local static layout structure mappings */
 const ICONS = {
   p1: (
-  <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle
-      cx="20"
-      cy="20"
-      r="14"
-      stroke="currentColor"
-      strokeWidth="1.8"
-    />
-    <path
-      d="M13 20.5L18 25L27 15.5"
-      stroke="currentColor"
-      strokeWidth="2.2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
-  </svg>
-),
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="20" cy="20" r="14" stroke="currentColor" strokeWidth="1.8" />
+      <path d="M13 20.5L18 25L27 15.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
   p2: (
-    // building / factory
     <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="6" y="16" width="28" height="18" rx="1.5" stroke="currentColor" strokeWidth="1.8"/>
       <path d="M6 16 L14 10 L20 16 L26 10 L34 16" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/>
@@ -75,7 +28,6 @@ const ICONS = {
     </svg>
   ),
   p3: (
-    // people group
     <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
       <circle cx="20" cy="13" r="5" stroke="currentColor" strokeWidth="1.8"/>
       <path d="M10 34c0-5.5 4.5-10 10-10s10 4.5 10 10" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/>
@@ -86,38 +38,42 @@ const ICONS = {
     </svg>
   ),
   p4: (
-  <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path
-      d="M8 30H32"
-      stroke="currentColor"
-      strokeWidth="1.8"
-      strokeLinecap="round"
-    />
-    <path
-      d="M10 26L17 20L22 24L30 14"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
-    <path
-      d="M25 14H30V19"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
-  </svg>
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M8 30H32" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M10 26L17 20L22 24L30 14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M25 14H30V19" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
   ),
 };
 
 export default function ManufacturingExcellence() {
   const sectionRef = useRef(null);
   const [visible, setVisible] = useState(false);
+  const { t, lang } = useLanguage();
+  const mfgData = t.manufacturingExcellence;
+
+  /* ── Structural Assembly of Localized Component Arrays ── */
+  const localizedPillars = useMemo(() => {
+    const rawPillarData = mfgData?.pillars || {};
+    return PILLARS_LAYOUT_CONFIG.map((layout) => {
+      const copy = rawPillarData[layout.id] || {};
+      return {
+        ...layout,
+        heading: copy.heading || '',
+        tagline: copy.tagline || '',
+        body: copy.body || '',
+      };
+    });
+  }, [mfgData]);
 
   useEffect(() => {
     const io = new IntersectionObserver(
-      ([entry]) => { if (entry.isIntersecting) { setVisible(true); io.disconnect(); } },
+      ([entry]) => { 
+        if (entry.isIntersecting) { 
+          setVisible(true); 
+          io.disconnect(); 
+        } 
+      },
       { threshold: 0.12 }
     );
     if (sectionRef.current) io.observe(sectionRef.current);
@@ -125,24 +81,21 @@ export default function ManufacturingExcellence() {
   }, []);
 
   return (
-    <section className="mfg-section" ref={sectionRef}>
+    <section className={`mfg-section ${lang === 'ta' ? 'mfg-section--tamil' : ''}`} ref={sectionRef}>
       <div className="mfg-inner">
 
         {/* ── Header ── */}
         <header className={`mfg-header ${visible ? 'mfg-in' : ''}`}>
-          <p className="mfg-eyebrow">Our Core Pillars</p>
+          <p className="mfg-eyebrow">{mfgData?.eyebrow}</p>
           <h2 className="mfg-title">
-            Manufacturing <em>Excellence</em>
+            {mfgData?.titleNormal}<em>{mfgData?.titleEmphasized}</em>
           </h2>
-          <p className="mfg-subtitle">
-            Backed by state-of-the-art infrastructure and an unwavering commitment to quality,
-            our production operations drive sustainable, high-precision industrial solutions.
-          </p>
+          <p className="mfg-subtitle">{mfgData?.subtitle}</p>
         </header>
 
         {/* ── Arc Stage ── */}
         <div className="mfg-stage">
-          {/* The curved fan SVG backdrop */}
+          {/* Curved dynamic graphic structure */}
           <div className="mfg-arc-backdrop" aria-hidden="true">
             <svg viewBox="0 0 1100 320" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
               <defs>
@@ -151,7 +104,6 @@ export default function ManufacturingExcellence() {
                   <stop offset="100%" stopColor="rgba(245,237,207,0.55)"/>
                 </linearGradient>
               </defs>
-              {/* Fan arc: bottom center, spreads upward */}
               <path
                 d="M550,340 L50,60 Q180,-40 550,10 Q920,-40 1050,60 Z"
                 fill="url(#arcGrad)"
@@ -161,9 +113,9 @@ export default function ManufacturingExcellence() {
             </svg>
           </div>
 
-          {/* Pillars row */}
+          {/* Pillars row layout configuration mapping iteration */}
           <div className="mfg-pillars">
-            {PILLARS.map((p, i) => (
+            {localizedPillars.map((p) => (
               <div
                 key={p.id}
                 className={`mfg-pillar ${p.heightClass} ${visible ? 'mfg-in' : ''}`}
@@ -173,8 +125,7 @@ export default function ManufacturingExcellence() {
                   <div className="mfg-icon-circle">
                     <span className="mfg-icon-svg">{ICONS[p.id]}</span>
                   </div>
-                  {/* Dashed orbit ring */}
-                  <div className="mfg-icon-orbit" />
+                  <div className="mfg-icon-orbit" aria-hidden="true" />
                 </div>
                 <div className="mfg-pillar-text">
                   <span className="mfg-pillar-num">{p.num}</span>
@@ -189,10 +140,10 @@ export default function ManufacturingExcellence() {
 
         {/* ── Bottom Badges ── */}
         <div className={`mfg-badges ${visible ? 'mfg-in' : ''}`}>
-          {['ISO Certified', 'Zero-Defect Policy', 'Green Manufacturing', 'Global Standards'].map(b => (
-            <span key={b} className="mfg-badge">
-              <span className="mfg-badge-dot" />
-              {b}
+          {mfgData?.badges?.map((badgeText) => (
+            <span key={badgeText} className="mfg-badge">
+              <span className="mfg-badge-dot" aria-hidden="true" />
+              {badgeText}
             </span>
           ))}
         </div>

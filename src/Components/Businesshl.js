@@ -1,47 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import "../Style/Businesshl.css";
+import { useLanguage } from "../Context/Languagecontext";
+
 import cardImg1 from "../Assets/kkb.webp";
 import cardImg2 from "../Assets/kkb.webp";
 import cardImg3 from "../Assets/kkb.webp";
 
-const cards = [
-  {
-    id: "01",
-    image: cardImg1,
-    label: "Brand Legacy",
-    title: "A trusted identity with a sharper presence",
-    description:
-      "We refine the brand story with a more polished visual language, helping it feel established, premium, and instantly recognizable across every touchpoint.",
-    metric: "30+",
-    metricLabel: "Years of trust",
-    cardText:
-      "A heritage-led business deserves a presentation that feels refined, current, and memorable in every interaction.",
-  },
-  {
-    id: "02",
-    image: cardImg2,
-    label: "Retail Strength",
-    title: "Consistency that travels across every market",
-    description:
-      "From distribution visibility to customer-facing presentation, the brand experience is shaped to feel clear, premium, and aligned wherever people encounter it.",
-    metric: "100+",
-    metricLabel: "Dealer partners",
-    cardText:
-      "Every outlet, dealer, and display should communicate the same confidence and quality without losing local relevance.",
-  },
-  {
-    id: "03",
-    image: cardImg3,
-    label: "Customer Recall",
-    title: "Memorable details that deepen recognition",
-    description:
-      "The brand becomes easier to remember when typography, structure, hierarchy, and presentation work together with precision and restraint.",
-    metric: "50K+",
-    metricLabel: "Customer reach",
-    cardText:
-      "Premium brands stay in memory because they repeat their strengths with clarity, balance, and a strong sense of identity.",
-  },
-];
+const images = [cardImg1, cardImg2, cardImg3];
 
 function getPosition(index, activeIndex, total) {
   const diff = index - activeIndex;
@@ -57,24 +22,29 @@ export default function BusinessHighlight() {
   const sectionRef = useRef(null);
   const touchStartX = useRef(0);
 
+  const { t } = useLanguage();
+
+  const bh = t.businessHighlight;
+  const cards = bh.cards;
+
   const activeCard = cards[activeIndex];
+
   const positionedCards = useMemo(
     () =>
       cards.map((card, index) => ({
         ...card,
+        image: images[index],
         position: getPosition(index, activeIndex, cards.length),
       })),
-    [activeIndex],
+    [activeIndex, cards]
   );
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-        }
+        if (entry.isIntersecting) setVisible(true);
       },
-      { threshold: 0.2 },
+      { threshold: 0.2 }
     );
 
     if (sectionRef.current) observer.observe(sectionRef.current);
@@ -82,47 +52,40 @@ export default function BusinessHighlight() {
     return () => observer.disconnect();
   }, []);
 
-  const goNext = () => {
-    setActiveIndex((prev) => (prev + 1) % cards.length);
+  const goNext = () => setActiveIndex((p) => (p + 1) % cards.length);
+  const goPrev = () => setActiveIndex((p) => (p - 1 + cards.length) % cards.length);
+
+  const handleTouchStart = (e) => {
+    touchStartX.current = e.touches[0].clientX;
   };
 
-  const goPrev = () => {
-    setActiveIndex((prev) => (prev - 1 + cards.length) % cards.length);
-  };
-
-  const handleTouchStart = (event) => {
-    touchStartX.current = event.touches[0].clientX;
-  };
-
-  const handleTouchEnd = (event) => {
-    const delta = event.changedTouches[0].clientX - touchStartX.current;
+  const handleTouchEnd = (e) => {
+    const delta = e.changedTouches[0].clientX - touchStartX.current;
     if (Math.abs(delta) < 40) return;
-    if (delta < 0) goNext();
-    else goPrev();
+    delta < 0 ? goNext() : goPrev();
   };
 
   return (
     <section
       ref={sectionRef}
-      className={`business-highlight${
-        visible ? " business-highlight--visible" : ""
-      }`}
+      className={`business-highlight${visible ? " business-highlight--visible" : ""}`}
       id="business-highlight"
     >
       <div className="business-highlight__container">
+
         <div className="business-highlight__content">
           <span className="business-highlight__eyebrow">
-            Business Highlight
+            {bh.eyebrow}
           </span>
 
-          <h2 className="business-highlight__title">BUILDING THE BRAND</h2>
+          <h2 className="business-highlight__title">
+            {bh.title}
+          </h2>
 
           <div key={activeCard.id} className="business-highlight__copy">
             <p className="business-highlight__label">{activeCard.label}</p>
             <h3 className="business-highlight__headline">{activeCard.title}</h3>
-            <p className="business-highlight__description">
-              {activeCard.description}
-            </p>
+            <p className="business-highlight__description">{activeCard.description}</p>
 
             <div className="business-highlight__stat">
               <strong>{activeCard.metric}</strong>
@@ -131,12 +94,13 @@ export default function BusinessHighlight() {
           </div>
         </div>
 
-        <div className="business-highlight__carousel-wrap">
-          <div
-            className="business-highlight__carousel"
-            onTouchStart={handleTouchStart}
-            onTouchEnd={handleTouchEnd}
-          >
+        <div
+          className="business-highlight__carousel-wrap"
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
+        >
+          <div className="business-highlight__carousel">
+
             {positionedCards.map((card) => (
               <article
                 key={card.id}
@@ -160,43 +124,27 @@ export default function BusinessHighlight() {
                 </div>
               </article>
             ))}
+
           </div>
 
           <div className="business-highlight__controls">
-            <button
-              type="button"
-              className="business-highlight__arrow"
-              onClick={goPrev}
-              aria-label="Previous card"
-            >
-              &#8592;
-            </button>
+            <button onClick={goPrev} className="business-highlight__arrow">←</button>
 
             <div className="business-highlight__dots">
-              {cards.map((card, index) => (
+              {cards.map((_, i) => (
                 <button
-                  key={card.id}
-                  type="button"
-                  className={`business-highlight__dot${
-                    index === activeIndex
-                      ? " business-highlight__dot--active"
-                      : ""
+                  key={i}
+                  className={`business-highlight__dot ${
+                    i === activeIndex ? "business-highlight__dot--active" : ""
                   }`}
-                  onClick={() => setActiveIndex(index)}
-                  aria-label={`Show card ${index + 1}`}
+                  onClick={() => setActiveIndex(i)}
                 />
               ))}
             </div>
 
-            <button
-              type="button"
-              className="business-highlight__arrow"
-              onClick={goNext}
-              aria-label="Next card"
-            >
-              &#8594;
-            </button>
+            <button onClick={goNext} className="business-highlight__arrow">→</button>
           </div>
+
         </div>
       </div>
     </section>

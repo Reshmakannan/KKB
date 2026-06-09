@@ -1,184 +1,243 @@
 import React, { useState, useRef } from "react";
 import "../Style/Pictures.css";
+import { useLanguage } from "../Context/Languagecontext";
 
-/* ─── Tab Configuration ─────────────────────────────────── */
-const TABS = [
-  {
-    id: "all",
-    label: "All",
-    title: "A Life of Purpose & Legacy",
-    description:
-      "A curated collection of moments that define a journey shaped by service, honour, culture, and community — each image a chapter in an extraordinary story.",
-  },
-  {
-    id: "business",
-    label: "Business",
-    title: "Ventures & Visionary Leadership",
-    description:
-      "Milestones from boardrooms to groundbreakings — capturing the entrepreneurial spirit and strategic vision that built institutions and transformed industries.",
-  },
-  {
-    id: "hkn",
-    label: "Hindu Kalvi Nilayam",
-    title: "Hindu Kalvi Nilayam",
-    description:
-      "Dedicated to the pursuit of knowledge rooted in tradition — moments from the classrooms, ceremonies, and cultural events that nurture young minds with values and wisdom.",
-  },
-  {
-    id: "awards",
-    label: "Awards & Recognition",
-    title: "Honours Bestowed, Excellence Acknowledged",
-    description:
-      "A gallery of recognition from peers, institutions, and governments — celebrating achievements that have left an indelible mark on society and inspired generations.",
-  },
-  {
-    id: "social",
-    label: "Social & Community",
-    title: "Social & Community Activities",
-    description:
-      "From rural outreach to urban initiatives — documenting the relentless commitment to uplift communities, champion causes, and stand beside those who need it most.",
-  },
-  {
-    id: "personal",
-    label: "Personal & Legacy",
-    title: "Personal Moments & Enduring Legacy",
-    description:
-      "Intimate glimpses behind the public persona — family, reflection, celebration, and the quiet moments that shaped the character of a remarkable individual.",
-  },
-];
+/* ─── Keys array to safely pull from dictionary maps ─── */
+const TAB_IDS = ["all", "business", "hkn", "awards", "social", "personal"];
 
 /* ─── Image Data ────────────────────────────────────────── */
 const IMAGES = {
   all: [
-    { id: 1,  src: require("../Assets/arun-kumar.jpg"),  alt: "Moment 1"  },
-    { id: 2,  src: require("../Assets/arun-kumar1.jpg"), alt: "Moment 2"  },
-    { id: 3,  src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 3"  },
-    { id: 4,  src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 4"  },
-    { id: 5,  src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 5"  },
-    { id: 6,  src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 6"  },
-    { id: 7,  src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 7"  },
-    { id: 8,  src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 8"  },
-    { id: 9,  src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 9"  },
-    { id: 10, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 10" },
-    { id: 11, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 11" },
-    { id: 12, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 12" },
-    { id: 13, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 13" },
-    { id: 14, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 14" },
-    { id: 15, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 15" },
-    { id: 16, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 16" },
-    { id: 17, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 17" },
-    { id: 18, src: require("../Assets/arun-kumar2.jpg"), alt: "Moment 18" },
+    { id: 1, src: require("../Assets/arun-kumar.jpg"), alt: "Moment 1" },
+    { id: 2, src: require("../Assets/leader.jpeg"), alt: "Moment 2" },
+    { id: 3, src: require("../Assets/pl13.jpeg"), alt: "Moment 3" },
+    { id: 4, src: require("../Assets/hk9.jpg"), alt: "Moment 4" },
+    { id: 5, src: require("../Assets/a11.JPG"), alt: "Moment 5" },
+    { id: 6, src: require("../Assets/ak2.jpg"), alt: "Moment 6" },
+    { id: 7, src: require("../Assets/arun-kumar7.jpeg"), alt: "Moment 7" },
+    { id: 8, src: require("../Assets/hk10.jpg"), alt: "Moment 8" },
+    { id: 9, src: require("../Assets/pk4.png"), alt: "Moment 9" },
+    { id: 10, src: require("../Assets/a15.JPG"), alt: "Moment 10" },
+    { id: 11, src: require("../Assets/arun-kumar5.jpg"), alt: "Moment 11" },
+    { id: 12, src: require("../Assets/hk33.jpg"), alt: "Moment 12" },
+    { id: 13, src: require("../Assets/pk9.png"), alt: "Moment 13" },
+    { id: 14, src: require("../Assets/pl15.png"), alt: "Moment 14" },
+    { id: 15, src: require("../Assets/arun-kumar9.JPG"), alt: "Moment 15" },
+    { id: 16, src: require("../Assets/hk32.jpg"), alt: "Moment 16" },
+    { id: 17, src: require("../Assets/a12.JPG"), alt: "Moment 17" },
+    { id: 18, src: require("../Assets/arun.jpeg"), alt: "Moment 18" },
   ],
   business: [
-    { id: 1,  src: require("../Assets/arun-kumar.jpg"),  alt: "Business 1"  },
-    { id: 2,  src: require("../Assets/arun-kumar1.jpg"), alt: "Business 2"  },
-    { id: 3,  src: require("../Assets/arun-kumar2.jpg"), alt: "Business 3"  },
-    { id: 4,  src: require("../Assets/arun-kumar2.jpg"), alt: "Business 4"  },
-    { id: 5,  src: require("../Assets/arun-kumar2.jpg"), alt: "Business 5"  },
-    { id: 6,  src: require("../Assets/arun-kumar2.jpg"), alt: "Business 6"  },
-    { id: 7,  src: require("../Assets/arun-kumar2.jpg"), alt: "Business 7"  },
-    { id: 8,  src: require("../Assets/arun-kumar2.jpg"), alt: "Business 8"  },
-    { id: 9,  src: require("../Assets/arun-kumar2.jpg"), alt: "Business 9"  },
-    { id: 10, src: require("../Assets/arun-kumar2.jpg"), alt: "Business 10" },
-    { id: 11, src: require("../Assets/arun-kumar2.jpg"), alt: "Business 11" },
-    { id: 12, src: require("../Assets/arun-kumar2.jpg"), alt: "Business 12" },
+    { id: 1, src: require("../Assets/b1.JPG"), alt: "Business 1" },
+    { id: 2, src: require("../Assets/b2.JPG"), alt: "Business 2" },
+    { id: 3, src: require("../Assets/b3.JPG"), alt: "Business 3" },
+    { id: 4, src: require("../Assets/b4.JPG"), alt: "Business 4" },
+    { id: 5, src: require("../Assets/b5.JPG"), alt: "Business 5" },
+    { id: 6, src: require("../Assets/ak16.jpeg"), alt: "Business 6" },
+    { id: 7, src: require("../Assets/ak17.jpg"), alt: "Business 7" },
+    { id: 8, src: require("../Assets/pk38.jpg"), alt: "Business 8" },
+    { id: 9, src: require("../Assets/pl14.JPG"), alt: "Business 9" },
+    { id: 10, src: require("../Assets/a14.JPG"), alt: "Business 10" },
+    { id: 11, src: require("../Assets/arun-kumar9.JPG"), alt: "Business 11" },
+    { id: 12, src: require("../Assets/arun.jpeg"), alt: "Business 12" },
   ],
   hkn: [
-    { id: 1,  src: require("../Assets/arun-kumar.jpg"),  alt: "HKN 1"  },
-    { id: 2,  src: require("../Assets/arun-kumar1.jpg"), alt: "HKN 2"  },
-    { id: 3,  src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 3"  },
-    { id: 4,  src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 4"  },
-    { id: 5,  src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 5"  },
-    { id: 6,  src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 6"  },
-    { id: 7,  src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 7"  },
-    { id: 8,  src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 8"  },
-    { id: 9,  src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 9"  },
-    { id: 10, src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 10" },
-    { id: 11, src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 11" },
-    { id: 12, src: require("../Assets/arun-kumar2.jpg"), alt: "HKN 12" },
+    { id: 1, src: require("../Assets/hk1.jpg"), alt: "HKN 1" },
+    { id: 2, src: require("../Assets/hk2.jpg"), alt: "HKN 2" },
+    { id: 3, src: require("../Assets/hk3.jpg"), alt: "HKN 3" },
+    { id: 4, src: require("../Assets/hk4.jpg"), alt: "HKN 4" },
+    { id: 5, src: require("../Assets/hk5.jpg"), alt: "HKN 5" },
+    { id: 6, src: require("../Assets/hk6.jpg"), alt: "HKN 6" },
+    { id: 7, src: require("../Assets/hk7.jpg"), alt: "HKN 7" },
+    { id: 8, src: require("../Assets/hk20.jpg"), alt: "HKN 8" },
+    { id: 9, src: require("../Assets/hk9.jpg"), alt: "HKN 9" },
+    { id: 10, src: require("../Assets/hk10.jpg"), alt: "HKN 10" },
+    { id: 11, src: require("../Assets/hk11.jpg"), alt: "HKN 11" },
+    { id: 12, src: require("../Assets/hk12.jpg"), alt: "HKN 12" },
+    { id: 13, src: require("../Assets/hk13.jpg"), alt: "HKN 13" },
+    { id: 14, src: require("../Assets/hk14.jpg"), alt: "HKN 14" },
+    { id: 15, src: require("../Assets/hk15.jpg"), alt: "HKN 15" },
+    { id: 16, src: require("../Assets/hk16.jpg"), alt: "HKN 16" },
+    { id: 17, src: require("../Assets/hk17.jpg"), alt: "HKN 17" },
+    { id: 19, src: require("../Assets/hk19.jpg"), alt: "HKN 19" },
+    { id: 20, src: require("../Assets/hk20.jpg"), alt: "HKN 20" },
+    { id: 21, src: require("../Assets/hk21.jpg"), alt: "HKN 21" },
+    { id: 22, src: require("../Assets/hk22.jpg"), alt: "HKN 22" },
+    { id: 23, src: require("../Assets/hk23.jpg"), alt: "HKN 23" },
+    { id: 24, src: require("../Assets/hk24.jpg"), alt: "HKN 24" },
+    { id: 25, src: require("../Assets/hk25.jpg"), alt: "HKN 25" },
+    { id: 26, src: require("../Assets/hk26.jpg"), alt: "HKN 26" },
+    { id: 27, src: require("../Assets/hk27.jpg"), alt: "HKN 27" },
+    { id: 28, src: require("../Assets/hk28.jpg"), alt: "HKN 28" },
+    { id: 29, src: require("../Assets/hk29.jpg"), alt: "HKN 29" },
+    { id: 30, src: require("../Assets/hk30.jpg"), alt: "HKN 30" },
+    { id: 31, src: require("../Assets/hk31.jpg"), alt: "HKN 31" },
+    { id: 32, src: require("../Assets/hk32.jpg"), alt: "HKN 32" },
+    { id: 34, src: require("../Assets/hk34.jpg"), alt: "HKN 34" },
+    { id: 35, src: require("../Assets/hk35.jpg"), alt: "HKN 35" },
+    { id: 36, src: require("../Assets/hk36.jpg"), alt: "HKN 36" },
+    { id: 37, src: require("../Assets/hk37.jpg"), alt: "HKN 37" },
+    { id: 38, src: require("../Assets/hk38.jpg"), alt: "HKN 38" },
   ],
   awards: [
-    { id: 1,  src: require("../Assets/arun-kumar.jpg"),  alt: "Award 1"  },
-    { id: 2,  src: require("../Assets/arun-kumar1.jpg"), alt: "Award 2"  },
-    { id: 3,  src: require("../Assets/arun-kumar2.jpg"), alt: "Award 3"  },
-    { id: 4,  src: require("../Assets/arun-kumar2.jpg"), alt: "Award 4"  },
-    { id: 5,  src: require("../Assets/arun-kumar2.jpg"), alt: "Award 5"  },
-    { id: 6,  src: require("../Assets/arun-kumar2.jpg"), alt: "Award 6"  },
-    { id: 7,  src: require("../Assets/arun-kumar2.jpg"), alt: "Award 7"  },
-    { id: 8,  src: require("../Assets/arun-kumar2.jpg"), alt: "Award 8"  },
-    { id: 9,  src: require("../Assets/arun-kumar2.jpg"), alt: "Award 9"  },
-    { id: 10, src: require("../Assets/arun-kumar2.jpg"), alt: "Award 10" },
-    { id: 11, src: require("../Assets/arun-kumar2.jpg"), alt: "Award 11" },
-    { id: 12, src: require("../Assets/arun-kumar2.jpg"), alt: "Award 12" },
+    { id: 1, src: require("../Assets/a1.png"), alt: "Award 1" },
+    { id: 5, src: require("../Assets/a5.png"), alt: "Award 5" },
+    { id: 3, src: require("../Assets/a3.png"), alt: "Award 3" },
+    { id: 4, src: require("../Assets/a4.png"), alt: "Award 4" },
+    { id: 2, src: require("../Assets/a2.png"), alt: "Award 2" },
+    { id: 6, src: require("../Assets/a6.png"), alt: "Award 6" },
+    { id: 7, src: require("../Assets/a7.png"), alt: "Award 7" },
+    { id: 8, src: require("../Assets/a8.png"), alt: "Award 8" },
+    { id: 9, src: require("../Assets/a9.jpg"), alt: "Award 9" },
+    { id: 10, src: require("../Assets/a10.jpg"), alt: "Award 10" },
+    { id: 11, src: require("../Assets/a11.JPG"), alt: "Award 11" },
+    { id: 13, src: require("../Assets/a13.JPG"), alt: "Award 13" },
+    { id: 14, src: require("../Assets/a14.JPG"), alt: "Award 14" },
+    { id: 15, src: require("../Assets/a15.JPG"), alt: "Award 15" },
   ],
   social: [
-    { id: 1,  src: require("../Assets/arun-kumar.jpg"),  alt: "Social 1"  },
-    { id: 2,  src: require("../Assets/arun-kumar1.jpg"), alt: "Social 2"  },
-    { id: 3,  src: require("../Assets/arun-kumar2.jpg"), alt: "Social 3"  },
-    { id: 4,  src: require("../Assets/arun-kumar2.jpg"), alt: "Social 4"  },
-    { id: 5,  src: require("../Assets/arun-kumar2.jpg"), alt: "Social 5"  },
-    { id: 6,  src: require("../Assets/arun-kumar2.jpg"), alt: "Social 6"  },
-    { id: 7,  src: require("../Assets/arun-kumar2.jpg"), alt: "Social 7"  },
-    { id: 8,  src: require("../Assets/arun-kumar2.jpg"), alt: "Social 8"  },
-    { id: 9,  src: require("../Assets/arun-kumar2.jpg"), alt: "Social 9"  },
-    { id: 10, src: require("../Assets/arun-kumar2.jpg"), alt: "Social 10" },
-    { id: 11, src: require("../Assets/arun-kumar2.jpg"), alt: "Social 11" },
-    { id: 12, src: require("../Assets/arun-kumar2.jpg"), alt: "Social 12" },
+    { id: 1, src: require("../Assets/pk1.png"), alt: "Social 1" },
+    { id: 2, src: require("../Assets/pk2.png"), alt: "Social 2" },
+    { id: 3, src: require("../Assets/pk3.png"), alt: "Social 3" },
+    { id: 4, src: require("../Assets/pk4.png"), alt: "Social 4" },
+    { id: 5, src: require("../Assets/pk5.png"), alt: "Social 5" },
+    { id: 6, src: require("../Assets/pk6.png"), alt: "Social 6" },
+    { id: 7, src: require("../Assets/pk7.png"), alt: "Social 7" },
+    { id: 9, src: require("../Assets/pk9.png"), alt: "Social 9" },
+    { id: 10, src: require("../Assets/pk10.png"), alt: "Social 10" },
+    { id: 11, src: require("../Assets/pk11.png"), alt: "Social 11" },
+    { id: 12, src: require("../Assets/pk12.png"), alt: "Social 12" },
+    { id: 13, src: require("../Assets/pk13.png"), alt: "Social 13" },
+    { id: 14, src: require("../Assets/pk14.png"), alt: "Social 14" },
+    { id: 15, src: require("../Assets/pk15.png"), alt: "Social 15" },
+    { id: 16, src: require("../Assets/pk16.png"), alt: "Social 16" },
+    { id: 17, src: require("../Assets/pk17.png"), alt: "Social 17" },
+    { id: 18, src: require("../Assets/pk18.png"), alt: "Social 18" },
+    { id: 19, src: require("../Assets/pk19.png"), alt: "Social 19" },
+    { id: 20, src: require("../Assets/pk20.png"), alt: "Social 20" },
+    { id: 21, src: require("../Assets/pk21.png"), alt: "Social 21" },
+    { id: 23, src: require("../Assets/pk23.png"), alt: "Social 23" },
+    { id: 24, src: require("../Assets/pk24.png"), alt: "Social 24" },
+    { id: 25, src: require("../Assets/pk25.png"), alt: "Social 25" },
+    { id: 26, src: require("../Assets/pk26.png"), alt: "Social 26" },
+    { id: 27, src: require("../Assets/pk27.png"), alt: "Social 27" },
+    { id: 28, src: require("../Assets/pk28.png"), alt: "Social 28" },
+    { id: 29, src: require("../Assets/pk29.png"), alt: "Social 29" },
+    { id: 30, src: require("../Assets/pk30.png"), alt: "Social 30" },
+    { id: 31, src: require("../Assets/pk31.png"), alt: "Social 31" },
+    { id: 32, src: require("../Assets/pk32.png"), alt: "Social 32" },
+    { id: 33, src: require("../Assets/pk33.png"), alt: "Social 33" },
+    { id: 34, src: require("../Assets/pk34.png"), alt: "Social 34" },
+    { id: 37, src: require("../Assets/pk37.jpg"), alt: "Social 37" },
+    { id: 38, src: require("../Assets/pk38.jpg"), alt: "Social 38" },
+    { id: 39, src: require("../Assets/pk39.jpg"), alt: "Social 39" },
+    { id: 40, src: require("../Assets/pk40.jpg"), alt: "Social 40" },
+    { id: 42, src: require("../Assets/pk42.jpg"), alt: "Social 42" },
+    { id: 43, src: require("../Assets/pk43.jpg"), alt: "Social 43" },
+    { id: 44, src: require("../Assets/pk44.jpg"), alt: "Social 43" },
+    { id: 45, src: require("../Assets/pk45.jpg"), alt: "Social 45" },
+    { id: 46, src: require("../Assets/pk46.jpg"), alt: "Social 46" },
+    { id: 47, src: require("../Assets/pk47.jpg"), alt: "Social 47" },
+    { id: 48, src: require("../Assets/pk48.jpg"), alt: "Social 48" },
+    { id: 49, src: require("../Assets/pk49.jpg"), alt: "Social 49" },
+    { id: 51, src: require("../Assets/pk51.jpg"), alt: "Social 51" },
+    { id: 52, src: require("../Assets/pk52.jpg"), alt: "Social 52" },
+    { id: 53, src: require("../Assets/pk53.jpg"), alt: "Social 53" },
+    { id: 54, src: require("../Assets/pk54.jpg"), alt: "Social 54" },
+    { id: 55, src: require("../Assets/pk55.jpg"), alt: "Social 55" },
+    { id: 57, src: require("../Assets/pk57.jpg"), alt: "Social 57" },
+    { id: 58, src: require("../Assets/pk58.jpg"), alt: "Social 58" },
+    { id: 59, src: require("../Assets/pk59.jpg"), alt: "Social 59" },
+    { id: 60, src: require("../Assets/pk60.jpg"), alt: "Social 60" },
   ],
   personal: [
-    { id: 1,  src: require("../Assets/arun-kumar.jpg"),  alt: "Personal 1"  },
-    { id: 2,  src: require("../Assets/arun-kumar1.jpg"), alt: "Personal 2"  },
-    { id: 3,  src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 3"  },
-    { id: 4,  src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 4"  },
-    { id: 5,  src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 5"  },
-    { id: 6,  src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 6"  },
-    { id: 7,  src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 7"  },
-    { id: 8,  src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 8"  },
-    { id: 9,  src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 9"  },
-    { id: 10, src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 10" },
-    { id: 11, src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 11" },
-    { id: 12, src: require("../Assets/arun-kumar2.jpg"), alt: "Personal 12" },
+    { id: 1, src: require("../Assets/p1.jpg"), alt: "Personal 1" },
+    { id: 2, src: require("../Assets/p2.jpg"), alt: "Personal 2" },
+    { id: 3, src: require("../Assets/p3.jpg"), alt: "Personal 3" },
+    { id: 4, src: require("../Assets/p4.jpg"), alt: "Personal 4" },
+    { id: 5, src: require("../Assets/p5.jpg"), alt: "Personal 5" },
+    { id: 6, src: require("../Assets/p6.jpg"), alt: "Personal 6" },
+    { id: 7, src: require("../Assets/p7.jpg"), alt: "Personal 7" },
+    { id: 8, src: require("../Assets/p8.jpg"), alt: "Personal 8" },
+    { id: 9, src: require("../Assets/p9.jpg"), alt: "Personal 9" },
+    { id: 10, src: require("../Assets/p10.jpg"), alt: "Personal 10" },
+    { id: 11, src: require("../Assets/p11.jpeg"), alt: "Personal 11" },
+    { id: 12, src: require("../Assets/p12.jpeg"), alt: "Personal 12" },
   ],
 };
 
-const CARDS_PER_PAGE = 6; // 2 rows × 3 cols
+const CARDS_PER_PAGE = 6;
 
 /* ─── Lightbox ───────────────────────────────────────────── */
 function Lightbox({ images, index, onClose, onPrev, onNext }) {
   if (index === null) return null;
   return (
     <div className="picture-lightbox-overlay" onClick={onClose}>
-      <button className="picture-lightbox-close" onClick={onClose} aria-label="Close">✕</button>
+      <button
+        className="picture-lightbox-close"
+        onClick={onClose}
+        aria-label="Close"
+      >
+        ✕
+      </button>
       <button
         className="picture-lightbox-arrow picture-lightbox-arrow--left"
-        onClick={(e) => { e.stopPropagation(); onPrev(); }}
+        onClick={(e) => {
+          e.stopPropagation();
+          onPrev();
+        }}
         aria-label="Previous"
-      >‹</button>
-      <div className="picture-lightbox-image-wrap" onClick={(e) => e.stopPropagation()}>
-        <img src={images[index].src} alt={images[index].alt} className="picture-lightbox-img" />
-        <p className="picture-lightbox-counter">{index + 1} / {images.length}</p>
+      >
+        ‹
+      </button>
+      <div
+        className="picture-lightbox-image-wrap"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <img
+          src={images[index].src}
+          alt={images[index].alt}
+          className="picture-lightbox-img"
+        />
+        <p className="picture-lightbox-counter">
+          {index + 1} / {images.length}
+        </p>
       </div>
       <button
         className="picture-lightbox-arrow picture-lightbox-arrow--right"
-        onClick={(e) => { e.stopPropagation(); onNext(); }}
+        onClick={(e) => {
+          e.stopPropagation();
+          onNext();
+        }}
         aria-label="Next"
-      >›</button>
+      >
+        ›
+      </button>
     </div>
   );
 }
 
 /* ─── Main Component ─────────────────────────────────────── */
 export default function Pictures() {
-  const [activeTab, setActiveTab]       = useState("all");
-  const [page, setPage]                 = useState(0);
-  const [animating, setAnimating]       = useState(false);
-  const [slideDir, setSlideDir]         = useState("right"); // "right" | "left"
+  const { t } = useLanguage();
+  const [activeTab, setActiveTab] = useState("all");
+  const [page, setPage] = useState(0);
+  const [animating, setAnimating] = useState(false);
+  const [slideDir, setSlideDir] = useState("right");
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
-  const currentTab = TABS.find((t) => t.id === activeTab);
-  const images     = IMAGES[activeTab] || [];
+  const localCopy = t.pictures || {};
+  const tabSchema = localCopy.tabs || {};
+  
+  // Resolve runtime attributes for the selected node block
+  const currentTabContent = tabSchema[activeTab] || { title: "", description: "" };
+
+  const images = IMAGES[activeTab] || [];
   const totalPages = Math.ceil(images.length / CARDS_PER_PAGE);
-  const pageImages = images.slice(page * CARDS_PER_PAGE, (page + 1) * CARDS_PER_PAGE);
+  const pageImages = images.slice(
+    page * CARDS_PER_PAGE,
+    (page + 1) * CARDS_PER_PAGE,
+  );
 
   /* ── tab switch ── */
   const handleTabChange = (id) => {
@@ -204,16 +263,17 @@ export default function Pictures() {
   };
 
   /* ── lightbox ── */
-  const openLightbox  = (localIdx) => setLightboxIndex(page * CARDS_PER_PAGE + localIdx);
+  const openLightbox = (localIdx) =>
+    setLightboxIndex(page * CARDS_PER_PAGE + localIdx);
   const closeLightbox = () => setLightboxIndex(null);
-  const prevImage     = () => setLightboxIndex((i) => (i - 1 + images.length) % images.length);
-  const nextImage     = () => setLightboxIndex((i) => (i + 1) % images.length);
+  const prevImage = () =>
+    setLightboxIndex((i) => (i - 1 + images.length) % images.length);
+  const nextImage = () => setLightboxIndex((i) => (i + 1) % images.length);
 
   const gridClass = `picture-grid${animating ? ` picture-grid--exit-${slideDir}` : ""}`;
 
   return (
     <section className="picture-section">
-
       {/* ── Decorative top rule ── */}
       <div className="picture-rule" aria-hidden="true">
         <span className="picture-rule__line" />
@@ -222,41 +282,45 @@ export default function Pictures() {
       </div>
 
       {/* ── Header ── */}
-      <div className={`picture-header${animating ? " picture-header--fade" : ""}`}>
-        <p className="picture-eyebrow">Photo Gallery</p>
+      <div
+        className={`picture-header${animating ? " picture-header--fade" : ""}`}
+      >
+        <p className="picture-eyebrow">{localCopy.eyebrow}</p>
         <h2 className="picture-title">
-  {currentTab.title.split(" ").map((word, index) => (
-    <span key={index}>
-      {word}&nbsp;
-    </span>
-  ))}
-</h2>
+          {currentTabContent.title.split(" ").map((word, index) => (
+            <span key={index}>{word}&nbsp;</span>
+          ))}
+        </h2>
       </div>
 
       {/* ── Tabs ── */}
       <div className="picture-tabs" role="tablist">
-        {TABS.map((tab) => (
-          <button
-            key={tab.id}
-            role="tab"
-            aria-selected={activeTab === tab.id}
-            className={`picture-tab${activeTab === tab.id ? " picture-tab--active" : ""}`}
-            onClick={() => handleTabChange(tab.id)}
-          >
-            {tab.label}
-          </button>
-        ))}
+        {TAB_IDS.map((id) => {
+          const tabLabel = tabSchema[id]?.label || id;
+          return (
+            <button
+              key={id}
+              role="tab"
+              aria-selected={activeTab === id}
+              className={`picture-tab${activeTab === id ? " picture-tab--active" : ""}`}
+              onClick={() => handleTabChange(id)}
+            >
+              {tabLabel}
+            </button>
+          );
+        })}
       </div>
 
       {/* ── Grid + Side Arrows ── */}
       <div className="picture-stage">
-
         {/* Left arrow */}
         <button
           className={`picture-nav picture-nav--left${page === 0 ? " picture-nav--hidden" : ""}`}
           onClick={() => goPage(-1)}
           aria-label="Previous page"
-        >‹</button>
+        >
+          ‹
+        </button>
 
         {/* 2×3 grid */}
         <div className={gridClass}>
@@ -285,8 +349,9 @@ export default function Pictures() {
           className={`picture-nav picture-nav--right${page >= totalPages - 1 ? " picture-nav--hidden" : ""}`}
           onClick={() => goPage(1)}
           aria-label="Next page"
-        >›</button>
-
+        >
+          ›
+        </button>
       </div>
 
       {/* ── Dot indicators ── */}
@@ -295,17 +360,26 @@ export default function Pictures() {
           <button
             key={i}
             className={`picture-dot${i === page ? " picture-dot--active" : ""}`}
-            onClick={() => { setSlideDir(i > page ? "right" : "left"); setAnimating(true); setTimeout(() => { setPage(i); setAnimating(false); }, 280); }}
+            onClick={() => {
+              setSlideDir(i > page ? "right" : "left");
+              setAnimating(true);
+              setTimeout(() => {
+                setPage(i);
+                setAnimating(false);
+              }, 280);
+            }}
             aria-label={`Page ${i + 1}`}
           />
         ))}
       </div>
 
       {/* ── Description ── */}
-      <div className={`picture-description${animating ? " picture-description--fade" : ""}`}>
+      <div
+        className={`picture-description${animating ? " picture-description--fade" : ""}`}
+      >
         <div className="picture-description__inner">
           <span className="picture-description__ornament">✦</span>
-          <p>{currentTab.description}</p>
+          <p>{currentTabContent.description}</p>
           <span className="picture-description__ornament">✦</span>
         </div>
       </div>

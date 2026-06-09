@@ -1,8 +1,27 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useMemo } from "react";
 import "../Style/Politicalhero.css";
+import { useLanguage } from "../Context/Languagecontext";
+
+// Structural configuration data arrays kept static outside render execution scope
+const METRICS_LAYOUT_STRUCTURE = [
+  { id: "experience", num: "3+" },
+  { id: "accolades", num: "12" },
+  { id: "transformed", num: "50K+" },
+];
 
 const PoliticalHero = () => {
   const heroRef = useRef(null);
+  const { t, lang } = useLanguage();
+  const heroData = t.politicalHero;
+
+  /* ── Structural Assembly combining Translation Objects with Mapped Quantities ── */
+  const localizedMetrics = useMemo(() => {
+    const rawMetricsCopy = heroData?.metrics || {};
+    return METRICS_LAYOUT_STRUCTURE.map((metric) => ({
+      ...metric,
+      label: rawMetricsCopy[metric.id] || "",
+    }));
+  }, [heroData]);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -18,11 +37,11 @@ const PoliticalHero = () => {
   }, []);
 
   return (
-    <section className="Political-hero" ref={heroRef}>
+    <section className={`Political-hero ${lang === 'ta' ? 'Political-hero--tamil' : ''}`} ref={heroRef}>
       {/* ── Ambient background layers ── */}
-      <div className="ph-bg-layer ph-bg-vignette" />
-      <div className="ph-bg-layer ph-bg-grain" />
-      <div className="ph-bg-layer ph-bg-radial" />
+      <div className="ph-bg-layer ph-bg-vignette" aria-hidden="true" />
+      <div className="ph-bg-layer ph-bg-grain" aria-hidden="true" />
+      <div className="ph-bg-layer ph-bg-radial" aria-hidden="true" />
 
       {/* ── Decorative corner ornaments ── */}
       <svg
@@ -30,6 +49,7 @@ const PoliticalHero = () => {
         viewBox="0 0 120 120"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
       >
         <path
           d="M10 110 Q10 10 110 10"
@@ -54,6 +74,7 @@ const PoliticalHero = () => {
         viewBox="0 0 120 120"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
       >
         <path
           d="M110 110 Q110 10 10 10"
@@ -74,49 +95,40 @@ const PoliticalHero = () => {
 
       {/* ── Floating gold particles ── */}
       {[...Array(12)].map((_, i) => (
-        <span key={i} className={`ph-particle ph-particle--${i + 1}`} />
+        <span key={i} className={`ph-particle ph-particle--${i + 1}`} aria-hidden="true" />
       ))}
 
       {/* ── Hero Content ── */}
       <div className="ph-content">
         {/* Eyebrow label */}
         <div className="ph-eyebrow">
-          <span className="ph-eyebrow__line" />
-          <span className="ph-eyebrow__text">
-            The Purpose Behind the Leadership
-          </span>
-          <span className="ph-eyebrow__line" />
+          <span className="ph-eyebrow__line" aria-hidden="true" />
+          <span className="ph-eyebrow__text">{heroData?.eyebrow}</span>
+          <span className="ph-eyebrow__line" aria-hidden="true" />
         </div>
 
-        {/* Main headline */}
+        {/* Main headline structure dynamically structured splits */}
         <h1 className="ph-title">
           <span className="ph-title__row">
-            <span className="ph-word ph-word--1">Lead</span>
-            <span className="ph-word ph-word--2">With</span>
-            <span className="ph-word ph-word--serif ph-word--3">Purpose.</span>
+            <span className="ph-word ph-word--1">{heroData?.title?.row1?.word1}</span>
+            <span className="ph-word ph-word--2">{heroData?.title?.row1?.word2}</span>
+            <span className="ph-word ph-word--serif ph-word--3">{heroData?.title?.row1?.word3}</span>
           </span>
           <span className="ph-title__row">
-            <span className="ph-word ph-word--4">Serve</span>
-            <span className="ph-word ph-word--5">With</span>
-            <span className="ph-word ph-word--serif ph-word--6">Heart.</span>
+            <span className="ph-word ph-word--4">{heroData?.title?.row2?.word1}</span>
+            <span className="ph-word ph-word--5">{heroData?.title?.row2?.word2}</span>
+            <span className="ph-word ph-word--serif ph-word--6">{heroData?.title?.row2?.word3}</span>
           </span>
         </h1>
 
         {/* Sub-copy */}
-        <p className="ph-subtitle">
-          A story shaped by vision, service, and a steadfast commitment to
-          people — building trust, empowering communities, and inspiring change.
-        </p>
+        <p className="ph-subtitle">{heroData?.subTitle}</p>
 
-        {/* Stats — single horizontal row with dividers */}
+        {/* Stats Grid Platform — single horizontal row with dividers */}
         <div className="ph-stats">
-          {[
-            { num: "3+", label: "Decades of Excellence" },
-            { num: "12", label: "Industry Accolades" },
-            { num: "50K+", label: "Lives Transformed" },
-          ].map(({ num, label }, i) => (
-            <React.Fragment key={label}>
-              {i > 0 && <span className="ph-stat-divider" />}
+          {localizedMetrics.map(({ id, num, label }, i) => (
+            <React.Fragment key={id}>
+              {i > 0 && <span className="ph-stat-divider" aria-hidden="true" />}
               <div
                 className="ph-stat"
                 style={{ "--stat-delay": `${1.0 + i * 0.15}s` }}
@@ -129,8 +141,8 @@ const PoliticalHero = () => {
         </div>
       </div>
 
-      {/* ── Bottom wave curve ── */}
-      <div className="ph-wave-wrap">
+      {/* ── Bottom wave curve vector alignment ── */}
+      <div className="ph-wave-wrap" aria-hidden="true">
         <svg
           className="ph-wave"
           viewBox="0 0 1440 110"

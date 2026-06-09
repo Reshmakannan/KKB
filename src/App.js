@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 
+import { LanguageProvider } from "./Context/Languagecontext";
 import ScrollToTop from "./Components/Scrolltotop";
 import Navbar from "./Components/Navbar";
 import Footer from "./Components/Footer";
@@ -37,14 +38,14 @@ function AnimatedRoutes() {
 
 function App() {
   return (
-    <Router>
-      <ScrollToTop />
-      <Navbar />
-
-      <AnimatedRoutes />
-
-      <Footer />
-    </Router>
+    <LanguageProvider>
+      <Router>
+        <ScrollToTop />
+        <Navbar />
+        <AnimatedRoutes />
+        <Footer />
+      </Router>
+    </LanguageProvider>
   );
 }
 

@@ -292,7 +292,7 @@
 /* Image zoom entrance */
 @keyframes imgReveal {
   from {
-    transform: scale(1.08);
+    transform: scale(1.02);
   }
   to {
     transform: scale(1);
@@ -620,17 +620,22 @@
 }
 
 /* ════════════════════════════════════════════════════════
-   CG — 768px
+   CG — 768px PERFECT TABLET LAYOUT
 ════════════════════════════════════════════════════════ */
 
 @media (max-width: 768px) {
 
   .cg {
-    padding: 3.5rem 1.2rem;
+    padding: 4rem 1.25rem;
   }
 
+  .cg__container {
+    width: 100%;
+  }
+
+  /* Header */
   .cg__header {
-    max-width: 100%;
+    max-width: 650px;
     margin-bottom: 2rem;
   }
 
@@ -640,56 +645,270 @@
 
   .cg__intro {
     font-size: 0.88rem;
+    max-width: 550px;
   }
 
+  /* Deck */
   .cg__deck {
-    height: 660px;
+    height: 420px;
   }
 
   .cg__card {
     width: 100%;
-    height: 620px;
-    grid-template-columns: 1fr;
+    height: 390px;
+    left: 50%;
+    grid-template-columns: 45% 55%;
+    border-radius: 14px;
   }
 
   .cg__card--o0 {
-    top: 34px;
+    top: 28px;
+    z-index: 10;
   }
 
   .cg__card--o1 {
-    top: 20px;
+    top: 16px;
+    opacity: 0.55;
   }
 
   .cg__card--o2 {
-    top: 10px;
+    top: 8px;
+    opacity: 0.3;
   }
 
   .cg__card--o3 {
     top: 0;
+    opacity: 0.15;
   }
 
+  /* Image */
   .cg__media {
-    height: 280px;
+    height: 100%;
   }
 
+  .cg__media img {
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .cg__img-badge {
+    font-size: 0.56rem;
+  }
+
+  /* Content */
   .cg__body {
-    padding: 1.4rem;
+    padding: 1.2rem;
+  }
+
+  .cg__eyebrow-label {
+    font-size: 0.54rem;
+    margin-bottom: 0.4rem;
   }
 
   .cg__card-title {
-    font-size: 1.4rem;
+    font-size: 1.25rem;
+    line-height: 1.2;
+    margin-bottom: 0.55rem;
   }
 
   .cg__desc {
+    font-size: 0.78rem;
+    line-height: 1.65;
     -webkit-line-clamp: 5;
-    font-size: 0.85rem;
   }
 
   .cg__hl {
-    font-size: 0.8rem;
+    font-size: 0.72rem;
+    margin-top: 0.6rem;
+    padding-top: 0.6rem;
   }
 
+  /* Controls */
   .cg__controls {
     margin-top: 2rem;
+    gap: 1rem;
+  }
+
+  .cg__arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .cg__pip {
+    width: 6px;
+    height: 6px;
+  }
+
+  .cg__pip--on {
+    width: 20px;
+  }
+
+  .cg__divider {
+    width: min(280px, 85%);
+    margin-top: 1.8rem;
   }
 }
+
+/* ════════════════════════════════════════════════════════
+   CG — 425px PREMIUM MOBILE
+════════════════════════════════════════════════════════ */
+
+@media (max-width: 425px) {
+
+  .cg {
+    padding: 2.8rem 0.9rem;
+  }
+
+  .cg__container {
+    width: 100%;
+  }
+
+  /* Header */
+  .cg__header {
+    max-width: 100%;
+    margin-bottom: 1.8rem;
+  }
+
+  .cg__kicker-row {
+    gap: 0.5rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .cg__rule {
+    max-width: 24px;
+  }
+
+  .cg__kicker {
+    font-size: 0.52rem;
+    letter-spacing: 0.16em;
+  }
+
+  .cg__title {
+    font-size: 1.75rem;
+    line-height: 1.15;
+    margin-bottom: 0.65rem;
+  }
+
+  .cg__intro {
+    font-size: 0.82rem;
+    line-height: 1.7;
+  }
+
+  /* Deck */
+  .cg__deck {
+    height: 540px;
+  }
+
+  .cg__card {
+    width: 100%;
+    height: 500px;
+    left: 50%;
+    grid-template-columns: 1fr;
+    border-radius: 12px;
+  }
+
+  /* Layered effect remains */
+  .cg__card--o0 {
+    top: 24px;
+  }
+
+  .cg__card--o1 {
+    top: 14px;
+    opacity: 0.45;
+  }
+
+  .cg__card--o2 {
+    top: 7px;
+    opacity: 0.22;
+  }
+
+  .cg__card--o3 {
+    top: 0;
+    opacity: 0.1;
+  }
+
+  /* Image */
+  .cg__media {
+    height: 210px;
+  }
+
+  .cg__media img {
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .cg__img-badge {
+    font-size: 0.5rem;
+    padding: 0.22rem 0.45rem;
+    bottom: 10px;
+    left: 10px;
+  }
+
+  /* Content */
+  .cg__body {
+    padding: 0.95rem;
+  }
+
+  .cg__eyebrow-label {
+    font-size: 0.5rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .cg__card-title {
+    font-size: 1.1rem;
+    line-height: 1.25;
+    margin-bottom: 0.45rem;
+  }
+
+  .cg__desc {
+    font-size: 0.76rem;
+    line-height: 1.6;
+    -webkit-line-clamp: 4;
+  }
+
+  .cg__hl {
+    margin-top: 0.55rem;
+    padding-top: 0.55rem;
+    font-size: 0.7rem;
+    line-height: 1.5;
+    -webkit-line-clamp: 2;
+  }
+
+  /* Controls */
+  .cg__controls {
+    gap: 0.8rem;
+    margin-top: 1.5rem;
+  }
+
+  .cg__arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .cg__arrow svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  /* Pips */
+  .cg__pips {
+    gap: 5px;
+  }
+
+  .cg__pip {
+    width: 6px;
+    height: 6px;
+  }
+
+  .cg__pip--on {
+    width: 18px;
+  }
+
+  /* Divider */
+  .cg__divider {
+    width: 85%;
+    margin-top: 1.4rem;
+  }
+}
+
+  

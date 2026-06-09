@@ -1,352 +1,221 @@
-import { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef, useMemo } from "react";
 import "../Style/Book.css";
-import page1Img from "../Assets/Service1.jpg";
-import page2Img from "../Assets/Service2.jpg";
-import page3Img from "../Assets/Service3.jpg";
-import page4Img from "../Assets/Service4.jpg";
+import { useLanguage } from "../Context/Languagecontext";
 
-/* ── Page data ─────────────────────────────────────────────── */
-const pages = [
+import page1Img from "../Assets/book1.png";
+import page2Img from "../Assets/book2.png";
+import page3Img from "../Assets/book3.png";
+import page4Img from "../Assets/book4.jpg";
+
+// Structural data architecture configuration mapped statically outside the component lifecycle scope
+const BOOK_LAYOUT_CONFIG = [
   {
-    id: 1,
-    chapter: "Chapter I",
-    leftTitle: "Hindu Kalvi Nilayam",
-    leftSubtitle: "Roots of a Legacy",
-    leftImage: page1Img,
-    leftQuote:
-      "Education is not the filling of a pail, but the lighting of a fire.",
-    leftAuthor: "— W.B. Yeats",
-    leftBody:
-      "Founded with an unwavering belief that education transforms lives, the Erode Hindu Kalvi Nilayam Trust stands as one of Tamil Nadu's most distinguished educational institutions. Under the visionary leadership of the Balusamy family, the trust has grown from a single school into a constellation of institutions serving thousands.",
-    rightTitle: "Schools Under the Trust",
-    rightItems: [
-      {
-        icon: "🏫",
-        name: "Hindu Kalvi Nilayam Matric Hr. Sec. School",
-        detail: "Mamaranthupalayam, Erode – 04 · Flagship institution",
-      },
-      {
-        icon: "🌐",
-        name: "Hindu Global CBSE School",
-        detail: "Founded 2022 · International-standard CBSE curriculum",
-      },
-      {
-        icon: "🌱",
-        name: "Nursery & Primary School",
-        detail: "Idaiyankattu Valasu, Erode",
-      },
-      {
-        icon: "🌱",
-        name: "Nursery & Primary School",
-        detail: "Surampatti – 2, Erode",
-      },
-      {
-        icon: "🌱",
-        name: "Nursery & Primary School",
-        detail: "Periyar Nagar, Erode",
-      },
-    ],
+    id: "ch1",
+    num: "01",
+    img: page1Img,
+    accentColor: "#6B0C0E",
+    itemIcons: ["🏫", "🌐", "🌱", "🌱", "🌱"],
   },
   {
-    id: 2,
-    chapter: "Chapter II",
-    leftTitle: "Higher Education",
-    leftSubtitle: "Mudaliar Educational Trust",
-    leftImage: page2Img,
-    leftQuote:
-      "The direction in which education starts a man will determine his future.",
-    leftAuthor: "— Plato",
-    leftBody:
-      "As Joint Secretary of the Mudaliar Educational Trust, Arunkumar Balusamy oversees a network of colleges and polytechnics that have shaped the careers of thousands of students across the region. The trust's institutions are beacons of academic excellence and professional training.",
-    rightTitle: "Colleges & Institutions",
-    rightItems: [
-      {
-        icon: "🎓",
-        name: "Erode Arts & Science College",
-        detail: "Rangampalayam, Erode – Government Aided Institution",
-      },
-      {
-        icon: "🎓",
-        name: "Dr. RANM Arts & Science College",
-        detail: "Rangampalayam, Erode – 09",
-      },
-      {
-        icon: "⚙️",
-        name: "EIT Polytechnic College",
-        detail: "Kavundapadi – Technical & Engineering streams",
-      },
-      {
-        icon: "🔧",
-        name: "Kamakshiamman ITI",
-        detail: "Kavundapadi – Industrial Training Institute",
-      },
-    ],
+    id: "ch2",
+    num: "02",
+    img: page2Img,
+    accentColor: "#C9942A",
+    itemIcons: ["🎓", "🎓", "⚙️", "🔧"],
   },
   {
-    id: 3,
-    chapter: "Chapter III",
-    leftTitle: "Impact in Numbers",
-    leftSubtitle: "A Lifetime of Giving",
-    leftImage: page3Img,
-    leftQuote:
-      "The best investment you can make is in the education of another.",
-    leftAuthor: "— Warren Buffett (adapted)",
-    leftBody:
-      "Beyond building institutions, Arunkumar Balusamy's greatest legacy lies in the lives transformed through direct financial support. His philanthropic interventions have broken barriers of poverty, ensured dignity in retirement, and opened doors for the most vulnerable students.",
-    rightTitle: "Financial Impact",
-    rightItems: [
-      {
-        icon: "💰",
-        name: "₹23 Crores in Fee Concessions",
-        detail:
-          "Tuition fee waivers granted to students of Hindu Kalvi Nilayam Matric School",
-      },
-      {
-        icon: "🏅",
-        name: "₹3 Crores in Retirement Benefits",
-        detail:
-          "Gratuity and retirement benefits disbursed to dedicated teachers",
-      },
-      {
-        icon: "🤝",
-        name: "Full Fee Waivers for Orphans",
-        detail:
-          "Complete fee concessions for children who have lost both parents",
-      },
-      {
-        icon: "📚",
-        name: "C.K.K. Trust Scholarships",
-        detail:
-          "Annual scholarships and ₹6 Lakhs spent on literary & academic events",
-      },
-    ],
+    id: "ch3",
+    num: "03",
+    img: page3Img,
+    accentColor: "#6B0C0E",
+    itemIcons: ["💰", "🏅", "🤝", "📚"],
   },
   {
-    id: 4,
-    chapter: "Chapter IV",
-    leftTitle: "Educational Vision",
-    leftSubtitle: "Building Tomorrow's Leaders",
-    leftImage: page4Img,
-    leftQuote:
-      "Educate a woman, you educate a generation; educate a man, you build a nation.",
-    leftAuthor: "— Tamil Proverb (adapted)",
-    leftBody:
-      "Arunkumar Balusamy's educational philosophy transcends mere academics. Through the Alumni Association, he reconnects former students to build lifelong networks. Through world-record competitions in 36 categories at his schools, he instilled confidence and the spirit of excellence in young minds — entries in the Limca, Asian, and Tamilan Books of World Records stand as testament.",
-    rightTitle: "Notable Milestones",
-    rightItems: [
-      {
-        icon: "🏆",
-        name: "World Records (2013)",
-        detail:
-          "36 categories · Limca, Asian & Tamilan Books of World Records",
-      },
-      {
-        icon: "🎓",
-        name: "Hindu Global CBSE School",
-        detail: "Established 2022 — delivering international-standard education",
-      },
-      {
-        icon: "🤝",
-        name: "Alumni Association",
-        detail: "Reconnecting graduates, fostering lifelong community bonds",
-      },
-      {
-        icon: "✍️",
-        name: "C.K.K. Literary Festival",
-        detail: "Annual awards for new writers, debates, and academic lectures",
-      },
-      {
-        icon: "🌍",
-        name: "Global Tamil Contribution",
-        detail: "₹7 Lakhs donated to Tamil Association of Canada",
-      },
-    ],
+    id: "ch4",
+    num: "04",
+    img: page4Img,
+    accentColor: "#C9942A",
+    itemIcons: ["🏆", "🎓", "🤝", "✍️", "🌍"],
   },
 ];
 
-/* ── Main Component ──────────────────────────────────────────── */
 export default function EducationalLegacy() {
-  const [currentPage, setCurrentPage] = useState(0);
-  const [turning, setTurning] = useState(false);
-  const [direction, setDirection] = useState("next");
-  const [imgLoaded, setImgLoaded] = useState(false);
+  const [active, setActive] = useState(0);
   const [visible, setVisible] = useState(false);
+  const [prevActive, setPrevActive] = useState(null);
   const sectionRef = useRef(null);
-  const bookRef = useRef(null);
 
-  /* Intersection observer for section entrance */
+  const { t, lang } = useLanguage();
+  const legacyData = t.educationalLegacy;
+
+  /* ── Structural Assembly combining Translation Objects with Image Mappings ── */
+  const localizedChapters = useMemo(() => {
+    const rawChaptersCopy = legacyData?.chapters || {};
+    return BOOK_LAYOUT_CONFIG.map((config) => {
+      const copy = rawChaptersCopy[config.id] || {};
+      const rawItems = copy.items || [];
+      
+      // Merge structural layout icons safely into items array
+      const assembledItems = config.itemIcons.map((icon, index) => ({
+        icon,
+        name: rawItems[index]?.name || "",
+        detail: rawItems[index]?.detail || "",
+      }));
+
+      return {
+        ...config,
+        label: copy.label || "",
+        title: copy.title || "",
+        sub: copy.sub || "",
+        quote: copy.quote || "",
+        quoteAuthor: copy.quoteAuthor || "",
+        body: copy.body || "",
+        items: assembledItems,
+      };
+    });
+  }, [legacyData]);
+
   useEffect(() => {
     const obs = new IntersectionObserver(
       ([entry]) => { if (entry.isIntersecting) setVisible(true); },
-      { threshold: 0.12 }
+      { threshold: 0.08 }
     );
     if (sectionRef.current) obs.observe(sectionRef.current);
     return () => obs.disconnect();
   }, []);
 
-  /* Reset image loaded state on page change so fade-in re-triggers */
-  useEffect(() => { setImgLoaded(false); }, [currentPage]);
-
-  const changePage = (dir) => {
-    if (turning) return;
-    const next = dir === "next" ? currentPage + 1 : currentPage - 1;
-    if (next < 0 || next >= pages.length) return;
-    setDirection(dir);
-    setTurning(true);
-    setTimeout(() => {
-      setCurrentPage(next);
-      setTurning(false);
-    }, 540);
+  const handleSelect = (i) => {
+    if (i === active) return;
+    setPrevActive(active);
+    setActive(i);
+    setTimeout(() => setPrevActive(null), 600);
   };
 
-  const jumpToPage = (i) => {
-    if (i === currentPage || turning) return;
-    setDirection(i > currentPage ? "next" : "prev");
-    setTurning(true);
-    setTimeout(() => { setCurrentPage(i); setTurning(false); }, 540);
-  };
-
-  const page = pages[currentPage];
+  const ch = localizedChapters[active] || { items: [] };
 
   return (
-    <section
-      className={`edu-section ${visible ? "edu-visible" : ""}`}
-      ref={sectionRef}
-    >
-      {/* Ambient blobs */}
-      <span className="edu-blob edu-blob--1" />
-      <span className="edu-blob edu-blob--2" />
+    <section className={`edulegacy-vtp-books-section ${visible ? "edulegacy-vtp-books-visible" : ""} ${lang === 'ta' ? 'edulegacy-vtp-books--tamil' : ''}`} ref={sectionRef}>
+
+      {/* ── Decorative background ── */}
+      <div className="edulegacy-vtp-bg-ring edulegacy-vtp-bg-ring--1" aria-hidden="true" />
+      <div className="edulegacy-vtp-bg-ring edulegacy-vtp-bg-ring--2" aria-hidden="true" />
+      <div className="edulegacy-vtp-bg-stripe" aria-hidden="true" />
 
       {/* ── Header ── */}
-      <div className="edu-header">
-        <p className="edu-eyebrow">His Greatest Contribution</p>
-        <div className="edu-divider">
-          <span className="edu-divider-line" />
-          <span className="edu-divider-gem">◆</span>
-          <span className="edu-divider-line" />
+      <div className="edulegacy-vtp-header">
+        <div className="edulegacy-vtp-header-eyebrow">
+          <span className="edulegacy-vtp-eyebrow-dash" aria-hidden="true" />
+          {legacyData?.eyebrow}
+          <span className="edulegacy-vtp-eyebrow-dash" aria-hidden="true" />
         </div>
-        <h2 className="edu-title">
-          Educational <em>Legacy</em>
+        <h2 className="edulegacy-vtp-header-title">
+          {legacyData?.titleNormal}
+          <em>{legacyData?.titleEmphasis}</em>
         </h2>
-        <p className="edu-subtitle">
-          Decades of unwavering commitment to transforming lives through knowledge
-        </p>
+        <p className="edulegacy-vtp-header-sub">{legacyData?.subtitle}</p>
       </div>
 
-      {/* ── Book ── */}
-      <div
-        className={`edu-book ${turning ? `edu-book--turning-${direction}` : ""}`}
-        ref={bookRef}
-      >
-        {/* Book Spine */}
-        <div className="edu-book-spine">
-          <span className="spine-text">Hindu Kalvi Nilayam</span>
-        </div>
+      {/* ── Main layout ── */}
+      <div className="edulegacy-vtp-layout">
 
-        {/* ── Left Page ── */}
-        <div className="edu-page edu-page--left">
-          <div className="edu-page-inner">
-            <span className="page-chapter">{page.chapter}</span>
-            <h3 className="page-title-left">{page.leftTitle}</h3>
-            <div className="page-divider-thin" />
+        {/* Left — chapter tabs */}
+        <nav className="edulegacy-vtp-tabs" aria-label="Chapters">
+          {localizedChapters.map((c, i) => (
+            <button
+              key={c.id}
+              className={`edulegacy-vtp-tab ${i === active ? "edulegacy-vtp-tab--active" : ""}`}
+              onClick={() => handleSelect(i)}
+              style={{ "--tab-accent": c.accentColor }}
+            >
+              <span className="edulegacy-vtp-tab-num">{c.num}</span>
+              <div className="edulegacy-vtp-tab-text">
+                <span className="edulegacy-vtp-tab-label">{c.label}</span>
+                <span className="edulegacy-vtp-tab-title">{c.title}</span>
+              </div>
+              <span className="edulegacy-vtp-tab-arrow" aria-hidden="true">→</span>
+            </button>
+          ))}
 
-            {/* ── Real PNG image ── */}
-            <div className="page-illustration">
-              <img
-                key={currentPage}               /* key forces re-mount → re-fade on every page */
-                src={page.leftImage}
-                alt={page.leftTitle}
-                className={`page-photo ${imgLoaded ? "page-photo--loaded" : ""}`}
-                onLoad={() => setImgLoaded(true)}
-                draggable={false}
-              />
+          {/* Decorative vertical rule */}
+          <div className="edulegacy-vtp-tabs-rule" aria-hidden="true" />
+        </nav>
+
+        {/* Right — content panel */}
+        <div className="edulegacy-vtp-panel" key={active}>
+
+          {/* Image strip */}
+          <div className="edulegacy-vtp-panel-img-wrap">
+            <img src={ch.img} alt={ch.title} className="edulegacy-vtp-panel-img" />
+            <div className="edulegacy-vtp-panel-img-overlay" aria-hidden="true" />
+            {/* Large ghost number on image */}
+            <span className="edulegacy-vtp-panel-ghost-num" aria-hidden="true">{ch.num}</span>
+            {/* Chapter badge */}
+            <div className="edulegacy-vtp-panel-badge">{ch.label}</div>
+          </div>
+
+          {/* Text content */}
+          <div className="edulegacy-vtp-panel-body">
+
+            <div className="edulegacy-vtp-panel-top">
+              <div className="edulegacy-vtp-panel-meta">
+                <span className="edulegacy-vtp-panel-sub">{ch.sub}</span>
+                <div className="edulegacy-vtp-panel-rule" style={{ "--rule-color": ch.accentColor }} aria-hidden="true" />
+              </div>
+              <h3 className="edulegacy-vtp-panel-title">{ch.title}</h3>
+
+              {ch.quote && (
+                <blockquote className="edulegacy-vtp-panel-quote">
+                  <span className="edulegacy-vtp-quote-mark" aria-hidden="true">"</span>
+                  <p>{ch.quote}</p>
+                  <cite>— {ch.quoteAuthor}</cite>
+                </blockquote>
+              )}
+
+              <p className="edulegacy-vtp-panel-desc">{ch.body}</p>
             </div>
 
-            {/* Quote */}
-            <blockquote className="page-quote">
-              <p>"{page.leftQuote}"</p>
-              <cite>{page.leftAuthor}</cite>
-            </blockquote>
-
-            {/* Body */}
-            <p className="page-body">{page.leftBody}</p>
-
-            {/* Page number */}
-            <span className="page-num page-num--left">{currentPage * 2 + 1}</span>
-          </div>
-        </div>
-
-        {/* Gutter */}
-        <div className="edu-book-gutter" />
-
-        {/* ── Right Page ── */}
-        <div className="edu-page edu-page--right">
-          <div className="edu-page-inner">
-            <h3 className="page-title-right">{page.rightTitle}</h3>
-            <div className="page-divider-thin" />
-
-            <ul className="page-items">
-              {page.rightItems.map((item, i) => (
-                <li
+            {/* Items grid */}
+            <div className="edulegacy-vtp-items">
+              {ch.items.map((item, i) => (
+                <div
                   key={item.name + i}
-                  className="page-item"
-                  style={{ animationDelay: `${i * 0.1}s` }}
+                  className="edulegacy-vtp-item"
+                  style={{ "--item-delay": `${0.08 + i * 0.07}s`, "--item-accent": ch.accentColor }}
                 >
-                  <span className="item-icon">{item.icon}</span>
-                  <div className="item-text">
-                    <strong className="item-name">{item.name}</strong>
-                    <span className="item-detail">{item.detail}</span>
+                  <span className="edulegacy-vtp-item-icon" role="img" aria-label="Bullet icon">{item.icon}</span>
+                  <div className="edulegacy-vtp-item-content">
+                    <strong className="edulegacy-vtp-item-name">{item.name}</strong>
+                    <span className="edulegacy-vtp-item-detail">{item.detail}</span>
                   </div>
-                </li>
+                  <span className="edulegacy-vtp-item-line" aria-hidden="true" />
+                </div>
               ))}
-            </ul>
+            </div>
 
-            {/* Progress dots */}
-            <div className="page-progress">
-              {pages.map((_, i) => (
+            {/* Dot navigation */}
+            <div className="edulegacy-vtp-dots">
+              {localizedChapters.map((chapterItem, i) => (
                 <button
-                  key={i}
-                  className={`progress-dot ${i === currentPage ? "progress-dot--active" : ""}`}
-                  onClick={() => jumpToPage(i)}
-                  aria-label={`Go to page ${i + 1}`}
+                  key={chapterItem.id}
+                  className={`edulegacy-vtp-dot ${i === active ? "edulegacy-vtp-dot--active" : ""}`}
+                  onClick={() => handleSelect(i)}
+                  aria-label={`Go to ${chapterItem.label}`}
+                  style={{ "--dot-accent": chapterItem.accentColor }}
                 />
               ))}
             </div>
-
-            <span className="page-num page-num--right">{currentPage * 2 + 2}</span>
           </div>
         </div>
       </div>
 
-      {/* ── Navigation ── */}
-      <div className="edu-nav">
-        <button
-          className="edu-nav-btn edu-nav-btn--prev"
-          onClick={() => changePage("prev")}
-          disabled={currentPage === 0 || turning}
-          aria-label="Previous page"
-        >
-          <span className="nav-arrow">‹</span>
-          <span className="nav-label">Previous</span>
-        </button>
-
-        <span className="edu-nav-info">
-          {currentPage + 1} <em>/</em> {pages.length}
-        </span>
-
-        <button
-          className="edu-nav-btn edu-nav-btn--next"
-          onClick={() => changePage("next")}
-          disabled={currentPage === pages.length - 1 || turning}
-          aria-label="Next page"
-        >
-          <span className="nav-label">Next</span>
-          <span className="nav-arrow">›</span>
-        </button>
-      </div>
-
-      <div className="edu-footer-ornament">
-        <span>&#9670;</span>&nbsp;&nbsp;<span>&#9670;</span>&nbsp;&nbsp;<span>&#9670;</span>
+      {/* ── Bottom ornament ── */}
+      <div className="edulegacy-vtp-ornament" aria-hidden="true">
+        <svg viewBox="0 0 320 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="10" x2="130" y2="10" stroke="#C9942A" strokeWidth="0.6" strokeOpacity="0.35"/>
+          <rect x="148" y="5" width="10" height="10" transform="rotate(45 153 10)" fill="none" stroke="#C9942A" strokeWidth="1" strokeOpacity="0.7"/>
+          <circle cx="153" cy="10" r="2.5" fill="#C9942A" fillOpacity="0.55"/>
+          <line x1="170" y1="10" x2="320" y2="10" stroke="#C9942A" strokeWidth="0.6" strokeOpacity="0.35"/>
+        </svg>
       </div>
     </section>
   );

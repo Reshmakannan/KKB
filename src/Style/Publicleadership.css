@@ -487,27 +487,249 @@
   border-color: var(--clr-crimson);
 }
 
-/* ═══════════════════════════════════════════════════════════
-   Responsive
-   ═══════════════════════════════════════════════════════════ */
-@media (max-width: 960px) {
-  .pl-viewport {
-    grid-template-columns: 1fr;
-    padding: 2rem 2rem 4rem;
-    gap: 3rem;
+@media (max-width: 1024px) {
+
+  .pl-header {
+    padding: 3rem 3rem 0;
   }
-  .pl-header { padding: 2.5rem 2rem 0; }
-  .pl-left { min-height: 420px; }
-  .pl-collage { height: 420px; }
-  .pl-img-large { width: 72%; height: 320px; }
-  .pl-img-small { width: 44%; height: 220px; }
-  .pl-left { opacity: 1; transform: none; }
+
+  .pl-viewport {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding: 2.5rem 3rem 4rem;
+  }
+
+  .pl-left {
+    min-height: 480px;
+  }
+
+  .pl-collage {
+    height: 480px;
+  }
+
+  .pl-img-large {
+    width: 78%;
+    height: 340px;
+  }
+
+  .pl-img-small {
+    width: 48%;
+    height: 230px;
+  }
+
+  .pl-accent-block {
+    width: 40%;
+    height: 120px;
+  }
+
+  .pl-slide-title {
+    font-size: 2.3rem;
+  }
+
+  .pl-slide-headline {
+    font-size: 0.95rem;
+  }
+
+  .pl-slide-body {
+    font-size: 0.8rem;
+    line-height: 1.8;
+  }
+
+  .pl-highlight-text {
+    font-size: 0.76rem;
+  }
+
+  .pl-dots {
+    gap: 0.4rem;
+  }
+
 }
 
-@media (max-width: 520px) {
-  .pl-collage { height: 340px; }
-  .pl-img-large { width: 78%; height: 260px; }
-  .pl-img-small { width: 50%; height: 180px; }
-  .pl-slide-title { font-size: 1.7rem; }
-  .pl-accent-block { display: none; }
+@media (max-width: 768px) {
+
+  .pl-section {
+    min-height: auto;
+  }
+
+  .pl-header {
+    padding: 2rem 1.5rem 0;
+    text-align: center;
+    align-items: center;
+  }
+
+  .pl-title {
+    font-size: 2rem;
+  }
+
+  .pl-viewport {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  .pl-left {
+    min-height: 500px;
+    order: 1;
+  }
+
+  .pl-right {
+    order: 2;
+  }
+
+  .pl-collage {
+    width: 100%;
+    max-width: 600px;
+    height: 500px;
+    margin: 0 auto;
+  }
+
+  .pl-img-large {
+    width: 72%;
+    height: 340px;
+    right: 0;
+  }
+
+  .pl-img-small {
+    width: 45%;
+    height: 230px;
+  }
+
+  .pl-accent-block {
+    width: 34%;
+    height: 110px;
+    right: 0;
+  }
+
+  .pl-slide-title {
+    font-size: 2.1rem;
+  }
+
+  .pl-slide-headline {
+    font-size: 0.95rem;
+  }
+
+  .pl-slide-body {
+    font-size: 0.82rem;
+  }
+
+  .pl-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .pl-dots {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+  }
+
+}
+
+@media (max-width: 425px) {
+
+  .pl-section {
+    overflow: hidden;
+  }
+
+  .pl-header {
+    padding: 1.5rem 1rem 0;
+  }
+
+  .pl-eyebrow {
+    font-size: 0.55rem;
+    letter-spacing: 0.2em;
+  }
+
+  .pl-title {
+    font-size: 1.6rem;
+    line-height: 1.2;
+  }
+
+  .pl-viewport {
+    padding: 1.5rem 1rem 2.5rem;
+    gap: 2rem;
+  }
+
+  .pl-left {
+    min-height: 360px;
+  }
+
+  .pl-collage {
+    height: 360px;
+  }
+
+  .pl-img-large {
+    width: 78%;
+    height: 250px;
+  }
+
+  .pl-img-small {
+    width: 52%;
+    height: 150px;
+    border-width: 3px;
+  }
+
+  .pl-accent-block {
+    width: 40%;
+    height: 80px;
+    bottom: 10px;
+  }
+
+  .pl-collage-tag {
+    font-size: 0.5rem;
+    padding: 5px 12px;
+    left: 45%;
+  }
+
+  .pl-img-index {
+    font-size: 0.5rem;
+    padding: 3px 8px;
+  }
+
+  .pl-slide-title {
+    font-size: 1.7rem;
+  }
+
+  .pl-slide-headline {
+    font-size: 0.82rem;
+  }
+
+  .pl-slide-body {
+    font-size: 0.75rem;
+    line-height: 1.75;
+  }
+
+  .pl-highlight {
+    gap: 0.55rem;
+  }
+
+  .pl-highlight-text {
+    font-size: 0.72rem;
+    line-height: 1.5;
+  }
+
+  .pl-nav {
+    gap: 0.75rem;
+    justify-content: center;
+  }
+
+  .pl-nav-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .pl-nav-cur {
+    font-size: 1.2rem;
+  }
+
+  .pl-nav-tot {
+    font-size: 0.75rem;
+  }
+
+  .pl-dot {
+    width: 5px;
+    height: 5px;
+  }
+
 }

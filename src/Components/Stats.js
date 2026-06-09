@@ -1,55 +1,14 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState, useMemo } from 'react';
 import '../Style/Stats.css';
+import { useLanguage } from '../Context/Languagecontext';
 
-const stats = [
-  {
-    id: 1,
-    value: '₹23',
-    unit: 'Cr',
-    label: 'Educational\nSupport',
-    sublabel: 'Fee concessions to students',
-    icon: '🎓',
-  },
-  {
-    id: 2,
-    value: '₹3',
-    unit: 'Cr',
-    label: 'Teacher\nWelfare',
-    sublabel: 'Retirement gratuity disbursed',
-    icon: '📚',
-  },
-  {
-    id: 3,
-    value: '1L+',
-    unit: '',
-    label: 'Dialysis\nTreatments',
-    sublabel: 'Lives supported at Govt Hospital',
-    icon: '🏥',
-  },
-  {
-    id: 4,
-    value: '2000+',
-    unit: '',
-    label: 'Business\nReferrals',
-    sublabel: 'Given through BNI Beacon Chapter',
-    icon: '🤝',
-  },
-  {
-    id: 5,
-    value: '₹120',
-    unit: 'Cr',
-    label: 'Business\nGenerated',
-    sublabel: 'Local trade via BNI network',
-    icon: '📈',
-  },
-  {
-    id: 6,
-    value: '10K+',
-    unit: '',
-    label: 'Students\nImpacted',
-    sublabel: 'Across institutions & scholarships',
-    icon: '✨',
-  },
+const STATS_LAYOUT_BLUEPRINT = [
+  { id: 1, keyId: 'educationalSupport', icon: '🎓' },
+  { id: 2, keyId: 'teacherWelfare',       icon: '📚' },
+  { id: 3, keyId: 'dialysisTreatments',  icon: '🏥' },
+  { id: 4, keyId: 'businessReferrals',   icon: '🤝' },
+  { id: 5, keyId: 'businessGenerated',   icon: '📈' },
+  { id: 6, keyId: 'studentsImpacted',    icon: '✨' },
 ];
 
 function useCountUp(target, duration = 1800, active = false) {
@@ -104,35 +63,35 @@ function StatCard({ stat, index, active }) {
 
   return (
     <div
-      className="impactstats-card"
+      className="vimpact-card"
       style={{ '--delay': `${index * 0.11}s` }}
     >
-      <div className="impactstats-shape">
-        <div className="impactstats-shape__inner">
-          <div className="impactstats-ring impactstats-ring--1" />
-          <div className="impactstats-ring impactstats-ring--2" />
+      <div className="vimpact-shape">
+        <div className="vimpact-shape__inner">
+          <div className="vimpact-ring vimpact-ring--1" aria-hidden="true" />
+          <div className="vimpact-ring vimpact-ring--2" aria-hidden="true" />
 
-          <span className="impactstats-icon">{stat.icon}</span>
+          <span className="vimpact-icon" aria-hidden="true">{stat.icon}</span>
 
-          <div className="impactstats-value">
+          <div className="vimpact-value">
             {displayNum}
             {stat.unit && (
-              <span className="impactstats-unit">{stat.unit}</span>
+              <span className="vimpact-unit"> {stat.unit}</span>
             )}
           </div>
 
-          <div className="impactstats-label">
+          <div className="vimpact-label">
             {stat.label.split('\n').map((line, i) => (
               <span key={i}>{line}</span>
             ))}
           </div>
 
-          <p className="impactstats-sublabel">
+          <p className="vimpact-sublabel">
             {stat.sublabel}
           </p>
         </div>
 
-        <div className="impactstats-edge-accent" />
+        <div className="vimpact-edge-accent" aria-hidden="true" />
       </div>
     </div>
   );
@@ -141,6 +100,10 @@ function StatCard({ stat, index, active }) {
 export default function Impact() {
   const sectionRef = useRef(null);
   const [active, setActive] = useState(false);
+  const { t } = useLanguage();
+  
+  // Point to the renamed json namespace structure here
+  const statsSectionCopy = t.statisticalRecords;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -160,43 +123,56 @@ export default function Impact() {
     return () => observer.disconnect();
   }, []);
 
+  const localizedStats = useMemo(() => {
+    const metricsTranslations = statsSectionCopy?.metrics || {};
+    return STATS_LAYOUT_BLUEPRINT.map((structure) => {
+      const copy = metricsTranslations[structure.keyId] || {};
+      return {
+        id: structure.id,
+        icon: structure.icon,
+        value: copy.value || '',
+        unit: copy.unit || '',
+        label: copy.label || '',
+        sublabel: copy.sublabel || '',
+      };
+    });
+  }, [statsSectionCopy]);
+
   return (
     <section
-      className="impactstats-section"
+      className="vimpact-section"
       id="stats"
       ref={sectionRef}
     >
-      <div className="impactstats-glow impactstats-glow--left" />
-      <div className="impactstats-glow impactstats-glow--right" />
+      <div className="vimpact-glow vimpact-glow--left" aria-hidden="true" />
+      <div className="vimpact-glow vimpact-glow--right" aria-hidden="true" />
 
-      <div className="impactstats-header">
-        <span className="impactstats-eyebrow">
-          By The Numbers
+      <div className="vimpact-header">
+        <span className="vimpact-eyebrow">
+          {statsSectionCopy?.eyebrow}
         </span>
 
-        <h2 className="impactstats-title">
-          Impact in Numbers
+        <h2 className="vimpact-title">
+          {statsSectionCopy?.title}
         </h2>
 
-        <p className="impactstats-subtitle">
-          A legacy measured not in words, but in lives changed,
-          institutions strengthened, and communities uplifted —
-          across every field of service.
+        <p className="vimpact-subtitle">
+          {statsSectionCopy?.subtitle}
         </p>
 
-        <div className="impactstats-rule">
+        <div className="vimpact-rule" aria-hidden="true">
           <span />
-          <span className="impactstats-rule__gem">✦</span>
+          <span className="vimpact-rule__gem">✦</span>
           <span />
         </div>
       </div>
 
       <div
-        className={`impactstats-row ${
-          active ? 'impactstats-row--visible' : ''
+        className={`vimpact-row ${
+          active ? 'vimpact-row--visible' : ''
         }`}
       >
-        {stats.map((stat, i) => (
+        {localizedStats.map((stat, i) => (
           <StatCard
             key={stat.id}
             stat={stat}

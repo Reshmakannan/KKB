@@ -641,47 +641,291 @@
 .cs-animate[data-delay="6"] { transition-delay: 0.53s; }
 .cs-animate[data-delay="7"] { transition-delay: 0.63s; }
 
-/* ── 13. RESPONSIVE ──────────────────────────────────────── */
-@media (max-width: 960px) {
-  .cs-grid {
-    grid-template-columns: 1fr 1fr;
+@media (max-width: 1024px) {
+
+  .cs-section{
+    padding: 7rem 1.8rem 6rem;
+  }
+
+  .cs-header{
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+  }
+
+  .cs-grid{
+    gap: 1.2rem;
+  }
+
+  .cs-card{
+    padding: 1.6rem;
+  }
+
+  .cs-card--literary{
+    grid-column: span 6;
+  }
+
+  .cs-card--scholarships{
+    grid-column: span 6;
+  }
+
+  .cs-card--debates{
+    grid-column: span 6;
+  }
+
+  .cs-card--programs{
+    grid-column: span 6;
+  }
+
+  .cs-card--canada{
+    grid-column: span 12;
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  .cs-programs{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cs-banner{
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  .cs-monogram{
+    width: 74px;
+    height: 74px;
+    font-size: 1.15rem;
+  }
+
+  .cs-strip{
+    padding: 1.5rem 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .cs-section{
+    padding: 6rem 1.4rem 5rem;
+  }
+
+  .cs-section::after{
+    font-size: 9rem;
+    right: -1rem;
+    bottom: 2rem;
+  }
+
+  .cs-header{
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .cs-header-accent{
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 0;
+  }
+
+  .cs-line{
+    width: 70px;
+    height: 2px;
+  }
+
+  .cs-subtitle{
+    margin-inline: auto;
+  }
+
+  .cs-banner{
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 1.5rem;
+    padding: 1.8rem;
+  }
+
+  .cs-banner-body{
+    align-items: center;
+  }
+
+  .cs-monogram{
+    margin: 0 auto;
+  }
+
+  .cs-grid{
+    grid-template-columns: 1fr;
+    gap: 1.3rem;
   }
 
   .cs-card--literary,
   .cs-card--scholarships,
   .cs-card--debates,
-  .cs-card--programs {
+  .cs-card--programs,
+  .cs-card--canada{
     grid-column: span 1;
   }
 
-  .cs-card--canada {
-    grid-column: span 2;
+  .cs-card{
+    padding: 1.5rem;
+  }
+
+  .cs-programs{
+    grid-template-columns: 1fr;
+  }
+
+  .cs-card--canada{
     flex-direction: column;
     align-items: flex-start;
-    gap: 2rem;
+    gap: 1.5rem;
+    padding: 1.8rem;
   }
 
-  .cs-leaf           { display: none; }
-
-  .cs-canada-divider {
+  .cs-canada-divider{
     width: 100%;
     height: 1px;
-    background: linear-gradient(to right, transparent, rgba(244,199,100,0.25), transparent);
   }
 
-  .cs-canada-stat    { align-items: flex-start; }
-  .cs-canada-label   { text-align: left; }
+  .cs-canada-stat{
+    width: 100%;
+    align-items: flex-start;
+  }
 
-  .cs-banner         { grid-template-columns: 1fr; }
-  .cs-monogram       { display: none; }
-  .cs-programs       { grid-template-columns: 1fr 1fr; }
+  .cs-leaf{
+    font-size: 4rem;
+    right: 1rem;
+  }
+
+  .cs-strip{
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  .cs-strip-right{
+    width: 100%;
+    justify-content: flex-start;
+  }
 }
 
-@media (max-width: 600px) {
-  .cs-section   { padding: 5.5rem 1.25rem 5rem; }
-  .cs-grid      { grid-template-columns: 1fr; }
-  .cs-card--canada { grid-column: span 1; }
-  .cs-programs  { grid-template-columns: 1fr; }
-  .cs-strip     { flex-direction: column; align-items: flex-start; }
-  .cs-header    { gap: 1.4rem; }
+@media (max-width: 425px) {
+
+  .cs-section{
+    padding: 5rem 1rem 4rem;
+  }
+
+  .cs-section::after{
+    display: none;
+  }
+
+  .cs-title{
+    font-size: 2rem;
+    line-height: 1.15;
+  }
+
+  .cs-subtitle{
+    font-size: 0.8rem;
+    line-height: 1.7;
+  }
+
+  .cs-eyebrow{
+    font-size: 0.55rem;
+    letter-spacing: 0.22em;
+  }
+
+  .cs-banner{
+    padding: 1.2rem;
+    border-left-width: 3px;
+  }
+
+  .cs-banner-title{
+    font-size: 1.15rem;
+  }
+
+  .cs-banner-desc{
+    font-size: 0.8rem;
+  }
+
+  .cs-monogram{
+    width: 62px;
+    height: 62px;
+    font-size: 1rem;
+  }
+
+  .cs-card{
+    padding: 1.2rem;
+    gap: 1rem;
+  }
+
+  .cs-card-header{
+    gap: 0.8rem;
+  }
+
+  .cs-card-icon{
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    font-size: 1.05rem;
+  }
+
+  .cs-card-title{
+    font-size: 1rem;
+  }
+
+  .cs-card-body,
+  .cs-card-list li{
+    font-size: 0.76rem;
+  }
+
+  .cs-programs{
+    gap: 0.7rem;
+  }
+
+  .cs-chip{
+    padding: 0.8rem;
+  }
+
+  .cs-chip-name{
+    font-size: 0.72rem;
+  }
+
+  .cs-chip-desc{
+    font-size: 0.66rem;
+  }
+
+  .cs-card--canada{
+    padding: 1.3rem;
+  }
+
+  .cs-canada-amount{
+    font-size: 2rem;
+  }
+
+  .cs-canada-label{
+    font-size: 0.65rem;
+  }
+
+  .cs-strip{
+    padding: 1.2rem;
+  }
+
+  .cs-strip-heading{
+    font-size: 0.95rem;
+  }
+
+  .cs-strip-amount{
+    font-size: 1.8rem;
+  }
+
+  .cs-strip-unit{
+    font-size: 0.65rem;
+  }
+
+  .cs-ornament{
+    max-width: 220px;
+    gap: 0.8rem;
+  }
+
+  .cs-orn-symbol{
+    font-size: 0.7rem;
+  }
 }

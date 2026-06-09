@@ -1,51 +1,65 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect, useMemo } from 'react';
 import '../Style/Bstory.css';
+import { useLanguage } from '../Context/Languagecontext';
 
-// ── Import your 4 photos here ───────────────────────────────
-import arunPhoto1 from '../Assets/arun-kumar.jpg';
-import arunPhoto2 from '../Assets/arun-kumar1.jpg';
-import arunPhoto3 from '../Assets/arun-kumar2.jpg';
-import arunPhoto4 from '../Assets/arun-kumar3.jpg';
+// ── Image Asset Manifest Imports ──
+import arunPhoto1 from '../Assets/journey1.png';
+import arunPhoto2 from '../Assets/journey2.png';
+import arunPhoto3 from '../Assets/journey3.png';
+import arunPhoto4 from '../Assets/journey4.png';
 
-const stories = [
-  {
-    num: '01 / 04',
-    title: 'How the Journey Started',
-    role: 'Managing Director, K.K. Balusamy & Co.',
-    body: `Arun Kumar Balusamy's journey into textiles was not handed to him — it was earned. Inspired by his father, the legendary textile tycoon K.K. Balusamy, he entered the family business not as an heir, but as a learner. His first role? Mixing glue for product labels. From that humble beginning he observed, absorbed, and grew — building an intimate understanding of every layer of the business. His BBM degree from PSG College of Arts & Science, Coimbatore, gave him an academic foundation, but it was his unrelenting curiosity and passion for fabrics that set his destiny in motion.`,
-    img: arunPhoto1,
-  },
-  {
-    num: '02 / 04',
-    title: 'Early Challenges',
-    role: 'Managing Director, K.K. Balusamy & Co.',
-    body: `Stepping into a 60-year legacy business, the pressure to honour tradition while driving change was immense. Navigating a highly competitive textile market, managing a 5,000-plus customer base, and carving out his own identity within a family enterprise demanded extraordinary resilience. Yet Arun met every obstacle with his signature "Never Say No" attitude — refusing to be defined by difficulty. He embraced unconventional strategies and proved his mettle not through inheritance but through sheer determination and raw capability.`,
-    img: arunPhoto2,
-  },
-  {
-    num: '03 / 04',
-    title: 'Growth Milestones',
-    role: 'Managing Director, K.K. Balusamy & Co.',
-    body: `Under Arun Kumar's stewardship, K.K. Balusamy & Co. — an ISO Certified Clothes Manufacturer in Erode — transcended its origins. He spearheaded the founding of KKB Garments and Arun Mills, diversified the group's portfolio, and introduced long-range planning and structured financial development. Today the KKB Group stands as a pillar of the textile industry, serving customers across India. Arun now holds portfolios as Managing Director, Joint Secretary, Proprietor, Trustee, and Partner — testament to his expansive vision.`,
-    img: arunPhoto3,
-  },
-  {
-    num: '04 / 04',
-    title: 'Business Philosophy',
-    role: 'Managing Director, K.K. Balusamy & Co.',
-    body: `At the heart of Arun Kumar's success lies a philosophy rooted in passion, purpose, and people. He believes that in an era of hyper-competition and relentless disruption, the only way to stand out is to stand for something meaningful. His leadership is hands-on — he doesn't just show the way, he walks it alongside his team. He draws inspiration from motivational literature, channels energy through fitness, yoga, and cycling, and maintains a quiet intensity that keeps him focused on excellence. "Passion," he says, "is the secret of my success."`,
-    img: arunPhoto4,
-  },
-];
-
-const BStory = () => {
+export default function BStory() {
   const [current, setCurrent] = useState(0);
   const [isAnimating, setIsAnimating] = useState(false);
 
+  const { t, lang } = useLanguage();
+  const storyModule = t.businessStory;
+
   const animating = useRef(false);
+  const headerRef = useRef(null);
+  const cardRef = useRef(null);
+
+  // Static array grouping required image resources
+  const photosList = useMemo(() => [
+    arunPhoto1,
+    arunPhoto2,
+    arunPhoto3,
+    arunPhoto4
+  ], []);
+
+  /* ── Structural Assembly of Dynamic Localized Content Slides ── */
+  const stories = useMemo(() => {
+    const rawSlides = storyModule?.slides || [];
+    const totalCount = rawSlides.length;
+    
+    return rawSlides.map((slide, index) => ({
+      ...slide,
+      // Format the incremental fractional pagination indices string dynamically
+      num: `${String(index + 1).padStart(2, '0')} / ${String(totalCount).padStart(2, '0')}`,
+      img: photosList[index] || arunPhoto1
+    }));
+  }, [storyModule, photosList]);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal');
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    if (headerRef.current) observer.observe(headerRef.current);
+    if (cardRef.current) observer.observe(cardRef.current);
+
+    return () => observer.disconnect();
+  }, []);
 
   const goTo = (idx) => {
-    if (animating.current || idx === current) return;
+    if (animating.current || idx === current || !stories.length) return;
 
     animating.current = true;
     setIsAnimating(true);
@@ -60,32 +74,35 @@ const BStory = () => {
     }, 220);
   };
 
-  const next = () => goTo((current + 1) % stories.length);
-  const prev = () => goTo((current - 1 + stories.length) % stories.length);
+  const next = () => {
+    if (!stories.length) return;
+    goTo((current + 1) % stories.length);
+  };
+  
+  const prev = () => {
+    if (!stories.length) return;
+    goTo((current - 1 + stories.length) % stories.length);
+  };
 
+  if (!stories.length || !stories[current]) return null;
   const slide = stories[current];
 
   return (
-    <section className="bstory-section">
+    <section className={`bstory-section ${lang === 'ta' ? 'bstory-section--tamil' : ''}`}>
       <div className="bstory-inner">
 
-        <div className="bstory-header">
-          <h2 className="bstory-heading">Success Stories</h2>
+        <div className="bstory-header" ref={headerRef}>
+          <h2 className="bstory-heading">{storyModule?.heading}</h2>
         </div>
 
-        <div className="bstory-card">
+        <div className="bstory-card" ref={cardRef}>
 
-          {/* Left — Text */}
+          {/* Left — Text Content */}
           <div className="bstory-content">
-
-            <div
-              className={`bstory-text-slide ${
-                isAnimating ? 'exit' : 'enter'
-              }`}
-            >
+            <div className={`bstory-text-slide ${isAnimating ? 'exit' : 'enter'}`}>
               <span className="bstory-slide-num">{slide.num}</span>
 
-              <span className="bstory-quote-icon">
+              <span className="bstory-quote-icon" aria-hidden="true">
                 &ldquo;
               </span>
 
@@ -102,24 +119,25 @@ const BStory = () => {
               </p>
             </div>
 
+            {/* Navigation Elements */}
             <div className="bstory-nav">
               <button
                 className="bstory-arrow"
                 onClick={prev}
-                aria-label="Previous"
+                aria-label="Previous story slide"
               >
                 &#8249;
               </button>
 
-              <div className="bstory-dots">
+              <div className="bstory-dots" role="tablist">
                 {stories.map((_, i) => (
                   <button
                     key={i}
-                    className={`bstory-dot ${
-                      i === current ? 'active' : ''
-                    }`}
+                    className={`bstory-dot ${i === current ? 'active' : ''}`}
                     onClick={() => goTo(i)}
-                    aria-label={`Slide ${i + 1}`}
+                    role="tab"
+                    aria-selected={i === current}
+                    aria-label={`Go to slide ${i + 1}`}
                   />
                 ))}
               </div>
@@ -127,21 +145,19 @@ const BStory = () => {
               <button
                 className="bstory-arrow"
                 onClick={next}
-                aria-label="Next"
+                aria-label="Next story slide"
               >
                 &#8250;
               </button>
             </div>
           </div>
 
-          {/* Right — Photo */}
+          {/* Right — Photo Frame */}
           <div className="bstory-photo-wrap">
             <img
               src={slide.img}
               alt={slide.title}
-              className={`bstory-photo ${
-                isAnimating ? 'img-exit' : 'img-enter'
-              }`}
+              className={`bstory-photo ${isAnimating ? 'img-exit' : 'img-enter'}`}
             />
           </div>
 
@@ -149,6 +165,4 @@ const BStory = () => {
       </div>
     </section>
   );
-};
-
-export default BStory;
+}

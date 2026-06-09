@@ -334,36 +334,179 @@
   letter-spacing: 0.5em;
   opacity: 0.6;
   user-select: none;
-}
+}/* ════════════════════════════════════════════════════════
+   1024px — Tablet / Small Laptop Layout
+   ════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
 
-/* ═══════════════════════════════════════════════════════════
-   Responsive
-   ═══════════════════════════════════════════════════════════ */
-@media (max-width: 860px) {
-  .principles-row {
-    gap: 1.2rem;
+  .principles-section {
+    padding: 6rem 2rem 5rem;
   }
-  .shape-hex {
-    width: 88px;
-    height: 88px;
-  }
-  .shape-label {
-    font-size: 0.88rem;
-  }
-  .shape-sub {
-    display: none;
-  }
-}
 
-@media (max-width: 580px) {
+  .principles-inner {
+    max-width: 920px;
+    gap: 3rem;
+  }
+
+  /* Background Elements */
+  .principles-bg-circle--1 {
+    width: 420px;
+    height: 420px;
+    top: -140px;
+    left: -140px;
+  }
+
+  .principles-bg-circle--2 {
+    width: 320px;
+    height: 320px;
+    right: -80px;
+    bottom: -100px;
+  }
+
+  .principles-bg-ornament {
+    font-size: 18rem;
+  }
+
+  /* Header */
+  .principles-title {
+    font-size: clamp(2.6rem, 4vw, 3.4rem);
+  }
+
+  .principles-tagline {
+    font-size: 0.9rem;
+    max-width: 500px;
+  }
+
+  /* Principles Row */
   .principles-row {
-    flex-wrap: wrap;
-    gap: 2rem 1.5rem;
+    gap: 1.25rem;
     justify-content: center;
+    align-items: flex-start;
+    flex-wrap: nowrap;
   }
+
   .principle-shape {
-    max-width: 140px;
-    flex: 0 0 calc(33% - 1rem);
+    max-width: 165px;
+    flex: 1;
   }
-  .shape-sub { display: none; }
+
+  /* Hexagons */
+  .shape-hex {
+    width: 90px;
+    height: 90px;
+  }
+
+  .shape-hex-inner {
+    inset: 4px;
+  }
+
+  .shape-icon {
+    font-size: 1.6rem;
+  }
+
+  /* Text */
+  .shape-label {
+    font-size: 0.95rem;
+  }
+
+  .shape-sub {
+    font-size: 0.68rem;
+    line-height: 1.5;
+  }
+
+  .shape-dot {
+    width: 5px;
+    height: 5px;
+  }
+
+  .principles-footer-ornament {
+    font-size: 0.5rem;
+    letter-spacing: 0.4em;
+  }
+}
+
+/* ════════════════════════════════════════════════════════
+   768px — 2 Column Grid + Center 5th Item
+   ════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  .principles-section {
+    padding: 5rem 1.5rem 4.5rem;
+  }
+
+  .principles-inner {
+    gap: 2.8rem;
+  }
+
+  /* Background */
+  .principles-bg-ornament {
+    font-size: 11rem;
+    opacity: 0.05;
+  }
+
+  .principles-title {
+    font-size: 2.4rem;
+    line-height: 1.2;
+  }
+
+  .principles-tagline {
+    font-size: 0.86rem;
+    max-width: 420px;
+  }
+
+  /* ===============================
+     GRID LAYOUT (2 COLUMN)
+     =============================== */
+  .principles-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 1.5rem;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    justify-items: center;
+  }
+
+  .principle-shape {
+    width: 100%;
+    max-width: 240px;
+  }
+
+  /* ===============================
+     5TH ITEM CENTER FIX
+     =============================== */
+  .principle-shape:nth-child(5) {
+    grid-column: 1 / -1;   /* span full width */
+    justify-self: center;  /* center it */
+    max-width: 240px;
+  }
+
+  /* Hexagon scaling */
+  .shape-hex {
+    width: 85px;
+    height: 85px;
+  }
+
+  .shape-icon {
+    font-size: 1.5rem;
+  }
+
+  .shape-label {
+    font-size: 0.92rem;
+  }
+
+  .shape-sub {
+    font-size: 0.7rem;
+    line-height: 1.55;
+  }
+
+  .shape-dot {
+    width: 5px;
+    height: 5px;
+  }
+
+  .principles-footer-ornament {
+    font-size: 0.5rem;
+    letter-spacing: 0.35em;
+  }
 }

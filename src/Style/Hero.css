@@ -114,7 +114,6 @@
   z-index: 2;
 }
 
-/* Gradient starts heavy from ~52% so face above is untouched */
 .hero__overlay--gradient {
   background: linear-gradient(
     to bottom,
@@ -168,7 +167,6 @@
 }
 
 /* ─── Content Block ──────────────────────────────────────── */
-/* Pinned to bottom; padding-top pushes content below 55% face line */
 .hero__content {
   position: relative;
   z-index: 10;
@@ -234,14 +232,13 @@
   animation: contentReveal 0.8s ease 1.75s forwards;
 }
 
-/* ─── Main Title — single line ───────────────────────────── */
+/* ─── Main Title ─────────────────────────────────────────── */
 .hero__title {
   font-family: var(--font-display);
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.01em;
   margin-bottom: 0.9rem;
-  white-space: nowrap;          /* force single line */
   opacity: 0;
 
   /* Gold shimmer */
@@ -259,11 +256,9 @@
   -webkit-text-fill-color: transparent;
   background-clip: text;
 
-  /* fluid font: shrinks so it always fits one line */
   font-size: clamp(1.6rem, 5.2vw, 4.2rem);
 }
 
-/* italic last name portion */
 .hero__title em {
   font-style: italic;
   -webkit-text-fill-color: transparent;
@@ -334,7 +329,7 @@
   color: var(--clr-gold);
 }
 
-/* ─── Description — 2 lines ──────────────────────────────── */
+/* ─── Description ────────────────────────────────────────── */
 .hero__description {
   font-family: var(--font-body);
   font-size: clamp(0.78rem, 1.4vw, 0.88rem);
@@ -343,13 +338,10 @@
   color: rgba(255, 248, 230, 0.68);
   max-width: 480px;
   margin: 0 auto 1.8rem;
-
-  /* clamp to exactly 2 lines */
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-
   opacity: 0;
 }
 
@@ -448,7 +440,7 @@
 }
 
 /* ═══════════════════════════════════════════════════════════
-   1024px Responsive Optimization
+   1024px
    ═══════════════════════════════════════════════════════════ */
 
 @media (max-width: 1024px) {
@@ -462,14 +454,8 @@
     background-position: center top;
   }
 
-  /* Side rules smaller */
-  .hero__side-rule--left {
-    left: 18px;
-  }
-
-  .hero__side-rule--right {
-    right: 18px;
-  }
+  .hero__side-rule--left  { left: 18px; }
+  .hero__side-rule--right { right: 18px; }
 
   .hero__side-rule::before,
   .hero__side-rule::after {
@@ -481,31 +467,23 @@
     letter-spacing: 0.22em;
   }
 
-  /* Content positioning */
   .hero__content {
     max-width: 760px;
     padding: 0 2.5rem 4rem;
   }
 
-  .hero__ornament {
-    margin-bottom: 0.7rem;
-  }
-
-  .hero__ornament-line {
-    width: 40px;
-  }
+  .hero__ornament { margin-bottom: 0.7rem; }
+  .hero__ornament-line { width: 40px; }
 
   .hero__honorific {
     font-size: 0.62rem;
     margin-bottom: 0.65rem;
   }
 
-  /* Title remains single line */
   .hero__title {
     font-size: clamp(2.5rem, 5vw, 3.8rem);
     line-height: 1;
     margin-bottom: 0.85rem;
-    white-space: nowrap;
   }
 
   .hero__roles {
@@ -518,13 +496,8 @@
     letter-spacing: 0.18em;
   }
 
-  .hero__divider {
-    margin-bottom: 0.9rem;
-  }
-
-  .hero__divider-line {
-    width: 52px;
-  }
+  .hero__divider { margin-bottom: 0.9rem; }
+  .hero__divider-line { width: 52px; }
 
   .hero__description {
     max-width: 430px;
@@ -539,21 +512,13 @@
     letter-spacing: 0.2em;
   }
 
-  .hero__scroll {
-    bottom: 1.4rem;
-  }
-
-  .hero__scroll-label {
-    font-size: 0.52rem;
-  }
-
-  .hero__scroll-bar {
-    height: 28px;
-  }
+  .hero__scroll { bottom: 1.4rem; }
+  .hero__scroll-label { font-size: 0.52rem; }
+  .hero__scroll-bar { height: 28px; }
 }
 
 /* ═══════════════════════════════════════════════════════════
-   768px Responsive Optimization (Tablets)
+   768px
    ═══════════════════════════════════════════════════════════ */
 
 @media (max-width: 768px) {
@@ -569,48 +534,33 @@
     background-position: center top;
   }
 
-  /* Hide decorative side rules */
-  .hero__side-rule {
-    display: none;
-  }
+  .hero__side-rule { display: none; }
 
-  /* Content */
   .hero__content {
     max-width: 100%;
     padding: 0 2rem 3.5rem;
   }
 
-  /* Ornament */
   .hero__ornament {
     gap: 10px;
     margin-bottom: 0.7rem;
   }
 
-  .hero__ornament-line {
-    width: 34px;
-  }
+  .hero__ornament-line { width: 34px; }
+  .hero__ornament-diamond { width: 5px; height: 5px; }
 
-  .hero__ornament-diamond {
-    width: 5px;
-    height: 5px;
-  }
-
-  /* Honorific */
   .hero__honorific {
     font-size: 0.56rem;
     letter-spacing: 0.28em;
     margin-bottom: 0.7rem;
   }
 
-  /* Main Title */
   .hero__title {
     font-size: clamp(2rem, 7vw, 3rem);
     line-height: 1.05;
-    white-space: nowrap;
     margin-bottom: 0.8rem;
   }
 
-  /* Roles */
   .hero__roles {
     gap: 0.25rem 0.6rem;
     margin-bottom: 0.9rem;
@@ -621,25 +571,16 @@
     letter-spacing: 0.14em;
   }
 
-  .hero__role-sep {
-    font-size: 0.7rem;
-  }
+  .hero__role-sep { font-size: 0.7rem; }
 
-  /* Divider */
   .hero__divider {
     gap: 8px;
     margin-bottom: 0.9rem;
   }
 
-  .hero__divider-line {
-    width: 42px;
-  }
+  .hero__divider-line { width: 42px; }
+  .hero__divider-icon { font-size: 0.48rem; }
 
-  .hero__divider-icon {
-    font-size: 0.48rem;
-  }
-
-  /* Description */
   .hero__description {
     max-width: 400px;
     font-size: 0.78rem;
@@ -648,7 +589,6 @@
     -webkit-line-clamp: 2;
   }
 
-  /* CTA */
   .hero__cta {
     padding: 0.72rem 1.6rem;
     font-size: 0.64rem;
@@ -656,28 +596,15 @@
     gap: 8px;
   }
 
-  .hero__cta-arrow {
-    width: 13px;
-    height: 13px;
-  }
+  .hero__cta-arrow { width: 13px; height: 13px; }
 
-  /* Scroll */
-  .hero__scroll {
-    bottom: 1.2rem;
-  }
-
-  .hero__scroll-label {
-    font-size: 0.5rem;
-    letter-spacing: 0.25em;
-  }
-
-  .hero__scroll-bar {
-    height: 24px;
-  }
+  .hero__scroll { bottom: 1.2rem; }
+  .hero__scroll-label { font-size: 0.5rem; letter-spacing: 0.25em; }
+  .hero__scroll-bar { height: 24px; }
 }
 
 /* ═══════════════════════════════════════════════════════════
-   425px Responsive Optimization (Large Mobile)
+   425px
    ═══════════════════════════════════════════════════════════ */
 
 @media (max-width: 425px) {
@@ -695,40 +622,27 @@
     transform: scale(1.02);
   }
 
-  /* Hide side decorations */
-  .hero__side-rule {
-    display: none;
-  }
+  .hero__side-rule { display: none; }
 
-  /* Content */
   .hero__content {
     max-width: 100%;
     padding: 0 1.25rem 3rem;
   }
 
-  /* Ornament */
   .hero__ornament {
     gap: 8px;
     margin-bottom: 0.55rem;
   }
 
-  .hero__ornament-line {
-    width: 26px;
-  }
+  .hero__ornament-line { width: 26px; }
+  .hero__ornament-diamond { width: 4px; height: 4px; }
 
-  .hero__ornament-diamond {
-    width: 4px;
-    height: 4px;
-  }
-
-  /* Honorific */
   .hero__honorific {
     font-size: 0.48rem;
     letter-spacing: 0.22em;
     margin-bottom: 0.6rem;
   }
 
-  /* Title */
   .hero__title {
     font-size: clamp(1.55rem, 7vw, 2rem);
     line-height: 1.08;
@@ -737,7 +651,6 @@
     text-align: center;
   }
 
-  /* Roles */
   .hero__roles {
     gap: 0.2rem 0.45rem;
     margin-bottom: 0.8rem;
@@ -748,25 +661,16 @@
     letter-spacing: 0.12em;
   }
 
-  .hero__role-sep {
-    font-size: 0.6rem;
-  }
+  .hero__role-sep { font-size: 0.6rem; }
 
-  /* Divider */
   .hero__divider {
     gap: 6px;
     margin-bottom: 0.85rem;
   }
 
-  .hero__divider-line {
-    width: 30px;
-  }
+  .hero__divider-line { width: 30px; }
+  .hero__divider-icon { font-size: 0.42rem; }
 
-  .hero__divider-icon {
-    font-size: 0.42rem;
-  }
-
-  /* Description */
   .hero__description {
     max-width: 320px;
     font-size: 0.72rem;
@@ -775,7 +679,6 @@
     -webkit-line-clamp: 2;
   }
 
-  /* CTA */
   .hero__cta {
     padding: 0.7rem 1.35rem;
     font-size: 0.58rem;
@@ -783,22 +686,116 @@
     gap: 7px;
   }
 
-  .hero__cta-arrow {
-    width: 12px;
-    height: 12px;
+  .hero__cta-arrow { width: 12px; height: 12px; }
+
+  .hero__scroll { bottom: 0.9rem; }
+  .hero__scroll-label { font-size: 0.46rem; letter-spacing: 0.22em; }
+  .hero__scroll-bar { height: 20px; }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   TAMIL LANGUAGE OVERRIDES
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Add to <head> in index.html ───────────────────────────
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600;700&family=Noto+Sans+Tamil:wght@300;400;500;600&display=swap" rel="stylesheet" />
+─────────────────────────────────────────────────────────── */
+
+.hero--tamil .hero__honorific {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: clamp(0.64rem, 1.2vw, 0.76rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.6;
+  text-transform: none;
+}
+
+.hero--tamil .hero__title {
+  font-family: 'Noto Serif Tamil', serif;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 4.2vw, 3.8rem);
+  line-height: 1.2;
+  letter-spacing: 0;
+  white-space: normal !important;   /* override all breakpoint nowrap */
+}
+
+.hero--tamil .hero__title em {
+  font-style: normal;
+  font-weight: 700;
+}
+
+.hero--tamil .hero__role {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: clamp(0.68rem, 1.3vw, 0.82rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.hero--tamil .hero__description {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: clamp(0.84rem, 1.5vw, 0.96rem);
+  font-weight: 400;
+  line-height: 2;
+  letter-spacing: 0;
+  max-width: 520px;
+  -webkit-line-clamp: 3;
+}
+
+.hero--tamil .hero__cta span {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.hero--tamil .hero__side-text {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.8;
+  text-transform: none;
+}
+
+.hero--tamil .hero__scroll-label {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.5rem;
+  letter-spacing: 0;
+}
+
+/* ── Tamil 768px ── */
+@media (max-width: 768px) {
+  .hero--tamil .hero__title {
+    font-size: clamp(1.9rem, 6vw, 2.8rem);
+    white-space: normal !important;
   }
 
-  /* Scroll Indicator */
-  .hero__scroll {
-    bottom: 0.9rem;
+  .hero--tamil .hero__description {
+    font-size: 0.82rem;
+    max-width: 420px;
+  }
+}
+
+/* ── Tamil 425px ── */
+@media (max-width: 425px) {
+  .hero--tamil .hero__title {
+    font-size: clamp(1.65rem, 7.5vw, 2.1rem);
+    white-space: normal !important;
+    line-height: 1.2;
   }
 
-  .hero__scroll-label {
-    font-size: 0.46rem;
-    letter-spacing: 0.22em;
+  .hero--tamil .hero__description {
+    font-size: 0.76rem;
+    max-width: 340px;
+    -webkit-line-clamp: 3;
   }
 
-  .hero__scroll-bar {
-    height: 20px;
+  .hero--tamil .hero__role {
+    font-size: 0.58rem;
   }
 }

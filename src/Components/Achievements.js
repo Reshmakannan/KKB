@@ -1,156 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import '../Style/Achievements.css';
-
-/* ── Achievement Data ────────────────────────────────────── */
-const achievements = [
-  {
-    id: 1,
-    category: 'Corporate Legacy',
-    tagline: '50 Years of Business Integrity',
-    title: 'Golden Jubilee Milestone',
-    desc: 'Steered K.K.B. Palunisamy & Co. into its next half-century, marking the Golden Jubilee with a prestigious commemorative souvenir released alongside state dignitaries.',
-    highlight: '50th Anniversary',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
-        <path d="M4 22h16"/>
-        <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
-        <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
-        <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
-      </svg>
-    ),
-  },
-  {
-    id: 2,
-    category: 'BNI Leadership',
-    tagline: 'Erode Beacon Chapter',
-    title: 'BNI Regional Award',
-    desc: 'Generated ₹120 Crores in business volume, passed 2,000+ high-value referrals, and hosted 800+ national & international visitors through exceptional networking mastery.',
-    highlight: '₹120 Cr. Impact',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
-        <polyline points="17 6 23 6 23 12"/>
-      </svg>
-    ),
-  },
-  {
-    id: 3,
-    category: 'State Felicitation',
-    tagline: 'IAS Leadership Recognition',
-    title: 'Government Commendations',
-    desc: 'Formally felicitated by Dr. S. Prabhakar, I.A.S. (Special Secretary, Tamil Nadu) and Dr. S. Kandasamy, I.A.S. (District Collector, Erode) for progressive commerce and CSR.',
-    highlight: 'Top IAS Officials',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-      </svg>
-    ),
-  },
-  {
-    id: 4,
-    category: 'Industrial Incubation',
-    tagline: 'EUMA Initiative',
-    title: 'Entrepreneurial Mentorship',
-    desc: '90% of entrepreneurs in the core Erode textile market were trained within his establishment. Established a dedicated B2C wing to modernize retail merchant systems.',
-    highlight: '90% Market Impact',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-        <circle cx="9" cy="7" r="4"/>
-        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-      </svg>
-    ),
-  },
-  {
-    id: 5,
-    category: 'Socio-Civic Leadership',
-    tagline: 'Youth & Community',
-    title: 'National Youth President',
-    desc: "Trustee of Young Merchants Welfare Association and President of AIMPA's national Youth Wing, actively empowering the next generation of industrialists and community leaders.",
-    highlight: 'AIMPA National President',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-      </svg>
-    ),
-  },
-  {
-    id: 6,
-    category: 'World Records',
-    tagline: 'Limca · Asian · Tamilan Books',
-    title: 'Global Record Forum',
-    desc: 'Orchestrated a multi-category world-record forum across 36 domains at Erode Hindu Educational Institution, mobilising hundreds of students to secure certifications in 3 global registries.',
-    highlight: '36 Domains · 3 Registries',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <circle cx="12" cy="12" r="10"/>
-        <line x1="2" y1="12" x2="22" y2="12"/>
-        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-      </svg>
-    ),
-  },
-];
-
-/* ── Orbit Icons ─────────────────────────────────────────── */
-const orbitIcons = [
-  {
-    label: 'Legacy',
-    svg: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
-        <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
-      </svg>
-    ),
-  },
-  {
-    label: 'Growth',
-    svg: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
-        <polyline points="17 6 23 6 23 12"/>
-      </svg>
-    ),
-  },
-  {
-    label: 'Nation',
-    svg: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-      </svg>
-    ),
-  },
-  {
-    label: 'People',
-    svg: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-        <circle cx="9" cy="7" r="4"/>
-        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-      </svg>
-    ),
-  },
-  {
-    label: 'World',
-    svg: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <circle cx="12" cy="12" r="10"/>
-        <line x1="2" y1="12" x2="22" y2="12"/>
-        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-      </svg>
-    ),
-  },
-  {
-    label: 'Honor',
-    svg: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-      </svg>
-    ),
-  },
-];
+import { useLanguage } from "../Context/Languagecontext";
 
 /* ── Card Component ──────────────────────────────────────── */
 function AchievementCard({ item, index }) {
@@ -196,6 +46,9 @@ export default function Achievements() {
   const sectionRef = useRef(null);
   const trophyRef  = useRef(null);
 
+  const { t, lang } = useLanguage();
+  const ach = t.achievements;
+
   const [headerVisible, setHeaderVisible] = useState(false);
   const [trophyVisible, setTrophyVisible] = useState(false);
   const [orbitVisible,  setOrbitVisible]  = useState(false);
@@ -219,12 +72,166 @@ export default function Achievements() {
     return () => { obs1.disconnect(); obs2.disconnect(); };
   }, []);
 
-  const leftCards  = achievements.slice(0, 3);
-  const rightCards = achievements.slice(3, 6);
+  /* ── Localized Structural Array Mapping ────────────────── */
+  const achievementsList = [
+    {
+      id: 1,
+      category: ach?.cards?.card1?.category || '',
+      tagline: ach?.cards?.card1?.tagline || '',
+      title: ach?.cards?.card1?.title || '',
+      desc: ach?.cards?.card1?.desc || '',
+      highlight: ach?.cards?.card1?.highlight || '',
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+          <path d="M4 22h16"/>
+          <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+          <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+          <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+        </svg>
+      ),
+    },
+    {
+      id: 2,
+      category: ach?.cards?.card2?.category || '',
+      tagline: ach?.cards?.card2?.tagline || '',
+      title: ach?.cards?.card2?.title || '',
+      desc: ach?.cards?.card2?.desc || '',
+      highlight: ach?.cards?.card2?.highlight || '',
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+          <polyline points="17 6 23 6 23 12"/>
+        </svg>
+      ),
+    },
+    {
+      id: 3,
+      category: ach?.cards?.card3?.category || '',
+      tagline: ach?.cards?.card3?.tagline || '',
+      title: ach?.cards?.card3?.title || '',
+      desc: ach?.cards?.card3?.desc || '',
+      highlight: ach?.cards?.card3?.highlight || '',
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+      ),
+    },
+    {
+      id: 4,
+      category: ach?.cards?.card4?.category || '',
+      tagline: ach?.cards?.card4?.tagline || '',
+      title: ach?.cards?.card4?.title || '',
+      desc: ach?.cards?.card4?.desc || '',
+      highlight: ach?.cards?.card4?.highlight || '',
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      ),
+    },
+    {
+      id: 5,
+      category: ach?.cards?.card5?.category || '',
+      tagline: ach?.cards?.card5?.tagline || '',
+      title: ach?.cards?.card5?.title || '',
+      desc: ach?.cards?.card5?.desc || '',
+      highlight: ach?.cards?.card5?.highlight || '',
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+        </svg>
+      ),
+    },
+    {
+      id: 6,
+      category: ach?.cards?.card6?.category || '',
+      tagline: ach?.cards?.card6?.tagline || '',
+      title: ach?.cards?.card6?.title || '',
+      desc: ach?.cards?.card6?.desc || '',
+      highlight: ach?.cards?.card6?.highlight || '',
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="2" y1="12" x2="22" y2="12"/>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+      ),
+    },
+  ];
+
+  /* ── Orbit Icons Localized Setup ───────────────────────── */
+  const orbitIcons = [
+    {
+      label: ach?.orbitLabels?.legacy || 'Legacy',
+      svg: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+          <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+        </svg>
+      ),
+    },
+    {
+      label: ach?.orbitLabels?.growth || 'Growth',
+      svg: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+          <polyline points="17 6 23 6 23 12"/>
+        </svg>
+      ),
+    },
+    {
+      label: ach?.orbitLabels?.nation || 'Nation',
+      svg: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+      ),
+    },
+    {
+      label: ach?.orbitLabels?.people || 'People',
+      svg: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      ),
+    },
+    {
+      label: ach?.orbitLabels?.world || 'World',
+      svg: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="2" y1="12" x2="22" y2="12"/>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+      ),
+    },
+    {
+      label: ach?.orbitLabels?.honor || 'Honor',
+      svg: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+        </svg>
+      ),
+    },
+  ];
+
+  const leftCards  = achievementsList.slice(0, 3);
+  const rightCards = achievementsList.slice(3, 6);
 
   return (
-    <section className="ach-section" id="achievements" ref={sectionRef}>
-
+    <section 
+      className={`ach-section${lang === 'ta' ? ' ach-section--tamil' : ''}`} 
+      id="achievements" 
+      ref={sectionRef}
+    >
       {/* Background shimmer lines */}
       <div className="ach-bg-lines" aria-hidden="true">
         {[...Array(5)].map((_, i) => (
@@ -233,19 +240,17 @@ export default function Achievements() {
       </div>
 
       <div className="ach-inner">
-
         {/* ── Header ── */}
         <header className={`ach-header${headerVisible ? ' visible' : ''}`}>
-          <span className="ach-eyebrow">Recognition &amp; Milestones</span>
-          <h2 className="ach-title">Awards &amp; <span>Achievements</span></h2>
-          <p className="ach-subtitle">
-            A distinguished legacy of leadership, commerce, and community impact across Tamil Nadu and beyond.
-          </p>
+          <span className="ach-eyebrow">{ach?.eyebrow}</span>
+          <h2 className="ach-title">
+            {ach?.titleNormal}<span>{ach?.titleAccent}</span>
+          </h2>
+          <p className="ach-subtitle">{ach?.subtitle}</p>
         </header>
 
         {/* ── Body: Left cards | Trophy | Right cards ── */}
         <div className="ach-body">
-
           {/* Left cards */}
           <div className="ach-cards-left">
             {leftCards.map((item, i) => (
@@ -256,7 +261,6 @@ export default function Achievements() {
           {/* Trophy (centre) */}
           <div className="ach-trophy-col">
             <div className="ach-trophy-stage" ref={trophyRef}>
-
               {/* Rings */}
               <div className="ach-ring ach-ring--outer" />
               <div className="ach-ring ach-ring--inner" />
@@ -314,8 +318,8 @@ export default function Achievements() {
 
             {/* Name card below trophy */}
             <div className={`ach-namecard${trophyVisible ? ' visible' : ''}`}>
-              <div className="ach-namecard-name">K.K.B.P. Arunkumar</div>
-              <div className="ach-namecard-role">Managing Director, K.K.B. &amp; Co.</div>
+              <div className="ach-namecard-name">{ach?.namecard?.name}</div>
+              <div className="ach-namecard-role">{ach?.namecard?.role}</div>
             </div>
           </div>
 
@@ -325,7 +329,6 @@ export default function Achievements() {
               <AchievementCard key={item.id} item={item} index={i} />
             ))}
           </div>
-
         </div>
       </div>
     </section>

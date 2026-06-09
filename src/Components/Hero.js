@@ -2,20 +2,25 @@ import React, { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import "../Style/Hero.css";
 import bannerImage from "../Assets/Banner2.png";
+import { useLanguage } from "../Context/Languagecontext";
 
 const Hero = () => {
   const heroRef = useRef(null);
+  const { t, lang } = useLanguage();
+  const h = t.hero;
 
   useEffect(() => {
     const el = heroRef.current;
     if (!el) return;
+    // Force class immediately and via rAF as fallback
+    el.classList.add("hero--loaded");
     requestAnimationFrame(() => {
       el.classList.add("hero--loaded");
     });
-  }, []);
+  }, [lang]); // re-run when lang changes
 
   return (
-    <section className="hero" ref={heroRef}>
+    <section className="hero hero--loaded" ref={heroRef}>
       {/* ── Background Image Layer ── */}
       <div className="hero__bg-wrap">
         <div
@@ -29,10 +34,10 @@ const Hero = () => {
 
       {/* ── Side Rules ── */}
       <div className="hero__side-rule hero__side-rule--left">
-        <span className="hero__side-text">EST. 2024</span>
+        <span className="hero__side-text">{h.established}</span>
       </div>
       <div className="hero__side-rule hero__side-rule--right">
-        <span className="hero__side-text">KKB GROUP</span>
+        <span className="hero__side-text">{h.groupName}</span>
       </div>
 
       {/* ── Content — sits below face ── */}
@@ -45,20 +50,20 @@ const Hero = () => {
         </div>
 
         {/* Honorific */}
-        <p className="hero__honorific">A Visionary Profile</p>
+        <p className="hero__honorific">{h.honorific}</p>
 
         {/* Title — single line, italic on surname */}
         <h1 className="hero__title">
-          Mr. Arun Kumar <em>Balusamy</em>
+          {h.namePrefix} <em>{h.nameSurname}</em>
         </h1>
 
         {/* Roles */}
         <div className="hero__roles">
-          <span className="hero__role">Managing Leader</span>
+          <span className="hero__role">{h.role1}</span>
           <span className="hero__role-sep">·</span>
-          <span className="hero__role">KKB Kungi Brand</span>
+          <span className="hero__role">{h.role2}</span>
           <span className="hero__role-sep">·</span>
-          <span className="hero__role">Philanthropist</span>
+          <span className="hero__role">{h.role3}</span>
         </div>
 
         {/* Divider */}
@@ -69,16 +74,12 @@ const Hero = () => {
         </div>
 
         {/* Description — 2 lines via CSS clamp */}
-        <p className="hero__description">
-          A luminary of enterprise and compassion, Arun Kumar Balusamy has
-          shaped the KKB Kungi Brand into a hallmark of trust and excellence —
-          dedicating himself to enriching the communities that inspire him.
-        </p>
+        <p className="hero__description">{h.description}</p>
 
         {/* CTA */}
         <div className="hero__cta-wrap">
           <Link to="/about" className="hero__cta">
-            <span>Discover His Journey</span>
+            <span>{h.cta}</span>
             <svg
               className="hero__cta-arrow"
               viewBox="0 0 24 24"

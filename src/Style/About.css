@@ -874,3 +874,27 @@
     transform: scale(1.03);
   }
 }
+
+.about--tamil .about__title {
+  font-size: clamp(1.9rem, 3.2vw, 3rem);
+  line-height: 1.05;
+}
+
+.about--tamil .about__desc {
+  font-size: 0.92rem;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+}
+
+.about--tamil .about__eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+}
+
+.about--tamil .about__stat h3 {
+  font-size: 1.55rem;
+}
+
+.about--tamil .about__stat p {
+  font-size: 0.66rem;
+}

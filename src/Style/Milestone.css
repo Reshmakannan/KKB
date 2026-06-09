@@ -405,29 +405,26 @@
   letter-spacing:.12em; min-width:52px; text-align:center;
 }
 
-/* ══════════════════════════════════════════════════════════════
-   1024px RESPONSIVE
-   ══════════════════════════════════════════════════════════════ */
-
+/* ═══════════════════════════════════════
+   1024px Responsive
+═══════════════════════════════════════ */
 @media (max-width: 1024px) {
 
   .milestones-section {
-    padding: 4.5rem 1.5rem 4rem;
+    padding: 4rem 0 3rem;
   }
 
   .milestones-header {
+    max-width: 700px;
     margin-bottom: 2.5rem;
-    padding: 0;
   }
 
   .milestones-title {
-    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-size: 2.6rem;
   }
 
   .milestones-subtitle {
     font-size: 0.88rem;
-    max-width: 560px;
-    margin: 0 auto;
   }
 
   /* Stage */
@@ -436,31 +433,29 @@
     perspective: 1200px;
   }
 
+  /* Card */
   .carousel-item {
-    width: 680px;
+    width: 720px;
     height: 420px;
-    left: -340px;
+    left: -360px;
   }
 
-  /* Card Layout */
   .ci-inner {
-    grid-template-columns: 220px 1fr;
+    grid-template-columns: 230px 1fr;
   }
 
   /* Left Panel */
   .ci-visual {
-    padding: 1.3rem;
+    padding: 1.4rem;
   }
 
   .ci-num {
     font-size: 4.5rem;
-    top: .5rem;
-    right: .6rem;
   }
 
   .ci-icon {
-    width: 44px;
-    height: 44px;
+    width: 46px;
+    height: 46px;
   }
 
   .ci-icon svg {
@@ -468,163 +463,314 @@
     height: 20px;
   }
 
-  .ci-category {
-    font-size: .54rem;
-    letter-spacing: .22em;
-  }
-
   .ci-visual-title {
-    font-size: 1.3rem;
+    font-size: 1.35rem;
   }
 
   .ci-stat-val {
-    font-size: 1.05rem;
+    font-size: 1.1rem;
   }
 
   .ci-stat-lbl {
-    font-size: .52rem;
+    font-size: 0.55rem;
   }
 
   /* Right Content */
   .ci-content {
-    padding: 1.1rem 1.35rem;
-  }
-
-  .ci-tag {
-    font-size: .52rem;
-  }
-
-  .ci-idx {
-    font-size: .58rem;
+    padding: 1.2rem 1.4rem;
   }
 
   .ci-title {
     font-size: 1.05rem;
-    margin-bottom: .45rem;
   }
 
   .ci-body {
-    font-size: .72rem;
+    font-size: 0.74rem;
     line-height: 1.55;
   }
 
   .content-point {
-    font-size: .70rem;
+    font-size: 0.72rem;
   }
 
   .award-badge {
-    font-size: .58rem;
+    font-size: 0.58rem;
+    padding: 0.22rem 0.55rem;
   }
 
   .presenter-line {
-    font-size: .60rem;
+    font-size: 0.62rem;
   }
 
   /* Dots */
   .milestones-progress {
-    margin-top: 1.3rem;
-    gap: .55rem;
-  }
-
-  .progress-dot {
-    width: 6px;
-    height: 6px;
+    margin-top: 1.4rem;
   }
 
   /* Navigation */
   .milestones-nav {
-    gap: .8rem;
+    gap: 0.9rem;
     margin-top: 1rem;
   }
 
   .nav-btn {
-    padding: .7rem 1.25rem;
-    font-size: .62rem;
-    letter-spacing: .12em;
-  }
-
-  .nav-btn svg {
-    width: 11px;
-    height: 11px;
+    padding: 0.7rem 1.3rem;
+    font-size: 0.64rem;
   }
 
   .nav-counter {
-    font-size: .78rem;
-    min-width: 46px;
+    font-size: 0.8rem;
   }
 }
 
-/* ══════════════════════════════════════════════════════════════
-   768px RESPONSIVE
-   ══════════════════════════════════════════════════════════════ */
-
+/* ═══════════════════════════════════════
+   768px TABLET RESPONSIVE
+═══════════════════════════════════════ */
 @media (max-width: 768px) {
 
   .milestones-section {
-    padding: 4rem 1rem 3.5rem;
+    padding: 4rem 1rem 3rem;
   }
 
   .milestones-header {
-    margin-bottom: 2rem;
     padding: 0;
-  }
-
-  .milestones-eyebrow {
-    font-size: 0.58rem;
-    letter-spacing: 0.28em;
+    margin-bottom: 2rem;
   }
 
   .milestones-title {
-    font-size: clamp(1.8rem, 6vw, 2.4rem);
-    margin-bottom: 0.6rem;
+    font-size: 2rem;
+    line-height: 1.2;
   }
 
   .milestones-subtitle {
-    font-size: 0.82rem;
+    font-size: 0.85rem;
     line-height: 1.7;
-    max-width: 500px;
-    margin: 0 auto;
   }
 
-  .milestones-divider {
-    margin-top: 1rem;
-  }
-
-  .milestones-divider span {
-    width: 40px;
-  }
-
-  /* Stage */
+  /* Carousel Container */
   .carousel-stage {
-    height: 380px;
-    perspective: 1000px;
+    height: auto;
+    min-height: 720px;
+    perspective: none;
+    overflow: visible;
   }
 
-  .carousel-item {
-    width: 560px;
-    height: 380px;
-    left: -280px;
+  .carousel-wheel {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    transform: none !important;
   }
 
   /* Card */
+  .carousel-item {
+    position: relative;
+    width: 100%;
+    max-width: 680px;
+    height: auto;
+    left: auto;
+    top: auto;
+    margin: 0 auto;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .carousel-item:not(.carousel-item--active) {
+    display: none;
+  }
+
   .ci-inner {
-    grid-template-columns: 180px 1fr;
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: auto;
   }
 
   /* Left Panel */
   .ci-visual {
-    padding: 1rem;
+    min-height: 240px;
+    padding: 1.75rem;
   }
 
   .ci-num {
-    font-size: 3.8rem;
-    top: 0.4rem;
-    right: 0.5rem;
+    font-size: 4rem;
   }
 
   .ci-icon {
-    width: 40px;
-    height: 40px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .ci-visual-title {
+    font-size: 1.5rem;
+  }
+
+  .ci-category {
+    font-size: 0.6rem;
+  }
+
+  /* Stats */
+  .ci-stats {
+    margin-top: 1rem;
+  }
+
+  .ci-stat-val {
+    font-size: 1.15rem;
+  }
+
+  /* Right Content */
+  .ci-content {
+    padding: 1.6rem;
+  }
+
+  .ci-content::before {
+    display: none;
+  }
+
+  .ci-meta {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .ci-title {
+    font-size: 1.25rem;
+    line-height: 1.3;
+  }
+
+  .ci-body {
+    font-size: 0.82rem;
+    line-height: 1.75;
+  }
+
+  .content-point {
+    font-size: 0.78rem;
+  }
+
+  .award-badge {
+    font-size: 0.62rem;
+  }
+
+  .presenter-line {
+    font-size: 0.65rem;
+  }
+
+  /* Progress Dots */
+  .milestones-progress {
+    margin-top: 1.5rem;
+    gap: 0.8rem;
+  }
+
+  .progress-dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  /* Navigation */
+  .milestones-nav {
+    margin-top: 1.25rem;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .nav-btn {
+    padding: 0.8rem 1.25rem;
+    font-size: 0.65rem;
+  }
+
+  .nav-counter {
+    order: -1;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+}
+
+  /* ═══════════════════════════════════════
+   425px MOBILE RESPONSIVE
+═══════════════════════════════════════ */
+@media (max-width:425px) {
+
+  .milestones-section {
+    padding: 3rem 0.75rem 2.5rem;
+  }
+
+  /* Header */
+  .milestones-header {
+    margin-bottom: 1.75rem;
+    padding: 0;
+  }
+
+  .milestones-title {
+    font-size: 1.7rem;
+    line-height: 1.2;
+  }
+
+  .milestones-subtitle {
+    font-size: 0.78rem;
+    line-height: 1.7;
+  }
+
+  /* ===== CAROUSEL ===== */
+
+  .carousel-stage {
+    height: auto !important;
+    min-height: auto !important;
+    perspective: none !important;
+    overflow: visible !important;
+  }
+
+  .carousel-wheel {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+  }
+
+  .carousel-item {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: auto !important;
+    left: auto !important;
+    top: auto !important;
+    margin: 0 auto !important;
+    transform: none !important;
+    opacity: 1 !important;
+    overflow: visible !important;
+  }
+
+  .carousel-item:not(.carousel-item--active) {
+    display: none;
+  }
+
+  .ci-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    height: auto !important;
+    min-height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* Left Panel */
+
+  .ci-visual {
+    min-height: 220px;
+    padding: 1.25rem;
+  }
+
+  .ci-num {
+    font-size: 3.2rem;
+    top: 0.5rem;
+    right: 0.7rem;
+  }
+
+  .ci-icon {
+    width: 42px;
+    height: 42px;
   }
 
   .ci-icon svg {
@@ -633,104 +779,107 @@
   }
 
   .ci-category {
-    font-size: 0.5rem;
-    letter-spacing: 0.18em;
-  }
-
-  .ci-visual-title {
-    font-size: 1.1rem;
-  }
-
-  .ci-stat-val {
-    font-size: 0.95rem;
-  }
-
-  .ci-stat-lbl {
-    font-size: 0.48rem;
-  }
-
-  /* Right Panel */
-  .ci-content {
-    padding: 1rem 1.1rem;
-  }
-
-  .ci-meta {
-    margin-bottom: 0.5rem;
-  }
-
-  .ci-tag {
-    font-size: 0.48rem;
-    padding: 0.18rem 0.55rem;
-  }
-
-  .ci-idx {
     font-size: 0.52rem;
   }
 
+  .ci-visual-title {
+    font-size: 1.15rem;
+    line-height: 1.3;
+  }
+
+  .ci-stat-val {
+    font-size: 1rem;
+  }
+
+  .ci-stat-lbl {
+    font-size: 0.5rem;
+  }
+
+  /* Right Content */
+
+  .ci-content {
+    padding: 1.2rem;
+    overflow: visible !important;
+  }
+
+  .ci-content::before {
+    display: none;
+  }
+
+  .ci-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+
   .ci-title {
-    font-size: 0.95rem;
-    margin-bottom: 0.4rem;
+    font-size: 1rem;
+    line-height: 1.35;
   }
 
   .ci-body {
-    font-size: 0.68rem;
-    line-height: 1.5;
-  }
-
-  .content-points {
-    gap: 0.2rem;
+    font-size: 0.74rem;
+    line-height: 1.7;
+    overflow: visible !important;
   }
 
   .content-point {
-    font-size: 0.65rem;
-    line-height: 1.4;
+    font-size: 0.72rem;
+    line-height: 1.6;
   }
 
   .award-badge {
-    font-size: 0.54rem;
-    padding: 0.2rem 0.55rem;
-  }
-
-  .award-badge svg {
-    width: 9px;
-    height: 9px;
+    font-size: 0.55rem;
+    padding: 0.25rem 0.55rem;
   }
 
   .presenter-line {
-    font-size: 0.56rem;
+    font-size: 0.58rem;
+    line-height: 1.5;
   }
 
-  /* Progress */
+  /* Dots */
+
   .milestones-progress {
-    gap: 0.5rem;
-    margin-top: 1.2rem;
+    margin-top: 1.5rem;
+    gap: 0.65rem;
+    position: relative;
+    z-index: 5;
   }
 
   .progress-dot {
-    width: 6px;
-    height: 6px;
+    width: 8px;
+    height: 8px;
   }
 
   /* Navigation */
+
   .milestones-nav {
-    gap: 0.65rem;
-    margin-top: 0.9rem;
-    flex-wrap: wrap;
-  }
-
-  .nav-btn {
-    padding: 0.65rem 1rem;
-    font-size: 0.58rem;
-    letter-spacing: 0.1em;
-  }
-
-  .nav-btn svg {
-    width: 10px;
-    height: 10px;
+    margin-top: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    width: 100%;
   }
 
   .nav-counter {
-    font-size: 0.72rem;
-    min-width: 42px;
+    display: none;
   }
-};
+
+  .nav-btn {
+    flex: 1;
+    min-width: 0;
+    padding: 0.85rem 0.75rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.12em;
+    justify-content: center;
+  }
+
+  .nav-btn svg {
+    width: 11px;
+    height: 11px;
+  }
+}
+
+

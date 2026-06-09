@@ -1,85 +1,90 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import '../Style/Temple.css';
+import { useLanguage } from '../Context/Languagecontext';
 
-// Import your temple images here
-// import kasturiImg from '../assets/kasturi-ranganathar.png';
-// import kamakshiImg from '../assets/kamakshiamman.png';
-// import karuvalurImg from '../assets/karuvalur-mariamman.png';
-// import kabaleeImg from '../assets/kabaleeswarar.png';
+// Import image assets
+import kasturiImg from '../Assets/temple1.png';
+import kamakshiImg from '../Assets/temple2.png';
+import karuvalurImg from '../Assets/temple3.png';
+import kabaleeImg from '../Assets/temple4.png';
 
-const temples = [
+// Structural Blueprint Config for Temples (Decoupled from localized texts)
+const TEMPLES_LAYOUT_BLUEPRINT = [
   {
-    id: 1,
-    name: 'Kasturi Ranganathar Temple',
-    role: 'Rajagopuram Constructor',
-    description:
-      'Constructed the grand Rajagopuram (gateway tower) for the Erode Town Kasturi Ranganathar Temple and conducted the sacred Kumbhabhishekam consecration ceremony, an investment of ₹1,25,00,000.',
-    // image: kasturiImg,
+    keyId: 'kasturi',
+    numericIndex: '01',
+    image: kasturiImg,
     imagePlaceholder: 'KR',
   },
   {
-    id: 2,
-    name: 'Arulmigu Kamakshiamman Temple',
-    role: 'Renovator & Consecrator',
-    description:
-      'Completely renovated and consecrated the Arulmigu Kamakshiamman Temple in his native village of Kanakkampalayam in 2008, breathing new life into this cherished shrine.',
-    // image: kamakshiImg,
+    keyId: 'kamakshi',
+    numericIndex: '02',
+    image: kamakshiImg,
     imagePlaceholder: 'KA',
   },
   {
-    id: 3,
-    name: 'Karuvalur Mariamman Temple',
-    role: 'Renovator & Consecrator',
-    description:
-      'Restored and consecrated the Arulmigu Karuvalur Mariamman Temple in Kanakkampalayam, preserving centuries of devotion and cultural heritage for future generations.',
-    // image: karuvalurImg,
+    keyId: 'karuvalur',
+    numericIndex: '03',
+    image: karuvalurImg,
     imagePlaceholder: 'KM',
   },
   {
-    id: 4,
-    name: 'Arudra Kabaleeswarar Temple',
-    role: 'Sacred Renovator',
-    description:
-      'Carried out sacred renovation and consecration works for the Arudra Kabaleeswarar Temple, restoring its spiritual grandeur and upholding the region\'s sacred traditions.',
-    // image: kabaleeImg,
+    keyId: 'kabalee',
+    numericIndex: '04',
+    image: kabaleeImg,
     imagePlaceholder: 'AK',
   },
 ];
 
-const trustActivities = [
-  {
-    icon: 'ॐ',
-    title: 'K.K.B. Religious Trust',
-    detail:
-      'As Managing Trustee, organised a massive Mahabharatham discourse series delivered by renowned orators Suki Sivam and Nagai Mukundan — receiving overwhelming public response from the people of Erode.',
-  },
-  {
-    icon: '🏛',
-    title: 'C.K.K. Centenary Marriage Hall',
-    detail:
-      'Constructed the C.K.K. Centenary Memorial Marriage Hall in memory of his grandfather C.K. Kandasamy Mudaliar and dedicated it entirely to public use.',
-  },
-  {
-    icon: '◎',
-    title: 'Temple Donation Drive',
-    detail:
-      'Contributed ₹1,00,000 each for the renovation and spiritual works of Arulmigu Netrunathar Temple, Perunduraiyar Temple, Kavundapadi Siva Temple, and Bhavani Sri Sangameswarar Temple.',
-  },
+// Structural Blueprint Config for Trust Cards
+const TRUST_LAYOUT_BLUEPRINT = [
+  { keyId: 'kkbTrust', icon: 'ॐ' },
+  { keyId: 'marriageHall', icon: '🏛' },
+  { keyId: 'donationDrive', icon: '◎' },
 ];
 
 export default function Temple() {
+  const { t, lang } = useLanguage();
+  const preservationCopy = t.templePreservation;
+
+  /* ── Dynamic Construction of Localized Temples ── */
+  const localizedTemples = useMemo(() => {
+    const templeTranslations = preservationCopy?.temples || {};
+    return TEMPLES_LAYOUT_BLUEPRINT.map((structure) => {
+      const copy = templeTranslations[structure.keyId] || {};
+      return {
+        id: structure.numericIndex,
+        image: structure.image,
+        imagePlaceholder: structure.imagePlaceholder,
+        name: copy.name || '',
+        role: copy.role || '',
+        description: copy.description || '',
+      };
+    });
+  }, [preservationCopy]);
+
+  /* ── Dynamic Construction of Localized Trust Activities ── */
+  const localizedTrustActivities = useMemo(() => {
+    const trustTranslations = preservationCopy?.trustActivities?.activities || {};
+    return TRUST_LAYOUT_BLUEPRINT.map((structure) => {
+      const copy = trustTranslations[structure.keyId] || {};
+      return {
+        icon: structure.icon,
+        title: copy.title || '',
+        detail: copy.detail || '',
+      };
+    });
+  }, [preservationCopy]);
+
   return (
-    <section className="temple-section" id="temple">
+    <section className={`temple-section ${lang === 'ta' ? 'temple-section--tamil' : ''}`} id="temple">
+      
       {/* ── Section Header ── */}
       <div className="temple-header">
-        <span className="temple-eyebrow">Devotion &amp; Heritage</span>
-        <h2 className="temple-title">Temple &amp; Heritage Preservation</h2>
-        <p className="temple-subtitle">
-          A lifelong commitment to preserving the sacred traditions and spiritual
-          landmarks of Erode — rebuilding temples, consecrating shrines, and
-          keeping devotion alive for generations to come.
-        </p>
-        <div className="temple-divider">
+        <span className="temple-eyebrow">{preservationCopy?.eyebrow}</span>
+        <h2 className="temple-title">{preservationCopy?.title}</h2>
+        <p className="temple-subtitle">{preservationCopy?.subtitle}</p>
+        <div className="temple-divider" aria-hidden="true">
           <span />
           <span className="temple-divider-diamond" />
           <span />
@@ -88,7 +93,7 @@ export default function Temple() {
 
       {/* ── Temple Cards Grid (checkerboard) ── */}
       <div className="temple-grid">
-        {temples.map((temple, index) => {
+        {localizedTemples.map((temple, index) => {
           const isEven = index % 2 === 0;
           return (
             <div
@@ -104,12 +109,12 @@ export default function Temple() {
                     className="temple-card__photo"
                   />
                 ) : (
-                  <div className="temple-card__photo-placeholder">
+                  <div className="temple-card__photo-placeholder" aria-hidden="true">
                     <span className="placeholder-initials">{temple.imagePlaceholder}</span>
                     <div className="placeholder-ornament" />
                   </div>
                 )}
-                <div className="temple-card__number">0{temple.id}</div>
+                <div className="temple-card__number">{temple.id}</div>
               </div>
 
               {/* Info cell */}
@@ -117,7 +122,7 @@ export default function Temple() {
                 <div className="temple-card__tag">{temple.role}</div>
                 <h3 className="temple-card__name">{temple.name}</h3>
                 <p className="temple-card__desc">{temple.description}</p>
-                <div className="temple-card__social">
+                <div className="temple-card__social" aria-hidden="true">
                   <span className="social-icon">✦</span>
                   <span className="social-icon">✦</span>
                   <span className="social-icon">✦</span>
@@ -131,18 +136,18 @@ export default function Temple() {
       {/* ── Religious Trust Activities ── */}
       <div className="trust-container">
         <div className="trust-header">
-          <span className="trust-eyebrow">Spiritual Legacy</span>
-          <h3 className="trust-title">Religious Trust Activities</h3>
+          <span className="trust-eyebrow">{preservationCopy?.trustActivities?.eyebrow}</span>
+          <h3 className="trust-title">{preservationCopy?.trustActivities?.title}</h3>
         </div>
         <div className="trust-cards">
-          {trustActivities.map((item, i) => (
+          {localizedTrustActivities.map((item, i) => (
             <div className="trust-card" key={i}>
-              <div className="trust-card__icon">{item.icon}</div>
+              <div className="trust-card__icon" aria-hidden="true">{item.icon}</div>
               <div className="trust-card__body">
                 <h4 className="trust-card__title">{item.title}</h4>
                 <p className="trust-card__detail">{item.detail}</p>
               </div>
-              <div className="trust-card__line" />
+              <div className="trust-card__line" aria-hidden="true" />
             </div>
           ))}
         </div>

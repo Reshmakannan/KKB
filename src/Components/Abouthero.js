@@ -1,8 +1,11 @@
 import React, { useEffect, useRef } from 'react';
 import '../Style/Abouthero.css';
+import { useLanguage } from "../Context/Languagecontext";
 
 const AboutHero = () => {
   const heroRef = useRef(null);
+  const { t, lang } = useLanguage();
+  const heroData = t.aboutHero;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -17,9 +20,18 @@ const AboutHero = () => {
     return () => observer.disconnect();
   }, []);
 
-  return (
-    <section className="about-hero" ref={heroRef}>
+  // Safe fallback processing for configuration row maps
+  const statsList = heroData?.stats || [
+    { num: '3+',   label: 'Decades of Excellence' },
+    { num: '12',   label: 'Industry Accolades'    },
+    { num: '50K+', label: 'Lives Transformed'     },
+  ];
 
+  return (
+    <section 
+      className={`about-hero${lang === 'ta' ? ' about-hero--tamil' : ''}`} 
+      ref={heroRef}
+    >
       {/* ── Ambient background layers ── */}
       <div className="ah-bg-layer ah-bg-vignette" />
       <div className="ah-bg-layer ah-bg-grain" />
@@ -50,37 +62,30 @@ const AboutHero = () => {
         {/* Eyebrow label */}
         <div className="ah-eyebrow">
           <span className="ah-eyebrow__line" />
-          <span className="ah-eyebrow__text">The Story Behind the Vision</span>
+          <span className="ah-eyebrow__text">{heroData?.eyebrow}</span>
           <span className="ah-eyebrow__line" />
         </div>
 
         {/* Main headline */}
         <h1 className="ah-title">
           <span className="ah-title__row">
-            <span className="ah-word ah-word--1">Born</span>
-            <span className="ah-word ah-word--2">to</span>
-            <span className="ah-word ah-word--serif ah-word--3">Lead.</span>
+            <span className="ah-word ah-word--1">{heroData?.titleRow1?.w1}</span>
+            <span className="ah-word ah-word--2">{heroData?.titleRow1?.w2}</span>
+            <span className="ah-word ah-word--serif ah-word--3">{heroData?.titleRow1?.w3}</span>
           </span>
           <span className="ah-title__row">
-            <span className="ah-word ah-word--4">Built</span>
-            <span className="ah-word ah-word--5">to</span>
-            <span className="ah-word ah-word--serif ah-word--6">Inspire.</span>
+            <span className="ah-word ah-word--4">{heroData?.titleRow2?.w4}</span>
+            <span className="ah-word ah-word--5">{heroData?.titleRow2?.w5}</span>
+            <span className="ah-word ah-word--serif ah-word--6">{heroData?.titleRow2?.w6}</span>
           </span>
         </h1>
 
         {/* Sub-copy */}
-        <p className="ah-subtitle">
-          A journey forged through discipline, vision, and an unrelenting pursuit
-          of excellence — from humble beginnings to the summit of influence.
-        </p>
+        <p className="ah-subtitle">{heroData?.subtitle}</p>
 
         {/* Stats — single horizontal row with dividers */}
         <div className="ah-stats">
-          {[
-            { num: '3+',   label: 'Decades of Excellence' },
-            { num: '12',   label: 'Industry Accolades'    },
-            { num: '50K+', label: 'Lives Transformed'     },
-          ].map(({ num, label }, i) => (
+          {statsList.map(({ num, label }, i) => (
             <React.Fragment key={label}>
               {i > 0 && <span className="ah-stat-divider" />}
               <div className="ah-stat" style={{ '--stat-delay': `${1.0 + i * 0.15}s` }}>

@@ -462,34 +462,245 @@
   color: var(--clr-ink-light);
 }
 
-/* ═══════════════════════════════════════════════════════════
-   Responsive
-   ═══════════════════════════════════════════════════════════ */
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
+
+  .cw-section {
+    padding: 6rem 1.5rem 5rem;
+  }
+
+  .cw-header {
+    margin-bottom: 3.5rem;
+    max-width: 600px;
+  }
+
+  .cw-title {
+    font-size: clamp(2.3rem, 4vw, 3.2rem);
+  }
+
+  /* Grid → 2 columns instead of 3 */
+  .cw-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    max-width: 900px;
+  }
+
+  /* Card adjustments */
+  .cw-card {
+    flex-direction: row;
+  }
+
+  .cw-card-stripe {
+    width: 48px;
+  }
+
+  .cw-card-title {
+    font-size: 1.2rem;
+  }
+
+  .cw-card-text {
+    font-size: 0.78rem;
+  }
+
+  .cw-stats {
+    flex-wrap: wrap;
+  }
+
+  .cw-stat {
+    min-width: 50%;
+    padding: 0.4rem 0;
+  }
+
+  .cw-bg-watermark {
+    font-size: 14rem;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .cw-section {
+    padding: 4.5rem 1.2rem;
+  }
+
+  .cw-header {
+    margin-bottom: 2.8rem;
+  }
+
+  .cw-title {
+    font-size: 2rem;
+  }
+
+  .cw-lead {
+    font-size: 0.85rem;
+  }
+
+  /* Grid → single column */
   .cw-grid {
     grid-template-columns: 1fr;
-    max-width: 560px;
+    gap: 1.4rem;
   }
+
+  /* Card becomes vertical stack */
   .cw-card {
     flex-direction: column;
+    border-radius: 14px;
   }
+
+  /* Stripe becomes top bar */
   .cw-card-stripe {
-    width: 100%; height: 40px;
+    width: 100%;
+    height: 44px;
     flex-direction: row;
-    padding: 0 1.4rem;
     justify-content: space-between;
-    align-items: center;
+    padding: 0 1rem;
   }
+
   .cw-card-index {
     writing-mode: horizontal-tb;
     transform: none;
-    font-size: 0.7rem;
+    font-size: 0.65rem;
   }
-  .cw-bg-watermark { font-size: 10rem; }
+
+  .cw-card-glyph {
+    font-size: 1rem;
+  }
+
+  .cw-card-body {
+    padding: 1.2rem;
+  }
+
+  .cw-card-title {
+    font-size: 1.15rem;
+  }
+
+  .cw-card-headline {
+    font-size: 0.82rem;
+  }
+
+  .cw-card-text {
+    font-size: 0.8rem;
+    line-height: 1.75;
+  }
+
+  /* Stats wrap cleanly */
+  .cw-stats {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .cw-stat {
+    flex: 1 1 45%;
+    border: 1px solid rgba(201,148,42,0.1);
+    padding: 0.5rem;
+    border-radius: 8px;
+  }
+
+  .cw-bg-watermark {
+    font-size: 10rem;
+    right: 0;
+  }
 }
 
-@media (max-width: 640px) {
-  .cw-section { padding: 5rem 1.2rem 4rem; }
-  .cw-stats { gap: 0; }
-  .cw-stat-value { font-size: 1rem; }
+@media (max-width: 425px) {
+
+  .cw-section {
+    padding: 3.5rem 0.9rem;
+  }
+
+  .cw-header {
+    margin-bottom: 2rem;
+  }
+
+  .cw-title {
+    font-size: 1.7rem;
+  }
+
+  .cw-lead {
+    font-size: 0.78rem;
+    line-height: 1.65;
+  }
+
+  /* Single column */
+  .cw-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  /* Card compact */
+  .cw-card {
+    flex-direction: column;
+    border-radius: 12px;
+  }
+
+  /* Stripe becomes compact header bar */
+  .cw-card-stripe {
+    height: 40px;
+    padding: 0 0.8rem;
+  }
+
+  .cw-card-index {
+    font-size: 0.6rem;
+  }
+
+  .cw-card-glyph {
+    font-size: 0.9rem;
+  }
+
+  .cw-card-body {
+    padding: 1rem;
+    gap: 0.6rem;
+  }
+
+  .cw-card-tag {
+    font-size: 0.55rem;
+  }
+
+  .cw-card-title {
+    font-size: 1rem;
+  }
+
+  .cw-card-headline {
+    font-size: 0.78rem;
+  }
+
+  .cw-card-text {
+    font-size: 0.76rem;
+    line-height: 1.7;
+  }
+
+  /* Stats become stacked */
+  .cw-stats {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .cw-stat {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .cw-stat-label {
+    font-size: 0.55rem;
+  }
+
+  .cw-stat-value {
+    font-size: 1rem;
+  }
+
+  /* Hide heavy background */
+  .cw-bg-watermark {
+    display: none;
+  }
+
+  .cw-bg-blob {
+    filter: blur(60px);
+    opacity: 0.6;
+  }
+
+  /* Closing quote */
+  .cw-closing-quote {
+    font-size: 0.95rem;
+    padding: 1rem 1.2rem;
+  }
 }

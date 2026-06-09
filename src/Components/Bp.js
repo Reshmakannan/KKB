@@ -1,56 +1,34 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useMemo } from 'react';
 import '../Style/Bp.css';
+import { useLanguage } from '../Context/Languagecontext';
 
-const businesses = [
-  {
-    id: 'kkb-garments',
-    tag: 'Textile Heritage',
-    name: 'KKB Garments',
-    tagline: 'Weaving Legacy into Every Thread',
-    description:
-      'Born from decades of textile mastery, KKB Garments stands as a living testament to craftsmanship that refuses to compromise. Each piece carries the weight of heritage and the precision of modern manufacturing — trusted by markets across India for consistent quality and an unrelenting eye for detail.',
-    points: [
-      { label: 'Specialisation', value: 'Premium lungi manufacturing with heritage-grade craftsmanship' },
-      { label: 'Market Presence', value: 'Deeply rooted across South Indian markets with loyal, long-standing clientele' },
-      { label: 'Craftsmanship', value: 'Strict quality benchmarks that honour traditional textile artistry' },
-    ],
-    accent: 'var(--clr-crimson)',
-    num: '01',
-  },
-  {
-    id: 'arun-mills',
-    tag: 'Manufacturing Force',
-    name: 'Arun Mills',
-    tagline: 'Powering Production at Scale',
-    description:
-      'Arun Mills represents the operational backbone of the KKB Group — a facility built for precision, speed, and scale. With robust infrastructure and a production philosophy anchored in efficiency, Arun Mills supplies the industry with raw capability that drives finished excellence.',
-    points: [
-      { label: 'Operations', value: 'High-capacity manufacturing with streamlined, modern production workflows' },
-      { label: 'Capabilities', value: 'End-to-end textile production supporting multiple downstream businesses' },
-      { label: 'Industry Role', value: 'A foundational contributor to the regional textile supply chain' },
-    ],
-    accent: 'var(--clr-gold)',
-    num: '02',
-  },
-  {
-    id: 'kkb-group',
-    tag: 'Group Ventures',
-    name: 'KKB Group Associations',
-    tagline: 'Vision That Extends Beyond Boundaries',
-    description:
-      'Arun Kumars influence reaches far beyond a single enterprise. As a trusted leader and strategic advisor across multiple ventures, he shapes business outcomes through wisdom, foresight, and an instinct for opportunity — nurturing a group ecosystem that grows together, guided by shared values.',
-    points: [
-      { label: 'Ventures', value: 'Diverse portfolio of businesses anchored in textiles, trade, and industry' },
-      { label: 'Leadership', value: 'Active advisory and directorial roles across the group s affiliated entities' },
-      { label: 'Strategy', value: 'Long-horizon planning and mentorship that drives sustainable group growth' },
-    ],
-    accent: 'var(--clr-crimson-deep)',
-    num: '03',
-  },
+// Static layout & styling properties kept outside render context
+const BUSINESS_CONFIG = [
+  { id: 'kkb-garments', num: '01', accent: 'var(--clr-crimson)' },
+  { id: 'arun-mills', num: '02', accent: 'var(--clr-gold)' },
+  { id: 'kkb-group', num: '03', accent: 'var(--clr-crimson-deep)' },
 ];
 
 const BPortfolio = () => {
   const cardsRef = useRef([]);
+  const { t, lang } = useLanguage();
+  const portfolioData = t.businessPortfolio;
+
+  /* ── Join language copies with the style structure configuration arrays ── */
+  const localizedBusinesses = useMemo(() => {
+    const rawData = portfolioData?.businesses || {};
+    return BUSINESS_CONFIG.map((config) => {
+      const copy = rawData[config.id] || {};
+      return {
+        ...config,
+        tag: copy.tag || '',
+        name: copy.name || '',
+        tagline: copy.tagline || '',
+        description: copy.description || '',
+        points: copy.points || [],
+      };
+    });
+  }, [portfolioData]);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -67,29 +45,30 @@ const BPortfolio = () => {
 
     cardsRef.current.forEach((el) => el && observer.observe(el));
     return () => observer.disconnect();
-  }, []);
+  }, [localizedBusinesses]); // Re-attach observers if localized values alter layout array instances
 
   return (
-    <section className="bp-section">
+    <section className={`bp-section ${lang === 'ta' ? 'bp-section--tamil' : ''}`}>
       {/* subtle decorative line */}
       <div className="bp-deco-line" aria-hidden="true" />
 
       <div className="bp-inner">
         <div className="bp-header">
-          <p className="bp-eyebrow">Enterprises &amp; Ventures</p>
-          <h2 className="bp-heading">Business Portfolio</h2>
-          <p className="bp-subhead">
-            A curated look at the businesses Arun Kumar Balusamy leads, builds, and inspires — each a chapter in a larger story of industry and impact.
-          </p>
+          <p className="bp-eyebrow">{portfolioData?.eyebrow}</p>
+          <h2 className="bp-heading">{portfolioData?.heading}</h2>
+          <p className="bp-subhead">{portfolioData?.subhead}</p>
         </div>
 
         <div className="bp-grid">
-          {businesses.map((biz, i) => (
+          {localizedBusinesses.map((biz, i) => (
             <article
               key={biz.id}
               className="bp-card"
               ref={(el) => (cardsRef.current[i] = el)}
-              style={{ '--bp-accent': biz.accent, '--bp-delay': `${i * 0.12}s` }}
+              style={{ 
+                '--bp-accent': biz.accent, 
+                '--bp-delay': `${i * 0.12}s` 
+              }}
             >
               <div className="bp-card-top">
                 <span className="bp-num">{biz.num}</span>
@@ -103,8 +82,8 @@ const BPortfolio = () => {
               </div>
 
               <ul className="bp-points">
-                {biz.points.map((pt) => (
-                  <li key={pt.label} className="bp-point">
+                {biz.points.map((pt, index) => (
+                  <li key={pt.label || index} className="bp-point">
                     <span className="bp-point-label">{pt.label}</span>
                     <span className="bp-point-value">{pt.value}</span>
                   </li>

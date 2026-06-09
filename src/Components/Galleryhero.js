@@ -1,8 +1,11 @@
 import React, { useEffect, useRef } from "react";
 import "../Style/Galeryhero.css";
+import { useLanguage } from "../Context/Languagecontext";
 
 const GalleryHero = () => {
   const heroRef = useRef(null);
+  const { t } = useLanguage();
+  const heroCopy = t.galleryHero;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -16,6 +19,12 @@ const GalleryHero = () => {
     if (heroRef.current) observer.observe(heroRef.current);
     return () => observer.disconnect();
   }, []);
+
+  // Safe destructuring fallbacks for title words
+  const titleData = heroCopy?.title || {};
+  const row1 = titleData.row1 || {};
+  const row2 = titleData.row2 || {};
+  const statsList = heroCopy?.stats || [];
 
   return (
     <section className="Gallery-hero" ref={heroRef}>
@@ -82,38 +91,31 @@ const GalleryHero = () => {
         {/* Eyebrow label */}
         <div className="gh-eyebrow">
           <span className="gh-eyebrow__line" />
-          <span className="gh-eyebrow__text">Frames of a Journey</span>
+          <span className="gh-eyebrow__text">{heroCopy?.eyebrow}</span>
           <span className="gh-eyebrow__line" />
         </div>
 
         {/* Main headline */}
         <h1 className="gh-title">
           <span className="gh-title__row">
-            <span className="gh-word gh-word--1">Seen</span>
-            <span className="gh-word gh-word--2">With</span>
-            <span className="gh-word gh-word--serif gh-word--3">Legacy.</span>
+            <span className="gh-word gh-word--1">{row1.word1}</span>
+            <span className="gh-word gh-word--2">{row1.word2}</span>
+            <span className="gh-word gh-word--serif gh-word--3">{row1.word3}</span>
           </span>
           <span className="gh-title__row">
-            <span className="gh-word gh-word--4">Filled</span>
-            <span className="gh-word gh-word--5">With</span>
-            <span className="gh-word gh-word--serif gh-word--6">Moments.</span>
+            <span className="gh-word gh-word--4">{row2.word4}</span>
+            <span className="gh-word gh-word--5">{row2.word5}</span>
+            <span className="gh-word gh-word--serif gh-word--6">{row2.word6}</span>
           </span>
         </h1>
 
         {/* Sub-copy */}
-        <p className="gh-subtitle">
-          A collection of moments capturing leadership, legacy, growth, and the
-          journey that continues to inspire generations.
-        </p>
+        <p className="gh-subtitle">{heroCopy?.subtitle}</p>
 
         {/* Stats — single horizontal row with dividers */}
         <div className="gh-stats">
-          {[
-            { num: "3+", label: "Decades of Excellence" },
-            { num: "12", label: "Industry Accolades" },
-            { num: "50K+", label: "Lives Transformed" },
-          ].map(({ num, label }, i) => (
-            <React.Fragment key={label}>
+          {statsList.map(({ num, label }, i) => (
+            <React.Fragment key={label || i}>
               {i > 0 && <span className="gh-stat-divider" />}
               <div
                 className="gh-stat"

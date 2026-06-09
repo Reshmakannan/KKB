@@ -1,8 +1,11 @@
 import React, { useEffect, useRef } from "react";
 import "../Style/Bhero.css";
+import { useLanguage } from "../Context/Languagecontext";
 
 const BusinessHero = () => {
   const heroRef = useRef(null);
+  const { t, lang } = useLanguage();
+  const heroData = t.businessHero;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -18,7 +21,10 @@ const BusinessHero = () => {
   }, []);
 
   return (
-    <section className="Business-hero" ref={heroRef}>
+    <section 
+      className={`Business-hero ${lang === 'ta' ? 'Business-hero--tamil' : ''}`} 
+      ref={heroRef}
+    >
       {/* ── Ambient background layers ── */}
       <div className="bh-bg-layer bh-bg-vignette" />
       <div className="bh-bg-layer bh-bg-grain" />
@@ -82,38 +88,38 @@ const BusinessHero = () => {
         {/* Eyebrow label */}
         <div className="bh-eyebrow">
           <span className="bh-eyebrow__line" />
-          <span className="bh-eyebrow__text">Inside the Legacy</span>
+          <span className="bh-eyebrow__text">{heroData?.eyebrowText}</span>
           <span className="bh-eyebrow__line" />
         </div>
 
         {/* Main headline */}
         <h1 className="bh-title">
-          <span className="bh-title__row">
-            <span className="bh-word bh-word--1">Driven</span>
-            <span className="bh-word bh-word--2">To</span>
-            <span className="bh-word bh-word--serif bh-word--3">Grow.</span>
-          </span>
-          <span className="bh-title__row">
-            <span className="bh-word bh-word--4">Built</span>
-            <span className="bh-word bh-word--5">For</span>
-            <span className="bh-word bh-word--serif bh-word--6">Impact.</span>
-          </span>
+          {heroData?.headlineRows?.map((row, rowIndex) => (
+            <span key={rowIndex} className="bh-title__row">
+              {row.map((word, wordIndex) => {
+                // Calculate incremental sequence order for animation targeting
+                const wordOrder = rowIndex * 3 + wordIndex + 1;
+                return (
+                  <span
+                    key={wordIndex}
+                    className={`bh-word bh-word--${wordOrder} ${
+                      word.isSerif ? "bh-word--serif" : ""
+                    }`}
+                  >
+                    {word.text}
+                  </span>
+                );
+              })}
+            </span>
+          ))}
         </h1>
 
         {/* Sub-copy */}
-        <p className="bh-subtitle">
-          A journey of innovation, manufacturing, and growth—showcasing the
-          vision, products, and achievements that continue to create lasting
-          impact.
-        </p>
+        <p className="bh-subtitle">{heroData?.subtitleText}</p>
 
         {/* Stats — single horizontal row with dividers */}
         <div className="bh-stats">
-          {[
-            { num: "3+", label: "Decades of Excellence" },
-            { num: "12", label: "Industry Accolades" },
-            { num: "50K+", label: "Lives Transformed" },
-          ].map(({ num, label }, i) => (
+          {heroData?.stats?.map(({ num, label }, i) => (
             <React.Fragment key={label}>
               {i > 0 && <span className="bh-stat-divider" />}
               <div

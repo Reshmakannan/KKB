@@ -535,3 +535,182 @@
       0 4px 12px rgba(0, 0, 0, 0.04);
   }
 }
+
+
+/* ═══════════════════════════════════════════════
+   TAMIL TYPOGRAPHY & LAYOUT FIX
+═══════════════════════════════════════════════ */
+
+.vm-header__eyebrow[data-lang="ta"] {
+  text-transform: none;
+  letter-spacing: 0.05em;
+  font-size: 0.85rem;
+}
+
+.vm-header__title[data-lang="ta"] {
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  line-height: 1.25;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.vm-circle__label[data-lang="ta"] {
+  font-size: 1rem;
+  letter-spacing: 0;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.vm-arc__text[data-lang="ta"] {
+  font-size: 0.95rem;
+  line-height: 2;
+  max-width: 260px;
+  margin-inline: auto;
+  text-align: center;
+  word-break: keep-all;
+}
+
+/* Increase card height for Tamil */
+.vm-card .vm-arc:has(.vm-arc__text[data-lang="ta"]) {
+  min-height: 340px;
+  height: auto;
+  padding-bottom: 2.5rem;
+}
+
+/* ─────────────────────────────
+   1024px
+───────────────────────────── */
+
+@media (max-width: 1024px) {
+
+  .vm-header__title[data-lang="ta"] {
+    font-size: 3rem;
+  }
+
+  .vm-arc__text[data-lang="ta"] {
+    font-size: 0.9rem;
+    line-height: 1.9;
+    max-width: 240px;
+  }
+
+  .vm-card .vm-arc:has(.vm-arc__text[data-lang="ta"]) {
+    min-height: 320px;
+  }
+}
+
+/* ─────────────────────────────
+   768px
+───────────────────────────── */
+
+@media (max-width: 768px) {
+
+  .vm-header__eyebrow[data-lang="ta"] {
+    font-size: 0.75rem;
+  }
+
+  .vm-header__title[data-lang="ta"] {
+    font-size: 2.4rem;
+    line-height: 1.3;
+  }
+
+  .vm-circle__label[data-lang="ta"] {
+    font-size: 0.9rem;
+  }
+
+  .vm-arc__text[data-lang="ta"] {
+    font-size: 0.82rem;
+    line-height: 1.8;
+    max-width: 200px;
+  }
+
+  .vm-card .vm-arc:has(.vm-arc__text[data-lang="ta"]) {
+    min-height: 290px;
+  }
+}
+
+/* ─────────────────────────────
+   425px
+───────────────────────────── */
+
+@media (max-width: 425px) {
+
+  .vm-header__eyebrow[data-lang="ta"] {
+    font-size: 0.65rem;
+    letter-spacing: 0.04em;
+  }
+
+  .vm-header__title[data-lang="ta"] {
+    font-size: 2rem;
+    line-height: 1.25;
+    padding-inline: 0.5rem;
+  }
+
+  .vm-circle__label[data-lang="ta"] {
+    font-size: 0.72rem;
+    line-height: 1.3;
+  }
+
+  .vm-arc__text[data-lang="ta"] {
+    font-size: 0.82rem;
+    line-height: 1.85;
+    max-width: 100%;
+  }
+
+  .vm-card .vm-arc:has(.vm-arc__text[data-lang="ta"]) {
+    min-height: 220px;
+    padding: 1.5rem 1.2rem;
+  }
+}
+
+.vm-section[data-lang="ta"] .vm-header__eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+.vm-section[data-lang="ta"] .vm-header__title {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.22;
+  font-weight: 600;
+  max-width: 850px;
+  margin-inline: auto;
+}
+
+.vm-section[data-lang="ta"] .vm-circle__label {
+  font-size: 0.88rem;
+  line-height: 1.3;
+}
+
+.vm-section[data-lang="ta"] .vm-arc__text {
+  font-size: 0.82rem;
+  line-height: 1.65;
+  max-width: 220px;
+  margin-inline: auto;
+}
+
+/* MOBILE BALANCE */
+@media (max-width: 768px) {
+  .vm-section[data-lang="ta"] .vm-header__title {
+    font-size: 2.2rem;
+    line-height: 1.25;
+  }
+
+  .vm-section[data-lang="ta"] .vm-arc__text {
+    font-size: 0.78rem;
+    line-height: 1.6;
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 425px) {
+  .vm-section[data-lang="ta"] .vm-header__title {
+    font-size: 1.9rem;
+    line-height: 1.25;
+  }
+
+  .vm-section[data-lang="ta"] .vm-arc__text {
+    font-size: 0.78rem;
+    line-height: 1.6;
+    max-width: 100%;
+  }
+}

@@ -1,12 +1,13 @@
-import { useEffect, useRef, useState } from "react";
-import "../Style/Impact.css";
+import React, { useEffect, useRef, useState, useMemo } from 'react';
+import '../Style/Impact.css';
+import { useLanguage } from '../Context/Languagecontext';
 
-const stats = [
+// Structural design config array kept static outside rendering scope
+const STATS_STRUCTURE = [
   {
+    id: 'experience',
     value: 25,
-    suffix: "+",
-    label: "Years of Experience",
-    subLabel: "Decades of mastery",
+    suffix: '+',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="20" cy="20" r="16" stroke="currentColor" strokeWidth="1.2"/>
@@ -16,10 +17,9 @@ const stats = [
     ),
   },
   {
+    id: 'businesses',
     value: 120,
-    suffix: "+",
-    label: "Businesses Managed",
-    subLabel: "Across diverse sectors",
+    suffix: '+',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect x="6" y="18" width="8" height="14" stroke="currentColor" strokeWidth="1.2"/>
@@ -30,10 +30,9 @@ const stats = [
     ),
   },
   {
+    id: 'workforce',
     value: 5000,
-    suffix: "+",
-    label: "Workforce Supported",
-    subLabel: "Livelihoods empowered",
+    suffix: '+',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="14" cy="13" r="5" stroke="currentColor" strokeWidth="1.2"/>
@@ -44,10 +43,9 @@ const stats = [
     ),
   },
   {
+    id: 'customers',
     value: 50000,
-    suffix: "+",
-    label: "Customers Served",
-    subLabel: "Trust built over time",
+    suffix: '+',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M20 6 L24 14 L34 15.5 L27 22 L28.5 32 L20 28 L11.5 32 L13 22 L6 15.5 L16 14 Z" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round"/>
@@ -55,10 +53,9 @@ const stats = [
     ),
   },
   {
+    id: 'reach',
     value: 8,
-    suffix: "+",
-    label: "Industry Reach",
-    subLabel: "Verticals commanded",
+    suffix: '+',
     icon: (
       <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="20" cy="20" r="14" stroke="currentColor" strokeWidth="1.2"/>
@@ -90,14 +87,11 @@ function useCountUp(target, duration = 2200, start = false) {
 
 function StatCard({ stat, index, inView }) {
   const count = useCountUp(stat.value, 2000 + index * 150, inView);
-  const [hovered, setHovered] = useState(false);
 
   return (
     <div
       className={`stat-card ${inView ? "stat-card--visible" : ""}`}
       style={{ "--delay": `${index * 0.12}s` }}
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
     >
       {/* Corner ornaments */}
       <span className="stat-card__corner stat-card__corner--tl" />
@@ -132,6 +126,21 @@ function StatCard({ stat, index, inView }) {
 export default function ImpactStats() {
   const sectionRef = useRef(null);
   const [inView, setInView] = useState(false);
+  const { t, lang } = useLanguage();
+  const impactData = t.impactStats;
+
+  /* ── Structural Assembly combining Translation Dictionaries with Base Mappings ── */
+  const localizedStats = useMemo(() => {
+    const rawStatsCopy = impactData?.stats || {};
+    return STATS_STRUCTURE.map((item) => {
+      const copy = rawStatsCopy[item.id] || {};
+      return {
+        ...item,
+        label: copy.label || '',
+        subLabel: copy.subLabel || '',
+      };
+    });
+  }, [impactData]);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -143,7 +152,7 @@ export default function ImpactStats() {
   }, []);
 
   return (
-    <section className="impact-section" ref={sectionRef}>
+    <section className={`impact-section ${lang === 'ta' ? 'impact-section--tamil' : ''}`} ref={sectionRef}>
       {/* Background noise texture layer */}
       <div className="impact-section__noise" />
 
@@ -153,21 +162,18 @@ export default function ImpactStats() {
       {/* Header */}
       <div className={`impact-header ${inView ? "impact-header--visible" : ""}`}>
         <p className="impact-header__eyebrow">
-          <span className="impact-header__eyebrow-line" />
-          Legacy in Numbers
-          <span className="impact-header__eyebrow-line" />
+          <span className="impact-header__eyebrow-line" aria-hidden="true" />
+          {impactData?.eyebrow}
+          <span className="impact-header__eyebrow-line" aria-hidden="true" />
         </p>
-        <h2 className="impact-header__title">Impact &amp; Growth</h2>
-        <p className="impact-header__subtitle">
-          A testament to unwavering commitment, enduring partnerships,
-          and a legacy built across generations.
-        </p>
+        <h2 className="impact-header__title">{impactData?.title}</h2>
+        <p className="impact-header__subtitle">{impactData?.subtitle}</p>
       </div>
 
       {/* Stats Grid */}
       <div className="impact-grid">
-        {stats.map((stat, i) => (
-          <StatCard key={i} stat={stat} index={i} inView={inView} />
+        {localizedStats.map((stat, i) => (
+          <StatCard key={stat.id} stat={stat} index={i} inView={inView} />
         ))}
       </div>
 

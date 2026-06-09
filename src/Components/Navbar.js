@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { useLanguage } from '../Context/Languagecontext';
 import '../Style/Navbar.css';
 
 const Navbar = () => {
@@ -7,6 +8,7 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
   const location = useLocation();
+  const { lang, t, toggleLanguage } = useLanguage();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -15,24 +17,24 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { label: 'Home', href: '/' },
+    { label: t.nav.home, href: '/' },
     {
-      label: 'About',
+      label: t.nav.about,
       href: '/about',
-      dropdown: ['Journey', 'Career Growth', 'Leadership', 'Achievements'],
+      dropdown: t.nav.dropdowns.about,
     },
     {
-      label: 'Business',
+      label: t.nav.business,
       href: '/business',
-      dropdown: ['Brand Story', 'Our Products', 'Gallery', 'Distribution'],
+      dropdown: t.nav.dropdowns.business,
     },
     {
-      label: 'Political',
+      label: t.nav.political,
       href: '/political',
-      dropdown: ['Vision & Mission', 'Public Service', 'Projects', 'Social Work'],
+      dropdown: t.nav.dropdowns.political,
     },
-    { label: 'Gallery', href: '/gallery' },
-    { label: 'News', href: '/news' },
+    { label: t.nav.gallery, href: '/gallery' },
+    { label: t.nav.news, href: '/news' },
   ];
 
   const isActive = (href) => {
@@ -83,7 +85,7 @@ const Navbar = () => {
         {/* LOGO */}
         <Link to="/" className="navbar__logo">
           <span className="navbar__logo-text">KKB</span>
-          <span className="navbar__logo-sub">Tradition & Legacy</span>
+          <span className="navbar__logo-sub">{t.hero.tagline}</span>
         </Link>
 
         {/* RIGHT LINKS */}
@@ -121,8 +123,22 @@ const Navbar = () => {
             </li>
           ))}
 
-          <li>
-            <Link to="/contact" className="navbar__cta">Contact</Link>
+          {/* LANGUAGE SWITCHER */}
+          <li className="navbar__item navbar__item--lang">
+            <button
+              className="navbar__lang-toggle"
+              onClick={toggleLanguage}
+              aria-label="Toggle language"
+              title={lang === 'en' ? 'Switch to Tamil' : 'Switch to English'}
+            >
+              <span className={`navbar__lang-option ${lang === 'en' ? 'navbar__lang-option--active' : ''}`}>
+                EN
+              </span>
+              <span className="navbar__lang-divider">|</span>
+              <span className={`navbar__lang-option ${lang === 'ta' ? 'navbar__lang-option--active' : ''}`}>
+                த
+              </span>
+            </button>
           </li>
         </ul>
 
@@ -149,8 +165,19 @@ const Navbar = () => {
           </Link>
         ))}
         <Link to="/contact" className="navbar__mobile-cta" onClick={() => setMenuOpen(false)}>
-          Contact
+          {t.nav.contact}
         </Link>
+
+        {/* MOBILE LANGUAGE TOGGLE */}
+        <button
+          className="navbar__mobile-lang"
+          onClick={toggleLanguage}
+          aria-label="Toggle language"
+        >
+          <span className={lang === 'en' ? 'navbar__mobile-lang--active' : ''}>English</span>
+          <span className="navbar__lang-divider"> | </span>
+          <span className={lang === 'ta' ? 'navbar__mobile-lang--active' : ''}>தமிழ்</span>
+        </button>
       </div>
     </nav>
   );

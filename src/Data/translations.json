@@ -1,0 +1,3221 @@
+{
+  "en": {
+    "lang": "en",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "business": "Business",
+      "political": "Political",
+      "gallery": "Gallery",
+      "news": "News",
+      "contact": "Contact",
+      "dropdowns": {
+        "about": ["Journey", "Career Growth", "Leadership", "Achievements"],
+        "business": [
+          "Brand Story",
+          "Business Portfolio",
+          "Core Pillars",
+          "Products & Industries",
+          "Impact & Growth",
+          "Milestones & Legacy"
+        ],
+        "political": [
+          "Vision",
+          "Educational Impact",
+          "Philanthropy",
+          "Civic Service",
+          "Tamil Development",
+          "Heritage Preservation",
+          "Awards and Recognition"
+        ]
+      }
+    },
+    "hero": {
+      "established": "EST. 2024",
+      "groupName": "KKB GROUP",
+      "honorific": "A Visionary Profile",
+      "namePrefix": "Mr. Arun Kumar",
+      "nameSurname": "Balusamy",
+      "role1": "Managing Leader",
+      "role2": "KKB Kungi Brand",
+      "role3": "Philanthropist",
+      "description": "A luminary of enterprise and compassion, Arun Kumar Balusamy has shaped the KKB Kungi Brand into a hallmark of trust and excellence — dedicating himself to enriching the communities that inspire him.",
+      "cta": "Discover His Journey",
+      "tagline": "Tradition & Legacy",
+      "subheading": "Managing Director, KKB Group",
+      "cta_primary": "Explore Journey",
+      "cta_secondary": "Our Business"
+    },
+    "vm": {
+      "eyebrow": "Purpose. Passion. Progress.",
+      "title": "Purpose Behind the Journey",
+      "cards": {
+        "vision": {
+          "label": "Vision",
+          "text": "To be the enduring symbol of excellence — a legacy brand that inspires every generation to pursue craft, beauty, and purpose without compromise."
+        },
+        "mission": {
+          "label": "Mission",
+          "text": "We exist to curate the rare, celebrate the artisan, and deliver experiences so refined they become lifelong memories for those who seek the extraordinary."
+        }
+      }
+    },
+    "businessHighlight": {
+      "eyebrow": "Business Highlight",
+      "title": "BUILDING THE BRAND",
+      "cards": [
+        {
+          "id": "01",
+          "label": "Brand Legacy",
+          "title": "A trusted identity with a sharper presence",
+          "description": "We refine the brand story with a more polished visual language, helping it feel established, premium, and instantly recognizable across every touchpoint.",
+          "metric": "30+",
+          "metricLabel": "Years of trust",
+          "cardText": "A heritage-led business deserves a presentation that feels refined, current, and memorable in every interaction."
+        },
+        {
+          "id": "02",
+          "label": "Retail Strength",
+          "title": "Consistency that travels across every market",
+          "description": "From distribution visibility to customer-facing presentation, the brand experience is shaped to feel clear, premium, and aligned wherever people encounter it.",
+          "metric": "100+",
+          "metricLabel": "Dealer partners",
+          "cardText": "Every outlet, dealer, and display should communicate the same confidence and quality without losing local relevance."
+        },
+        {
+          "id": "03",
+          "label": "Customer Recall",
+          "title": "Memorable details that deepen recognition",
+          "description": "The brand becomes easier to remember when typography, structure, hierarchy, and presentation work together with precision and restraint.",
+          "metric": "50K+",
+          "metricLabel": "Customer reach",
+          "cardText": "Premium brands stay in memory because they repeat their strengths with clarity, balance, and a strong sense of identity."
+        }
+      ]
+    },
+    "service": {
+      "eyebrow": "Empowering People",
+      "title": "Service Beyond Business",
+      "desc": "We don't just run a business — we invest in communities, uplift artisans, and leave a mark that outlasts any transaction.",
+      "cards": {
+        "card1": {
+          "headline": "Educational ",
+          "headlineItalic": "Support",
+          "sub": "Investing in minds, shaping the future."
+        },
+        "card2": {
+          "tag": "Craftsmanship",
+          "headline": "Hands That Build Dreams",
+          "headlineItalic": "Build",
+          "sub": "Supporting local makers & artisans."
+        },
+        "card3": {
+          "tag": "Stories",
+          "headline": "Social Impact",
+          "headlineItalic": " Programs",
+          "sub": "Conversations that matter."
+        },
+        "card4": {
+          "quote": "We were created to cut through the ordinary — to make things with the resources we had, to invite the world in, and ensure our culture's survival through design.",
+          "attr": "— Michael Murphy, Community Leader"
+        },
+        "card5": {
+          "tag": "Empowerment",
+          "headline": "Charity & ",
+          "headlineItalic": "Welfare",
+          "sub": "Lending a hand, lifting a soul."
+        }
+      }
+    },
+    "achievements": {
+      "eyebrow": "Recognition & Milestones",
+      "titleNormal": "Awards & ",
+      "titleAccent": "Achievements",
+      "subtitle": "A distinguished legacy of leadership, commerce, and community impact across Tamil Nadu and beyond.",
+      "namecard": {
+        "name": "K.K.B.P. Arunkumar",
+        "role": "Managing Director, K.K.B. & Co."
+      },
+      "orbitLabels": {
+        "legacy": "Legacy",
+        "growth": "Growth",
+        "nation": "Nation",
+        "people": "People",
+        "world": "World",
+        "honor": "Honor"
+      },
+      "cards": {
+        "card1": {
+          "category": "Corporate Legacy",
+          "tagline": "50 Years of Business Integrity",
+          "title": "Golden Jubilee Milestone",
+          "desc": "Steered K.K.B. Palunisamy & Co. into its next half-century, marking the Golden Jubilee with a prestigious commemorative souvenir released alongside state dignitaries.",
+          "highlight": "50th Anniversary"
+        },
+        "card2": {
+          "category": "BNI Leadership",
+          "tagline": "Erode Beacon Chapter",
+          "title": "BNI Regional Award",
+          "desc": "Generated ₹120 Crores in business volume, passed 2,000+ high-value referrals, and hosted 800+ national & international visitors through exceptional networking mastery.",
+          "highlight": "₹120 Cr. Impact"
+        },
+        "card3": {
+          "category": "State Felicitation",
+          "tagline": "IAS Leadership Recognition",
+          "title": "Government Commendations",
+          "desc": "Formally felicitated by Dr. S. Prabhakar, I.A.S. (Special Secretary, Tamil Nadu) and Dr. S. Kandasamy, I.A.S. (District Collector, Erode) for progressive commerce and CSR.",
+          "highlight": "Top IAS Officials"
+        },
+        "card4": {
+          "category": "Industrial Incubation",
+          "tagline": "EUMA Initiative",
+          "title": "Entrepreneurial Mentorship",
+          "desc": "90% of entrepreneurs in the core Erode textile market were trained within his establishment. Established a dedicated B2C wing to modernize retail merchant systems.",
+          "highlight": "90% Market Impact"
+        },
+        "card5": {
+          "category": "Socio-Civic Leadership",
+          "tagline": "Youth & Community",
+          "title": "National Youth President",
+          "desc": "Trustee of Young Merchants Welfare Association and President of AIMPA's national Youth Wing, actively empowering the next generation of industrialists and community leaders.",
+          "highlight": "AIMPA National President"
+        },
+        "card6": {
+          "category": "World Records",
+          "tagline": "Limca · Asian · Tamilan Books",
+          "title": "Global Record Forum",
+          "desc": "Orchestrated a multi-category world-record forum across 36 domains at Erode Hindu Educational Institution, mobilising hundreds of students to secure certifications in 3 global registries.",
+          "highlight": "36 Domains · 3 Registries"
+        }
+      }
+    },
+    "aboutHero": {
+      "eyebrow": "The Story Behind the Vision",
+      "titleRow1": {
+        "w1": "Born",
+        "w2": "to",
+        "w3": "Lead."
+      },
+      "titleRow2": {
+        "w4": "Built",
+        "w5": "to",
+        "w6": "Inspire."
+      },
+      "subtitle": "A journey forged through discipline, vision, and an unrelenting pursuit of excellence — from humble beginnings to the summit of influence.",
+      "stats": [
+        { "num": "3+", "label": "Decades of Excellence" },
+        { "num": "12", "label": "Industry Accolades" },
+        { "num": "50K+", "label": "Lives Transformed" }
+      ]
+    },
+    "journey": {
+      "eyebrow": "Our Story",
+      "title": "Journey",
+      "prevLabel": "Previous year",
+      "nextLabel": "Next year",
+      "stepLabel": "Step",
+      "nodes": {
+        "node1": {
+          "title": "Birth & Humble Beginnings",
+          "subtitle": "Rooted in Vision & Values",
+          "description": "Born into a family steeped in textile tradition and community leadership, Arun Kumar Balusamy inherited discipline, integrity, and business ethics from his father — renowned entrepreneur K.K. Balusamy. Success was never handed; it was earned."
+        },
+        "node2": {
+          "title": "School — Erode Hindu Kalvi Nilayam",
+          "subtitle": "Character Forged in Discipline",
+          "description": "His schooling years built a foundation of strong interpersonal skills, competitive spirit, and natural leadership. Focused, practical, and driven — these traits shaped the entrepreneur he was destined to become."
+        },
+        "node3": {
+          "title": "PSG College of Arts & Science",
+          "subtitle": "Passion Beyond Academics",
+          "description": "Pursuing BBM/BBA at one of Tamil Nadu's premier institutions, he discovered a deep interest in fabrics, market operations, and business administration — combining academic rigour with real-world industry insight."
+        },
+        "node4": {
+          "title": "Label Assistant — K.K. Balusamy & Co.",
+          "subtitle": "Ground Level to the Top",
+          "description": "He entered the family business not as an heir, but as a label assistant — mixing glue, handling labels, mastering operations. Through tireless dedication and continuous learning, he rose entirely on merit."
+        },
+        "node5": {
+          "title": "Rise as Visionary Leader",
+          "subtitle": "\"Never Say No\" Mindset",
+          "description": "Expanding the company into knitted garments, formal wear, dhotis, home textiles, and weaving units — he led product development, strategic planning, financial growth, and B2C evolution with courage and unconventional thinking."
+        },
+        "node6": {
+          "title": "Social Responsibility",
+          "subtitle": "Empowering Communities",
+          "description": "Serving as Trustee of the Young Merchants Welfare Association and President of AIMPA's Youth Wing, he mentored thousands of workers into independent entrepreneurs and organized world-record youth forums."
+        },
+        "node7": {
+          "title": "Managing Director",
+          "subtitle": "Leadership Through Action",
+          "description": "Today he serves as Managing Director, Trustee, Proprietor, Partner, and Joint Secretary — leading with courage and relentless execution. His journey from label assistant to MD remains a benchmark of meritocratic leadership."
+        },
+        "node8": {
+          "title": "Legacy & Continuing Vision",
+          "subtitle": "Impact Beyond Business",
+          "description": "A devoted family man, avid reader, fitness enthusiast — Arun Kumar Balusamy stands as a symbol of entrepreneurial passion, visionary leadership, and lasting social commitment, inspiring the next generation of industrialists."
+        }
+      }
+    },
+
+    "careerGrowth": {
+      "kicker": "Career Growth & Corporate Rise",
+      "title": "Rise Begins Here",
+      "intro": "A rise shaped by humility, operational mastery, and the responsibility of carrying KKB Lungis and Arun Mills into a stronger future.",
+      "controls": {
+        "prevLabel": "Previous card",
+        "nextLabel": "Next card",
+        "navLabel": "Card navigation",
+        "goToLabel": "Go to",
+        "viewLabel": "View"
+      },
+      "cards": {
+        "card1": {
+          "eyebrow": "Entering the Business World",
+          "title": "From Label Assistant to Business Leader",
+          "description": "Mr. Arunkumar began his journey at M/s. K.K. Balusamy & Co. from the most grounded role of Label Assistant. From preparing glue for product labels to understanding daily production movement, he learned the business through real work, discipline, and observation.",
+          "highlight": "That early experience shaped a leader who understands people, process, product, and pressure from the inside."
+        },
+        "card2": {
+          "eyebrow": "Family Business, Earned Responsibility",
+          "title": "Strengthening the Legacy of KKB Lungis",
+          "description": "KKB Lungis is a respected family business, but his position was earned through involvement and consistent contribution. He studied the pulse of the lungi trade, strengthened administration, and carried the brand forward with accountability.",
+          "highlight": "As Managing Director of KKB Lungies, he remains a dependable shoulder for the wider KKB Group companies."
+        },
+        "card3": {
+          "eyebrow": "Corporate Rise",
+          "title": "A Managing Director Defined by Action",
+          "description": "With a firm Never Say No attitude, he turned traditional challenges into structured opportunities. His leadership brought sharper financial planning, stronger systems, and a confident move toward B2C growth.",
+          "highlight": "He also owns Arun Mills, adding manufacturing depth, scale, and future-ready strength to his textile vision."
+        },
+        "card4": {
+          "eyebrow": "Strategic Expansion",
+          "title": "Expanding Tradition into a Larger Textile Vision",
+          "description": "Under his guidance, the group expanded into knitted garments, formal wear, premium dhotis, home textiles, self-reliant weaving units, and grey material manufacturing.",
+          "highlight": "His growth story connects heritage with progress, preserving the roots of KKB while building a broader textile future."
+        }
+      }
+    },
+    "earlyLife": {
+      "eyebrow": "A Life of Purpose & Service",
+      "titlePre": "Leadership & ",
+      "titleEm": "Legacy",
+      "subtitle": "Five pillars that define a life of impact",
+      "placeholderText": "Photo",
+      "controls": {
+        "viewMore": "View More",
+        "prevChapter": "Previous chapter",
+        "nextChapter": "Next chapter",
+        "goTo": "Go to",
+        "prevBtn": "← Previous",
+        "nextBtn": "Next →",
+        "close": "Close",
+        "viewMoreDetails": "View more details"
+      },
+      "chapters": {
+        "ch1": {
+          "category": "Educational Service",
+          "title": "Patron of Education",
+          "tagline": "Building Futures, Shaping Generations",
+          "body": "Founder of Hindu Global CBSE School (est. 2022), he delivers international-standard education to Erode. As Joint Secretary of the Mudaliar Educational Trust, he oversees Erode Arts & Science College, Dr. RANM Arts & Science College, EIT Polytechnic, and Kamatchiamman ITI.",
+          "quote": "A Saraswati in educational service — the pride of students, the guardian of knowledge.",
+          "expandTitle": "A Lifetime Dedicated to Learning",
+          "traits": [
+            "Founder — Hindu Global CBSE School, 2022",
+            "Joint Secretary — Mudaliar Educational Trust",
+            "Oversees 5 educational institutions",
+            "Annual scholarships via C.K.K. Trust"
+          ],
+          "expandContent": [
+            "Under the Erode Hindu Kalvi Nilayam Trust, he holds responsibility for Erode Hindu Kalvi Nilayam MHSS, Hindu Global CBSE School, and Erode Hindu Nursery & Primary Schools across two locations.",
+            "Through the C.K.K. Trust — founded in memory of his grandfather Mr. C.K. Kandasamy Mudaliar — he conducts annual literary festivals, debate forums (Pattimandram), and thought-sharing sessions, distributing scholarships to both male and female students each year.",
+            "He presented cheques worth ₹55 Lakhs as gratuity to 51 retired teachers and staff of Erode Hindu Kalvi Nilayam MHSS — honouring a lifetime of service in education."
+          ]
+        },
+        "ch2": {
+          "category": "Business Achievement",
+          "title": "The Entrepreneur's Entrepreneur",
+          "tagline": "Creating Businesses, Not Just Businesses",
+          "body": "EUMA — his landmark initiative at K.K.B & Co. — didn't just train workers, it transformed them into independent entrepreneurs. Today, 90% of textile workers in Erode Bazaar Street trace their roots to his enterprise. His B2C model redefined retail commerce in the region.",
+          "quote": "Countless entrepreneurs were created. They didn't leave with skills alone — they left with futures.",
+          "expandTitle": "From One Enterprise, Many Enterprises",
+          "traits": [
+            "90% of Erode Bazaar textile workers — K.K.B alumni",
+            "EUMA — skills to entrepreneurship pipeline",
+            "B2C setup for retail business growth",
+            "Pioneer of industrial incubation in Erode"
+          ],
+          "expandContent": [
+            "EUMA (under K.K.B & Co.) taught textile-related technical skills to workers — and then actively supported them in launching independent businesses, making the enterprise a true incubator of livelihoods.",
+            "The B2C organisation was established specifically to encourage retail business, bridging the gap between producers and consumers and nurturing a culture of direct commerce in the region.",
+            "His approach to business was always ecosystem-first: build one strong enterprise, and from it, grow a hundred more. This philosophy made him one of Erode's most impactful industrial leaders."
+          ]
+        },
+        "ch3": {
+          "category": "Social Service",
+          "title": "Serving the Community",
+          "tagline": "A Guardian to the Elderly, A Strength to the Needy",
+          "body": "As Managing Trustee of Aru Seva Sangam, he provides free daily meals to patients and their attendants at Erode Government Hospital. He donated ₹6 Lakhs in equipment to Erode Aatma (Electric Crematorium) and serves as its Trustee — extending dignity even in life's final moments.",
+          "quote": "A sweetheart to the youth, a guardian to the elderly — he serves where it matters most.",
+          "expandTitle": "Compassion in Action",
+          "expandContent": [
+            "Aru Seva Sangam, under his leadership as Managing Trustee, has been consistently providing free lunches to patients undergoing treatment at the Erode Government Hospital, as well as to their family attendants — a quiet act of extraordinary compassion.",
+            "His ₹6 Lakh contribution of equipment to Erode Aatma (Electric Crematorium), where he also serves as Trustee, ensures dignified last rites for families across the community regardless of means.",
+            "These acts of service reflect a man who sees leadership not as authority, but as responsibility — choosing to show up where need is greatest and visibility is least."
+          ]
+        },
+        "ch4": {
+          "category": "Charitable & Religious",
+          "title": "Faith, Heritage & Community",
+          "tagline": "Preserving Sacred Spaces, Building Common Ones",
+          "body": "He constructed a Rajagopuram at Erode Kasthuri Ranganathar Temple — a ₹1.25 Crore act of devotion. He renovated Arudra Kapaleeswarar Temple, restored the Kamatchiamman Temple (2008) and Karuvulur Mariamman Temple (2025), and built the C.K.K. Centenary Memorial Marriage Hall for public use.",
+          "quote": "Stone by stone, he built not just temples — but the spirit of a community.",
+          "expandTitle": "A Legacy Carved in Stone",
+          "expandContent": [
+            "The Rajagopuram construction and Kumbhabhishekam at Erode Town Kasthuri Ranganathar Temple, valued at ₹1,25,00,000, stands as one of his most visible acts of devotion and community contribution.",
+            "He performed renovation and Kumbhabhishekam ceremonies for Arudra Kapaleeswarar Temple, his native village Arulmigu Kamatchiamman Temple in Kanakkampalayam (2008), and Arulmigu Karuvulur Mariamman Temple (2025).",
+            "Through the K.K.B Charitable Trust, he organised a landmark Mahabharatham lecture series delivered by Suki Sivam and Nagai Mukundan — drawing massive public response from across Erode. He also built the C.K.K. Centenary Memorial Marriage Hall for the benefit of the general public."
+          ]
+        },
+        "ch5": {
+          "category": "Political & Labor",
+          "title": "Leadership Beyond Business",
+          "tagline": "A Dynamic Man of Action",
+          "body": "In the 2011 Tamil Nadu Legislative Assembly Election, he spearheaded the campaign for V.C. Chandrakumar — delivering a decisive victory. He has provided gratuity to employees of Erode Hindu Kalvi Nilayam, and stands as a steadfast ally of EVKS Elangovan and the communities he serves.",
+          "quote": "If you are born, be born with qualities worthy of fame. — Thiruvalluvar",
+          "expandTitle": "The Complete Leader",
+          "expandContent": [
+            "His 2011 election campaign work for Mr. V.C. Chandrakumar — resulting in a victorious MLA seat — demonstrated that his influence and organisational ability extended well beyond commerce into the political fabric of Tamil Nadu.",
+            "His labour welfare commitment is equally significant: gratuity provided to the dedicated employees of Erode Hindu Kalvi Nilayam reflects a leader who never forgets the people who built what he leads.",
+            "\"A cultured individual who has performed noble duties across various fields — a dynamic man of action and a role model at a young age.\" His services span education, industry, society, faith, and governance — a complete leader in every sense."
+          ]
+        }
+      }
+    },
+    "milestonesModule": {
+      "eyebrow": "A Life of Achievement",
+      "titlePre": "Milestones of ",
+      "titleEm": "Success",
+      "subtitle": "Decades of dedication, recognition and legacy — chapter by chapter",
+      "controls": {
+        "prev": "Prev",
+        "next": "Next Milestone",
+        "complete": "Complete"
+      },
+      "items": [
+        {
+          "id": 1,
+          "category": "Industry Recognition",
+          "tag": "BNI Award",
+          "visualTitlePre": "Regional ",
+          "visualTitleEm": "Award",
+          "visualTitlePost": " Winner",
+          "contentTitle": "BNI Regional Award — Business Excellence Honoured",
+          "highlights": [
+            { "val": "2,000+", "lbl": "Referrals" },
+            { "val": "800+", "lbl": "Visitors" },
+            { "val": "₹120 Cr", "lbl": "Volume" }
+          ],
+          "paragraphs": [
+            "Arunkumar Palunisamy, Managing Director of Erode-based KKB & Co., was conferred the prestigious BNI Regional Award — a recognition that crowns exceptional professional dedication and transformative business impact within the Business Network International ecosystem."
+          ],
+          "points": [
+            "Generated over 2,000 business referrals, directly fuelling growth across the chapter.",
+            "Hosted 800+ visitors, strengthening the Erode Beacon chapter's presence and reach.",
+            "Drove a monumental business volume of ₹120 Crores — an extraordinary feat within a single chapter.",
+            "Secured the Erode Beacon Chapter's Regional Award on July 25 through collective leadership."
+          ],
+          "presenterLine": "Award jointly presented by Mahesh P.V. Giri and Ayush Bansal, citing Arunkumar's milestones as a source of inspiration for all BNI members."
+        },
+        {
+          "id": 2,
+          "category": "Legacy & Enterprise",
+          "tag": "Golden Jubilee",
+          "visualTitlePre": "50 Years of ",
+          "visualTitleEm": "Legacy",
+          "visualTitlePost": "",
+          "contentTitle": "Golden Jubilee — Half a Century of Business Excellence",
+          "highlights": [
+            { "val": "1974", "lbl": "Est. Year" },
+            { "val": "50th", "lbl": "Anniversary" },
+            { "val": "3 Gen", "lbl": "Leadership" }
+          ],
+          "paragraphs": [
+            "The grand Golden Jubilee of KKB Palunisamy & Co. — a cornerstone establishment near Hanumantharayan Temple, Erode South Agraharam Street — was celebrated at Erode Hindu Educational Institution with remarkable splendour, marking five uninterrupted decades of textile trade excellence."
+          ],
+          "points": [
+            "A commemorative Golden Jubilee Souvenir was released by Kalaiselvan, Secretary of Surya Engineering College, and received by Chairman Rajamanikkam of Shanmuga Salt Company.",
+            "Founded by the visionary K.K.B. Palunisamy and steered forward with distinction by son K.K.B.P. Arunkumar as Managing Director.",
+            "A spectacular musical performance by Surya Engineering College marked the celebration, attended by a massive gathering of public and industry luminaries.",
+            "Meticulous arrangements by Principal Manimohan, VP Gandhi, and PRO Velumani ensured a flawless evening."
+          ]
+        },
+        {
+          "id": 3,
+          "category": "Government Honour",
+          "tag": "State Recognition",
+          "visualTitlePre": "IAS ",
+          "visualTitleEm": "Honoured",
+          "visualTitlePost": " Recognition",
+          "contentTitle": "Honoured by Senior IAS Officers of Tamil Nadu",
+          "badgeText": "Official State Government Recognition",
+          "highlights": [
+            { "val": "Govt.", "lbl": "TN State" },
+            { "val": "TNIAMP", "lbl": "Project" },
+            { "val": "District", "lbl": "Collector" }
+          ],
+          "paragraphs": [
+            "In a mark of distinguished governmental acknowledgment, Arunkumar Palunisamy was formally honoured by senior IAS officers of Tamil Nadu — a testament to his wide-reaching contributions that extend well beyond commerce into civic and developmental spheres."
+          ],
+          "points": [
+            "Honoured by Shri Dr. S. Prabhakar, I.A.S., Special Secretary to the Government for the Tamil Nadu Irrigated Agriculture Modernisation Project — acknowledging his societal impact.",
+            "Recognised alongside by Shri Dr. S. Kandasamy, I.A.S., District Collector of Erode — affirming district-level esteem and trust.",
+            "This honour underscores his reputation as a business leader whose influence shapes the economic and agricultural landscape of the Erode region."
+          ]
+        },
+        {
+          "id": 4,
+          "category": "Entrepreneurship",
+          "tag": "EUMA Legacy",
+          "visualTitlePre": "90% of ",
+          "visualTitleEm": "Erode's",
+          "visualTitlePost": " Entrepreneurs",
+          "contentTitle": "Creating Entrepreneurs — The EUMA Legacy",
+          "highlights": [
+            { "val": "90%", "lbl": "Market Share" },
+            { "val": "100+", "lbl": "Entrepreneurs" },
+            { "val": "EUMA", "lbl": "Platform" }
+          ],
+          "paragraphs": [
+            "Through the EUMA (Erode Uniform Merchant Association) platform, KKB & Co. has done more than run a business — it has become a launchpad for an entire generation of entrepreneurs in the Erode textile ecosystem."
+          ],
+          "points": [
+            "EUMA has actively imparted not just textile technical skills but also business acumen, mentorship, and capital-planning guidance to every employee who joined KKB & Co.",
+            "Countless independent business ventures have been spawned through this mentorship model, creating a self-sustaining entrepreneurial chain.",
+            "A staggering 90% of entrepreneurs and workers currently operating in the Erode textile market trace their professional roots to training and employment at KKB & Co.",
+            "The B2C initiative was further established to promote and elevate the retail business sector, broadening reach and access."
+          ]
+        },
+        {
+          "id": 5,
+          "category": "Youth & Commerce",
+          "tag": "Associations",
+          "visualTitlePre": "Youth ",
+          "visualTitleEm": "Commerce",
+          "visualTitlePost": " Pioneer",
+          "contentTitle": "Championing Youth in Trade & Textile",
+          "highlights": [
+            { "val": "YMWA", "lbl": "Association" },
+            { "val": "AIMPA", "lbl": "Youth Wing" },
+            { "val": "85", "lbl": "BNI Members" }
+          ],
+          "paragraphs": [
+            "Beyond enterprise, Arunkumar Palunisamy has invested deeply in the future — channelling energy into youth development, trade associations, and national networks that connect emerging merchants to opportunity."
+          ],
+          "points": [
+            "Serves as Trustee of the Young Merchants Welfare Association (இளம் வணிகர் நலம் நாடும் சங்கம்), originally established by his father, with the mission of integrating youth into the textile industry.",
+            "Leads the association with continuous growth, actively mentoring the next generation of textile merchants with his father's founding vision alive and expanding.",
+            "Holds the distinguished role of President of the Youth Wing (Youth Way) of AIMPA — bringing youth voice to a national platform.",
+            "Operates within the Erode Beacon chapter of BNI — an 85-member chapter — where his personal contributions propelled ₹120 Crores in trade."
+          ]
+        },
+        {
+          "id": 6,
+          "category": "Record Setting",
+          "tag": "World Records",
+          "visualTitlePre": "World ",
+          "visualTitleEm": "Record",
+          "visualTitlePost": " Creator",
+          "contentTitle": "Three World Records — 36 Categories in 2013",
+          "highlights": [
+            { "val": "36", "lbl": "Categories" },
+            { "val": "3", "lbl": "World Records" },
+            { "val": "2013", "lbl": "Year" }
+          ],
+          "paragraphs": [
+            "In 2013, Arunkumar Palunisamy orchestrated a remarkable feat of civic leadership — organising world record competitions across 36 different categories at Erode Hindu Educational Institution and Hindu International School on Perundurai Road, enabling school students to script history on a global stage."
+          ],
+          "points": [
+            "Organised participation across 36 competitive categories, mobilising students, educators, and community members for a single landmark event.",
+            "Students achieved the Limca Book of World Records — one of India's most recognised record certifications, marking extraordinary achievement.",
+            "Also secured the Asian Book of World Records, placing the students and Erode on a continental map of excellence.",
+            "Culminating with the Tamilan Book of World Records — a culturally prestigious recognition honouring Tamil excellence and achievement."
+          ],
+          "presenterLine": "Venue: Erode Hindu Educational Institution & Hindu International School, Perundurai Road — 2013"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "His Journey",
+      "titleLine1": "The Man Behind",
+      "titleLine2": "The Legacy",
+      "desc1": "Mr. Arun Kumar Balusamy is a visionary entrepreneur and a dedicated political leader, known for blending traditional business excellence with modern leadership values.",
+      "desc2": "As the Managing Director of KKB Lungi Brand, he has built a strong reputation in the textile industry while actively contributing to social development and public service.",
+      "stats": {
+        "experience": { "value": "10+", "label": "Years Experience" },
+        "customers": { "value": "50K+", "label": "Customers" },
+        "dealers": { "value": "100+", "label": "Dealers" }
+      },
+      "title": "About Arun Kumar Balusamy",
+      "subtitle": "A life woven with purpose, perseverance, and pride.",
+      "sections": {
+        "journey": {
+          "title": "Journey",
+          "body": "From humble beginnings in Erode to the helm of a thriving textile empire, Arun Kumar Balusamy's journey is a testament to grit and vision."
+        },
+        "careerGrowth": {
+          "title": "Career Growth",
+          "body": "Steadily rising through the ranks of the textile industry, he transformed K.K. Balusamy & Co. into a multi-faceted enterprise."
+        },
+        "leadership": {
+          "title": "Leadership",
+          "body": "His leadership philosophy blends traditional values with modern business acumen, inspiring trust across communities."
+        },
+        "achievements": {
+          "title": "Achievements",
+          "body": "Recipient of numerous state and national recognitions for contributions to industry, education, and social welfare."
+        }
+      }
+    },
+    "businessHero": {
+      "eyebrowText": "Inside the Legacy",
+      "subtitleText": "A journey of innovation, manufacturing, and growth—showcasing the vision, products, and achievements that continue to create lasting impact.",
+      "headlineRows": [
+        [
+          { "text": "Driven", "isSerif": false },
+          { "text": "To", "isSerif": false },
+          { "text": "Grow.", "isSerif": true }
+        ],
+        [
+          { "text": "Built", "isSerif": false },
+          { "text": "For", "isSerif": false },
+          { "text": "Impact.", "isSerif": true }
+        ]
+      ],
+      "stats": [
+        { "num": "3+", "label": "Decades of Excellence" },
+        { "num": "12", "label": "Industry Accolades" },
+        { "num": "50K+", "label": "Lives Transformed" }
+      ]
+    },
+    "businessPortfolio": {
+      "eyebrow": "Enterprises & Ventures",
+      "heading": "Business Portfolio",
+      "subhead": "A curated look at the businesses Arun Kumar Balusamy leads, builds, and inspires — each a chapter in a larger story of industry and impact.",
+      "businesses": {
+        "kkb-garments": {
+          "tag": "Textile Heritage",
+          "name": "KKB Garments",
+          "tagline": "Weaving Legacy into Every Thread",
+          "description": "Born from decades of textile mastery, KKB Garments stands as a living testament to craftsmanship that refuses to compromise. Each piece carries the weight of heritage and the precision of modern manufacturing — trusted by markets across India for consistent quality and an unrelenting eye for detail.",
+          "points": [
+            {
+              "label": "Specialisation",
+              "value": "Premium lungi manufacturing with heritage-grade craftsmanship"
+            },
+            {
+              "label": "Market Presence",
+              "value": "Deeply rooted across South Indian markets with loyal, long-standing clientele"
+            },
+            {
+              "label": "Craftsmanship",
+              "value": "Strict quality benchmarks that honour traditional textile artistry"
+            }
+          ]
+        },
+        "arun-mills": {
+          "tag": "Manufacturing Force",
+          "name": "Arun Mills",
+          "tagline": "Powering Production at Scale",
+          "description": "Arun Mills represents the operational backbone of the KKB Group — a facility built for precision, speed, and scale. With robust infrastructure and a production philosophy anchored in efficiency, Arun Mills supplies the industry with raw capability that drives finished excellence.",
+          "points": [
+            {
+              "label": "Operations",
+              "value": "High-capacity manufacturing with streamlined, modern production workflows"
+            },
+            {
+              "label": "Capabilities",
+              "value": "End-to-end textile production supporting multiple downstream businesses"
+            },
+            {
+              "label": "Industry Role",
+              "value": "A foundational contributor to the regional textile supply chain"
+            }
+          ]
+        },
+        "kkb-group": {
+          "tag": "Group Ventures",
+          "name": "KKB Group Associations",
+          "tagline": "Vision That Extends Beyond Boundaries",
+          "description": "Arun Kumars influence reaches far beyond a single enterprise. As a trusted leader and strategic advisor across multiple ventures, he shapes business outcomes through wisdom, foresight, and an instinct for opportunity — nurturing a group ecosystem that grows together, guided by shared values.",
+          "points": [
+            {
+              "label": "Ventures",
+              "value": "Diverse portfolio of businesses anchored in textiles, trade, and industry"
+            },
+            {
+              "label": "Leadership",
+              "value": "Active advisory and directorial roles across the group s affiliated entities"
+            },
+            {
+              "label": "Strategy",
+              "value": "Long-horizon planning and mentorship that drives sustainable group growth"
+            }
+          ]
+        }
+      }
+    },
+    "manufacturingExcellence": {
+      "eyebrow": "Our Core Pillars",
+      "titleNormal": "Manufacturing ",
+      "titleEmphasized": "Excellence",
+      "subtitle": "Backed by state-of-the-art infrastructure and an unwavering commitment to quality, our production operations drive sustainable, high-precision industrial solutions.",
+      "badges": [
+        "ISO Certified",
+        "Zero-Defect Policy",
+        "Green Manufacturing",
+        "Global Standards"
+      ],
+      "pillars": {
+        "p1": {
+          "heading": "Quality First",
+          "tagline": "Commitment to superior products and standards.",
+          "body": "We adhere to stringent international quality benchmarks at every stage of production. Through rigorous testing, precision engineering, and continuous monitoring, we ensure every product meets the highest standards of reliability and performance."
+        },
+        "p2": {
+          "heading": "Modern Infrastructure",
+          "tagline": "Advanced manufacturing facilities and machinery.",
+          "body": "Our facilities are equipped with next-generation automation and cutting-edge industrial machinery. This robust technological backbone optimises production efficiency, minimises downtime, and scales operations seamlessly to meet global demands."
+        },
+        "p3": {
+          "heading": "Skilled Workforce",
+          "tagline": "The people who drive production excellence.",
+          "body": "Operational excellence is powered by our people. Our team of highly trained engineers, technicians, and specialists combine deep technical expertise with a culture of continuous improvement, ensuring precision in execution and safety in operations."
+        },
+        "p4": {
+          "heading": "Sustainable Growth",
+          "tagline": "Responsible and eco-conscious business practices.",
+          "body": "We believe in manufacturing with a purpose. By integrating eco-friendly processes, optimising resource consumption, minimising waste, and utilising energy-efficient technologies, we drive industrial growth that respects and preserves the environment."
+        }
+      }
+    },
+    "businessStory": {
+      "heading": "Success Stories",
+      "slides": [
+        {
+          "title": "How the Journey Started",
+          "role": "Managing Director, K.K. Balusamy & Co.",
+          "body": "Arun Kumar Balusamy's journey into textiles was not handed to him — it was earned. Inspired by his father, the legendary textile tycoon K.K. Balusamy, he entered the family business not as an heir, but as a learner. His first role? Mixing glue for product labels. From that humble beginning he observed, absorbed, and grew — building an intimate understanding of every layer of the business. His BBM degree from PSG College of Arts & Science, Coimbatore, gave him an academic foundation, but it was his unrelenting curiosity and passion for fabrics that set his destiny in motion."
+        },
+        {
+          "title": "Early Challenges",
+          "role": "Managing Director, K.K. Balusamy & Co.",
+          "body": "Stepping into a 60-year legacy business, the pressure to honour tradition while driving change was immense. Navigating a highly competitive textile market, managing a 5,000-plus customer base, and carving out his own identity within a family enterprise demanded extraordinary resilience. Yet Arun met every obstacle with his signature \"Never Say No\" attitude — refusing to be defined by difficulty. He embraced unconventional strategies and proved his mettle not through inheritance but through sheer determination and raw capability."
+        },
+        {
+          "title": "Growth Milestones",
+          "role": "Managing Director, K.K. Balusamy & Co.",
+          "body": "Under Arun Kumar's stewardship, K.K. Balusamy & Co. — an ISO Certified Clothes Manufacturer in Erode — transcended its origins. He spearheaded the founding of KKB Garments and Arun Mills, diversified the group's portfolio, and introduced long-range planning and structured financial development. Today the KKB Group stands as a pillar of the textile industry, serving customers across India. Arun now holds portfolios as Managing Director, Joint Secretary, Proprietor, Trustee, and Partner — testament to his expansive vision."
+        },
+        {
+          "title": "Business Philosophy",
+          "role": "Managing Director, K.K. Balusamy & Co.",
+          "body": "At the heart of Arun Kumar's success lies a philosophy rooted in passion, purpose, and people. He believes that in an era of hyper-competition and relentless disruption, the only way to stand out is to stand for something meaningful. His leadership is hands-on — he doesn't just show the way, he walks it alongside his team. He draws inspiration from motivational literature, channels energy through fitness, yoga, and cycling, and maintains a quiet intensity that keeps him focused on excellence. \"Passion,\" he says, \"is the secret of my success.\""
+        }
+      ]
+    },
+    "productsIndustries": {
+      "headerTitle": "Products & Industries",
+      "headerSubtitle": "From core heritage weaving to modern textile processing, we integrate traditional craftsmanship with high-capacity manufacturing to supply premium fabrics globally.",
+      "sectionLabel": "Our Products",
+      "slides": {
+        "s1": {
+          "heading": "Traditional Lungi Products",
+          "headingAccent": "Lungi",
+          "tagline": "Preserving heritage through premium ethnic wear.",
+          "body": "We specialize in the production of premium traditional lungis, combining authentic weaving patterns with exceptional comfort. Crafted from high-grade cotton and fine yarns, our collections honor time-tested cultural styles while ensuring the durability, breathability, and rich color fastness demanded by modern consumers."
+        },
+        "s2": {
+          "heading": "Textile Manufacturing",
+          "headingAccent": "Manufacturing",
+          "tagline": "High-capacity production and yarn weaving.",
+          "body": "Powered by an advanced fleet of high-speed looms and automated spinning machinery, our manufacturing division converts raw fibers into superior quality textiles. Our robust operational framework ensures consistent warp-and-weft uniformity, allowing us to fulfill large-scale industrial contract orders with absolute precision."
+        },
+        "s3": {
+          "heading": "Fabric Processing",
+          "headingAccent": "Processing",
+          "tagline": "Advanced dyeing, finishing, and quality treatment.",
+          "body": "Our state-of-the-art processing units handle bleaching, vibrant eco-friendly dyeing, and advanced fabric finishing. By utilising precise chemical conditioning and rigorous pre-shrinking treatments, we enhance fabric texture, soft hand-feel, and color retention to meet stringent textile standards."
+        },
+        "s4": {
+          "heading": "Distribution & Market Reach",
+          "headingAccent": "Market",
+          "tagline": "Seamless supply chain and global logistics.",
+          "body": "Backed by an agile distribution network, we seamlessly connect our manufacturing hubs to domestic wholesale hubs and international markets. Our optimised supply chain logistics ensure on-time delivery, robust inventory management, and reliable retail pipeline support across diverse geographies."
+        }
+      }
+    },
+    "milestonesTimeline": {
+      "backgroundWord": "LEGACY",
+      "headerTag": "Our Journey",
+      "titleNormal": "Milestones",
+      "titleAmpersand": " & ",
+      "titleLegacy": "Legacy",
+      "subtitle": "Decades of determination, woven into a story of unwavering growth.",
+      "footerText": "Est. 1998",
+      "milestones": {
+        "m1": {
+          "title": "Founded KKB Garments",
+          "description": "Laid the cornerstone of a textile legacy with a vision to craft quality garments for generations to come."
+        },
+        "m2": {
+          "title": "Expansion into Manufacturing",
+          "description": "Scaled operations with state-of-the-art manufacturing facilities, multiplying production capacity and quality benchmarks."
+        },
+        "m3": {
+          "title": "Establishment of Arun Mills",
+          "description": "A landmark venture — Arun Mills emerged as a powerhouse in the textile industry, weaving ambition into every thread."
+        },
+        "m4": {
+          "title": "Business Diversification",
+          "description": "Broadened horizons across multiple verticals, transforming a focused enterprise into a resilient multi-sector group."
+        },
+        "m5": {
+          "title": "Industry Recognition",
+          "description": "Received prestigious accolades affirming decades of excellence, leadership, and enduring contribution to the industry."
+        }
+      }
+    },
+
+    "impactStats": {
+      "eyebrow": "Legacy in Numbers",
+      "title": "Impact & Growth",
+      "subtitle": "A testament to unwavering commitment, enduring partnerships, and a legacy built across generations.",
+      "stats": {
+        "experience": {
+          "label": "Years of Experience",
+          "subLabel": "Decades of mastery"
+        },
+        "businesses": {
+          "label": "Businesses Managed",
+          "subLabel": "Across diverse sectors"
+        },
+        "workforce": {
+          "label": "Workforce Supported",
+          "subLabel": "Livelihoods empowered"
+        },
+        "customers": {
+          "label": "Customers Served",
+          "subLabel": "Trust built over time"
+        },
+        "reach": {
+          "label": "Industry Reach",
+          "subLabel": "Verticals commanded"
+        }
+      }
+    },
+  "statsSection": {
+    "eyebrow": "By The Numbers",
+    "title": "Impact in Numbers",
+    "subtitle": "A legacy measured not in words, but in lives changed, institutions strengthened, and communities uplifted — across every field of service.",
+    "metrics": {
+      "educationalSupport": {
+        "value": "₹23",
+        "unit": "Cr",
+        "label": "Educational\nSupport",
+        "sublabel": "Fee concessions to students"
+      },
+      "teacherWelfare": {
+        "value": "₹3",
+        "unit": "Cr",
+        "label": "Teacher\nWelfare",
+        "sublabel": "Retirement gratuity disbursed"
+      },
+      "dialysisTreatments": {
+        "value": "1L+",
+        "unit": "",
+        "label": "Dialysis\nTreatments",
+        "sublabel": "Lives supported at Govt Hospital"
+      },
+      "businessReferrals": {
+        "value": "2000+",
+        "unit": "",
+        "label": "Business\nReferrals",
+        "sublabel": "Given through BNI Beacon Chapter"
+      },
+      "businessGenerated": {
+        "value": "₹120",
+        "unit": "Cr",
+        "label": "Business\nGenerated",
+        "sublabel": "Local trade via BNI network"
+      },
+      "studentsImpacted": {
+        "value": "10K+",
+        "unit": "",
+        "label": "Students\nImpacted",
+        "sublabel": "Across institutions & scholarships"
+      }
+    }
+  },
+    "educationalLegacy": {
+      "eyebrow": "His Greatest Contribution",
+      "titleNormal": "Educational ",
+      "titleEmphasis": "Legacy",
+      "subtitle": "Decades of unwavering commitment to transforming lives through knowledge",
+      "chapters": {
+        "ch1": {
+          "label": "Chapter 01",
+          "title": "Hindu Kalvi Nilayam",
+          "sub": "Roots of a Legacy",
+          "quote": "Education is not the filling of a pail, but the lighting of a fire.",
+          "quoteAuthor": "W.B. Yeats",
+          "body": "Founded with an unwavering belief that education transforms lives, the Erode Hindu Kalvi Nilayam Trust stands as one of Tamil Nadu's most distinguished educational institutions. Under the visionary leadership of the Balusamy family, the trust has grown from a single school into a constellation of institutions serving thousands.",
+          "items": [
+            {
+              "name": "Hindu Kalvi Nilayam Matric Hr. Sec. School",
+              "detail": "Mamaranthupalayam, Erode – 04 · Flagship institution"
+            },
+            {
+              "name": "Hindu Global CBSE School",
+              "detail": "Founded 2022 · International-standard CBSE curriculum"
+            },
+            {
+              "name": "Nursery & Primary School",
+              "detail": "Idaiyankattu Valasu, Erode"
+            },
+            {
+              "name": "Nursery & Primary School",
+              "detail": "Surampatti – 2, Erode"
+            },
+            {
+              "name": "Nursery & Primary School",
+              "detail": "Periyar Nagar, Erode"
+            }
+          ]
+        },
+        "ch2": {
+          "label": "Chapter 02",
+          "title": "Educational Institutions",
+          "sub": "Mudaliar Educational Trust",
+          "quote": "The direction in which education starts a man will determine his future.",
+          "quoteAuthor": "Plato",
+          "body": "As Joint Secretary of the Mudaliar Educational Trust, Arunkumar Balusamy oversees a network of colleges and polytechnics that have shaped the careers of thousands of students across the region. The trust's institutions are beacons of academic excellence and professional training.",
+          "items": [
+            {
+              "name": "Erode Arts & Science College",
+              "detail": "Rangampalayam, Erode – Government Aided Institution"
+            },
+            {
+              "name": "Dr. RANM Arts & Science College",
+              "detail": "Rangampalayam, Erode – 09"
+            },
+            {
+              "name": "EIT Polytechnic College",
+              "detail": "Kavundapadi – Technical & Engineering streams"
+            },
+            {
+              "name": "Kamakshiammal ITI",
+              "detail": "Kavundapadi – Industrial Training Institute"
+            }
+          ]
+        },
+        "ch3": {
+          "label": "Chapter 03",
+          "title": "Shaping Future",
+          "sub": "A Lifetime of Giving",
+          "quote": "The best investment you can make is in the education of another.",
+          "quoteAuthor": "Warren Buffett",
+          "body": "Beyond building institutions, Arunkumar Balusamy's greatest legacy lies in the lives transformed through direct financial support. His philanthropic interventions have broken barriers of poverty, ensured dignity in retirement, and opened doors for the most vulnerable students.",
+          "items": [
+            {
+              "name": "₹23 Crores in Fee Concessions",
+              "detail": "Tuition fee waivers granted to students of Hindu Kalvi Nilayam Matric School"
+            },
+            {
+              "name": "₹3 Crores in Retirement Benefits",
+              "detail": "Gratuity and retirement benefits disbursed to dedicated teachers"
+            },
+            {
+              "name": "Full Fee Waivers for Orphans",
+              "detail": "Complete fee concessions for children who have lost both parents"
+            },
+            {
+              "name": "C.K.K. Trust Scholarships",
+              "detail": "Annual scholarships and ₹6 Lakhs spent on literary & academic events"
+            }
+          ]
+        },
+        "ch4": {
+          "label": "Chapter 04",
+          "title": "Educational Vision",
+          "sub": "Building Tomorrow's Leaders",
+          "quote": "Educate a woman, you educate a generation; educate a man, you build a nation.",
+          "quoteAuthor": "Tamil Proverb",
+          "body": "Arunkumar Balusamy's educational philosophy transcends mere academics. Through the Alumni Association, he reconnects former students to build lifelong networks. Through world-record competitions in 36 categories at his schools, he instilled confidence and the spirit of excellence in young minds.",
+          "items": [
+            {
+              "name": "World Records (2013)",
+              "detail": "36 categories · Limca, Asian & Tamilan Books of World Records"
+            },
+            {
+              "name": "Hindu Global CBSE School",
+              "detail": "Established 2022 — delivering international-standard education"
+            },
+            {
+              "name": "Alumni Association",
+              "detail": "Reconnecting graduates, fostering lifelong community bonds"
+            },
+            {
+              "name": "C.K.K. Literary Festival",
+              "detail": "Annual awards for new writers, debates, and academic lectures"
+            },
+            {
+              "name": "Global Tamil Contribution",
+              "detail": "₹7 Lakhs donated to Tamil Association of Canada"
+            }
+          ]
+        }
+      }
+    },
+    "principles": {
+      "eyebrow": "His Guiding Philosophy",
+      "titleNormal": "A Vision for ",
+      "titleEmphasis": "the People",
+      "tagline": "Five pillars that have defined a lifetime of dedicated service",
+      "pillars": {
+        "education": {
+          "label": "Education First",
+          "sub": "Illuminating minds, building futures"
+        },
+        "welfare": {
+          "label": "Community Welfare",
+          "sub": "Serving every soul with dignity"
+        },
+        "youth": {
+          "label": "Youth Empowerment",
+          "sub": "Fuelling the leaders of tomorrow"
+        },
+        "culture": {
+          "label": "Cultural Preservation",
+          "sub": "Honouring heritage, inspiring pride"
+        },
+        "growth": {
+          "label": "Sustainable Growth",
+          "sub": "Progress rooted in purpose"
+        }
+      }
+    },
+    "publicLeadership": {
+      "eyebrow": "Public Life & Civic Leadership",
+      "titleEmphasis": "Statesman's",
+      "titleNormal": " Legacy",
+      "slides": {
+        "stewardship": {
+          "tag": "Electoral Stewardship",
+          "title": "Campaign Contributions",
+          "headline": "The Man Behind the Victory",
+          "body": "Arunkumar Balusamy has been the quiet architect behind several significant electoral outcomes in Erode. Without allegiance to any single flag, he has lent his organisational acumen, community reach, and tireless ground-level effort to ensure that capable candidates earned the mandate of the people — from the 2011 Assembly elections to the 2026 General Elections.",
+          "highlights": [
+            "2011 & 2025 — V.C. Chandrakumar, MLA victories",
+            "2021 — Thirumahan Everaa, Erode East MLA",
+            "2025 Bye-Election — EVKS Elangovan, MLA",
+            "2026 — Vijay Balaji & K. Anandamohan, MLAs"
+          ]
+        },
+        "grassroots": {
+          "tag": "Grassroots Power",
+          "title": "Community Mobilisation",
+          "headline": "Unity as a Force for Change",
+          "body": "More than any single institution or event, it is Arunkumar Balusamy's ability to unite people that defines his public life. Across caste lines, professional groups, and generational divides, he has brought communities together under a common sense of purpose — channelling collective energy toward civic progress and social upliftment.",
+          "highlights": [
+            "Cross-community coordination across Erode district",
+            "Mobilised business, educational & social networks",
+            "Trusted intermediary between public and administration",
+            "Led large-scale community events and gatherings"
+          ]
+        },
+        "civic": {
+          "tag": "Civic Presence",
+          "title": "Public Engagement",
+          "headline": "Always Present, Always Serving",
+          "body": "Whether presiding over a felicitation, inaugurating a community initiative, or simply lending his presence and voice to a cause, Arunkumar Balusamy has cultivated a reputation as a man who shows up. His public engagement goes far beyond formality — it is grounded in genuine relationships with citizens, officials, and institutions alike.",
+          "highlights": [
+            "Regular participant in district-level civic forums",
+            "Invited speaker at academic and cultural events",
+            "Active presence at Erode Government Hospital initiatives",
+            "Recognised by district collectors and commissioners"
+          ]
+        },
+        "organisational": {
+          "tag": "Organisational Leadership",
+          "title": "Leadership Across Organisations",
+          "headline": "A Leader in Every Room",
+          "body": "Arunkumar Balusamy does not lead from distance. As Managing Trustee of KKB Religious Trust, Joint Secretary of multiple educational trusts, Trustee of Young Traders Welfare Association, and chapter director of BNI Erode Beacon, he has built a track record of hands-on, outcome-oriented leadership across domains — religious, educational, commercial, and social.",
+          "highlights": [
+            "BNI Beacon Chapter — ₹120 Crores in business generated",
+            "Mudaliar Educational Trust — Joint Secretary",
+            "KKB Religious Trust — Managing Trustee",
+            "AIMPA Youth Wing — Regional Leader"
+          ]
+        },
+        "respect": {
+          "tag": "Cross-Party Respect",
+          "title": "Trusted Across the Aisle",
+          "headline": "Beyond Party — A Statesman's Stature",
+          "body": "The truest measure of a public figure's standing is not the party he belongs to, but the respect he commands from all sides. Former Chief Minister Edappadi K. Palaniswami and Minister K.A. Sengottaiyan have personally sought Arunkumar Balusamy's counsel and support — a testament to the rare trust he has built through decades of consistent, principled service.",
+          "highlights": [
+            "Sought by leaders across Tamil Nadu's political spectrum",
+            "Known for fair, impartial community representation",
+            "Personal visits by former CM & sitting ministers",
+            "Considered a statesman of Erode's civil society"
+          ]
+        }
+      }
+    },
+    "communityWelfare": {
+      "eyebrow": "His Service to Society",
+      "titleEmphasis": "Community",
+      "titleNormal": " Welfare & Social Service",
+      "lead": "Three pillars of selfless service — nourishing the sick, sustaining the vulnerable, and honouring the departed — form the heart of Arunkumar Balusamy's commitment to the people of Erode.",
+      "closingQuote": "\"He who serves the suffering serves the divine.\"",
+      "closingAuthor": "— Inspired by Thiruvalluvar",
+      "pillars": {
+        "arul": {
+          "tag": "Daily Nourishment",
+          "title": "Aruseva Foundation",
+          "headline": "A Meal, A Moment of Grace",
+          "body": "Illness strips away comfort. The Aruseva Foundation, under the managing trusteeship of Arunkumar Balusamy, ensures that no patient undergoing treatment at Erode Government Hospital — nor the family members who wait beside them — ever faces hunger. Every single day, free midday meals are served with dignity and warmth.",
+          "stats": {
+            "s1": "Free Meals Served",
+            "s2": "Free of Charge",
+            "s3": "Compassion Given"
+          }
+        },
+        "dialysis": {
+          "tag": "Life-Sustaining Care",
+          "title": "Dialysis Support",
+          "headline": "One Lakh Lives Touched",
+          "body": "Through the Olirum Erode Foundation — established with district administration approval — a dedicated dialysis unit operates within the Erode Government Hospital. Arunkumar Balusamy stands among the community leaders and executives who made this possible. The unit has crossed a historic milestone: 1,00,000 dialysis treatments completed, serving 1,503 patients who might otherwise have faced insurmountable costs.",
+          "stats": {
+            "s1": "Treatments Completed",
+            "s2": "Patients Served",
+            "s3": "Of Continuous Service"
+          }
+        },
+        "aatma": {
+          "tag": "Final Dignity",
+          "title": "Erode Aatma",
+          "headline": "Dignity in Departure",
+          "body": "Even in life's most solemn passage, Arunkumar Balusamy ensured the community was served with honour. He donated equipment worth ₹6 Lakhs to the Erode Aatma electric crematorium and continues to serve as one of its active trustees — a quiet act of service that reflects his belief that dignity is a right, not a privilege, at every stage of life.",
+          "stats": {
+            "s1": "Equipment Donated",
+            "s2": "Trustee Role",
+            "s3": "First Always"
+          }
+        }
+      }
+    },
+    "business": {
+      "title": "Business",
+      "subtitle": "Building an empire rooted in integrity.",
+      "sections": {
+        "brandStory": {
+          "title": "Brand Story",
+          "body": "K.K. Balusamy & Co. has stood as a beacon of quality and trust in the Indian textile market for over four decades."
+        },
+        "portfolio": {
+          "title": "Business Portfolio",
+          "body": "Spanning spinning mills, weaving units, and retail outlets, the KKB Group commands a significant presence across Tamil Nadu."
+        },
+        "corePillars": {
+          "title": "Core Pillars",
+          "body": "Quality, Integrity, Innovation, and Community — the four pillars on which the KKB legacy stands."
+        },
+        "products": {
+          "title": "Products & Industries",
+          "body": "From raw cotton to premium finished fabrics, the group covers the entire textile value chain."
+        },
+        "impact": {
+          "title": "Impact & Growth",
+          "body": "Thousands of livelihoods sustained, new markets explored, and consistent year-on-year growth achieved."
+        },
+        "milestones": {
+          "title": "Milestones & Legacy",
+          "body": "Five decades of milestones — each chapter reflecting resilience, expansion, and community commitment."
+        }
+      }
+    },
+    "politicalHero": {
+      "eyebrow": "The Purpose Behind the Leadership",
+      "subTitle": "A story shaped by vision, service, and a steadfast commitment to people — building trust, empowering communities, and inspiring change.",
+      "title": {
+        "row1": {
+          "word1": "Lead",
+          "word2": "With",
+          "word3": "Purpose."
+        },
+        "row2": {
+          "word1": "Serve",
+          "word2": "With",
+          "word3": "Heart."
+        }
+      },
+      "metrics": {
+        "experience": "Decades of Excellence",
+        "accolades": "Industry Accolades",
+        "transformed": "Lives Transformed"
+      }
+    },
+  "statisticalRecords": {
+    "eyebrow": "By The Numbers",
+    "title": "Impact in Numbers",
+    "subtitle": "A legacy measured not in words, but in lives changed, institutions strengthened, and communities uplifted — across every field of service.",
+    "metrics": {
+      "educationalSupport": {
+        "value": "₹23",
+        "unit": "Cr",
+        "label": "Educational\nSupport",
+        "sublabel": "Fee concessions to students"
+      },
+      "teacherWelfare": {
+        "value": "₹3",
+        "unit": "Cr",
+        "label": "Teacher\nWelfare",
+        "sublabel": "Retirement gratuity disbursed"
+      },
+      "dialysisTreatments": {
+        "value": "1L+",
+        "unit": "",
+        "label": "Dialysis\nTreatments",
+        "sublabel": "Lives supported at Govt Hospital"
+      },
+      "businessReferrals": {
+        "value": "2000+",
+        "unit": "",
+        "label": "Business\nReferrals",
+        "sublabel": "Given through BNI Beacon Chapter"
+      },
+      "businessGenerated": {
+        "value": "₹120",
+        "unit": "Cr",
+        "label": "Business\nGenerated",
+        "sublabel": "Local trade via BNI network"
+      },
+      "studentsImpacted": {
+        "value": "10K+",
+        "unit": "",
+        "label": "Students\nImpacted",
+        "sublabel": "Across institutions & scholarships"
+      }
+    }
+  },
+  "awardsSection": {
+    "eyebrow": "Honours & Recognition",
+    "title": "Awards & Recognition",
+    "subtitle": "Decades of selfless service, visionary leadership, and cultural stewardship — acknowledged by institutions, governments, and communities across Tamil Nadu and beyond.",
+    "categories": {
+      "educational": "Educational Award",
+      "community": "Community Service",
+      "business": "Business Leadership",
+      "worldRecord": "World Record",
+      "honorary": "Honorary Felicitation",
+      "tamilContribution": "Tamil Contribution",
+      "communityLead": "Community Leadership"
+    },
+    "items": {
+      "feeConcession": {
+        "title": "₹23 Crore Fee Concession",
+        "subtitle": "Erode Hindu Kalvi Nilayam",
+        "description": "Provided ₹23 crores in tuition fee concessions to students, ensuring quality education reaches every deserving child regardless of financial background.",
+        "year": "2008 – Present"
+      },
+      "teacherGratuity": {
+        "title": "₹3 Crore Teacher Gratuity",
+        "subtitle": "Faculty Welfare Initiative",
+        "description": "Disbursed ₹3 crores as retirement gratuity and benefits to dedicated teachers, recognising lifelong contributions to education.",
+        "year": "2008 – Present"
+      },
+      "aruseva": {
+        "title": "Aruseva Sangam",
+        "subtitle": "Managing Trustee",
+        "description": "Founded and leads a trust providing free daily midday meals to patients at the Erode Government Hospital and their attendants — a daily act of compassion.",
+        "year": "2010 – Present"
+      },
+      "dialysisUnit": {
+        "title": "Dialysis Unit Felicitation",
+        "subtitle": "Olirum Erode Foundation",
+        "description": "Honoured at the landmark celebration of 1 lakh dialysis treatments served to 1,503 patients at Erode Government Hospital's charity dialysis unit.",
+        "year": "2024"
+      },
+      "bniBeacon": {
+        "title": "BNI Beacon Chapter Award",
+        "subtitle": "Regional Organisational Award",
+        "description": "Led 85-member BNI Beacon Chapter to generate ₹120 crores in local business contributions. Received the prestigious BNI regional organisational award on July 25.",
+        "year": "July 25"
+      },
+      "balusamyCo": {
+        "title": "K.K. Balusamy & Co. Golden Jubilee",
+        "subtitle": "50 Years of Excellence",
+        "description": "Celebrated the Golden Jubilee of the family textile legacy — K.K. Balusamy & Co. — under his stewardship as Executive Director, honoured with a special souvenir release.",
+        "year": "Golden Jubilee"
+      },
+      "limcaBook": {
+        "title": "Limca Book of World Records",
+        "subtitle": "36 Record Categories — 2013",
+        "description": "Organised world-record competitions across 36 categories at Erode Hindu Kalvi Nilayam and Hindu International School, earning an entry in the Limca Book of World Records.",
+        "year": "2013"
+      },
+      "asianBook": {
+        "title": "Asian & Tamilan Book of Records",
+        "subtitle": "Student Achievement Drive",
+        "description": "The same 2013 inter-school world-record drive also earned recognition in the Asian Book of World Records and the Tamilan Book of World Records.",
+        "year": "2013"
+      },
+      "roleModel": {
+        "title": "State Role-Model Citation",
+        "subtitle": "Dialysis Centre — Government of Tamil Nadu",
+        "description": "The dialysis unit co-managed by him was publicly cited by Erode District Collector C. Kathiravan as \"a role model for the entire state\" of Tamil Nadu.",
+        "year": "2024"
+      },
+      "rajagopuram": {
+        "title": "Rajagopuram Consecration",
+        "subtitle": "Kasturi Ranganathar Temple",
+        "description": "Constructed and consecrated the grand Rajagopuram of Erode Town Kasturi Ranganathar Temple at ₹1.25 crore — felicitated by religious and civic leaders of Erode.",
+        "year": "2008"
+      },
+      "canadaGrant": {
+        "title": "Tamil Association of Canada Grant",
+        "subtitle": "C.K.K. Trust — Global Outreach",
+        "description": "Contributed ₹7 lakhs to the Tamil Association of Canada through the C.K.K. Trust, extending Erode's cultural and linguistic heritage to the global diaspora.",
+        "year": "2022"
+      },
+      "politicalEminence": {
+        "title": "Cross-Party Political Eminence",
+        "subtitle": "Sought by CM & Cabinet Ministers",
+        "description": "A testament to his community stature — former Chief Minister Edappadi K. Palaniswami and Minister K.A. Sengottaiyan personally sought his support, crossing party lines.",
+        "year": "2024–2026"
+      }
+    }
+  },
+    "culturalSection": {
+      "eyebrow": "Legacy · Language · Literature",
+      "titleNormal1": "Cultural & ",
+      "titleEmphasis": "Tamil",
+      "titleNormal2": " Development",
+      "subtitle": "Nurturing Tamil heritage, fostering literary talent, and uniting communities across continents through the C.K.K. Trust.",
+      "banner": {
+        "tag": "Established in honour of",
+        "title": "C.K.K. Trust",
+        "descNormal1": "Founded in memory of his grandfather, ",
+        "descBold": "Mr. C.K. Kandasamy Mudaliar",
+        "descNormal2": ", the C.K.K. Trust stands as the cultural cornerstone of Mr. Arunkumar Balusamy's philanthropic vision — championing Tamil literature, education, and global community bonds year after year."
+      },
+      "pillars": {
+        "literary": {
+          "tag": "Annual Initiative",
+          "title": "Literary Festivals",
+          "body": "Every year, the C.K.K. Trust organises a grand literary festival — a celebration of the Tamil written word that discovers and honours emerging voices in literature.",
+          "points": [
+            "Special prizes & cash incentives awarded to new writers",
+            "Platform for debut authors to reach a wider audience",
+            "Distinguished academicians and authors felicitated",
+            "Promotes Tamil literary arts across all generations"
+          ]
+        },
+        "scholarships": {
+          "tag": "Student Support",
+          "title": "Scholarships & Incentives",
+          "body": "Educational scholarships and incentives are distributed annually to deserving male and female students, ensuring talent is never constrained by circumstance.",
+          "points": [
+            "Annual distribution to meritorious students",
+            "Inclusive — both male and female recipients",
+            "Linked to the literary festival for cultural engagement"
+          ]
+        },
+        "debates": {
+          "tag": "Intellectual Discourse",
+          "title": "Debates & Forums",
+          "programs": {
+            "patti": {
+              "name": "Patti Mandram",
+              "desc": "Annual competitive debate festivals"
+            },
+            "chinthandai": {
+              "name": "Chinthandai Arangam",
+              "desc": "Thought-provoking seminar forums"
+            },
+            "scholar": {
+              "name": "Scholar Lectures",
+              "desc": "Prominent academicians & speakers"
+            }
+          }
+        },
+        "programs": {
+          "tag": "Heritage Preservation",
+          "title": "Tamil Development Programs",
+          "body": "Through structured annual programs, the C.K.K. Trust breathes life into Tamil culture — honouring its roots while inspiring the next generation to carry the torch forward.",
+          "points": [
+            "Annual cultural programs preserving Tamil traditions",
+            "Recognition of contributions to Tamil literature and arts",
+            "Encouraging youth participation in cultural activities",
+            "Bridging classical Tamil heritage with contemporary expression"
+          ],
+          "badge": { "label": "Spent Annually" }
+        }
+      },
+      "canadaCard": {
+        "tag": "Global Tamil Outreach",
+        "title": "Canada Tamil Association Support",
+        "body": "Demonstrating that Tamil pride knows no borders, Mr. Arunkumar Balusamy extended a significant contribution to the Tamil diaspora community in Canada — reinforcing cultural identity and unity among Tamils living abroad.",
+        "points": [
+          "Directly supported Tamil community activities in Canada",
+          "Strengthened cultural ties between Tamil Nadu and the diaspora",
+          "Promoted Tamil language and heritage on an international stage"
+        ],
+        "label": "Contributed to Tamil Association of Canada"
+      },
+      "strip": {
+        "eyebrow": "Annual Cultural Investment",
+        "heading": "Total spent on Tamil cultural programs per year",
+        "unit": "Per Year"
+      }
+    },
+    "templePreservation": {
+      "eyebrow": "Devotion & Heritage",
+      "title": "Temple & Heritage Preservation",
+      "subtitle": "A lifelong commitment to preserving the sacred traditions and spiritual landmarks of Erode — rebuilding temples, consecrating shrines, and keeping devotion alive for generations to come.",
+      "temples": {
+        "kasturi": {
+          "name": "Kasturi Ranganathar Temple",
+          "role": "Rajagopuram Constructor",
+          "description": "Constructed the grand Rajagopuram (gateway tower) for the Erode Town Kasturi Ranganathar Temple and conducted the sacred Kumbhabhishekam consecration ceremony, an investment of ₹1,25,00,000."
+        },
+        "kamakshi": {
+          "name": "Arulmigu Kamakshiamman Temple",
+          "role": "Renovator & Consecrator",
+          "description": "Completely renovated and consecrated the Arulmigu Kamakshiamman Temple in his native village of Kanakkampalayam in 2008, breathing new life into this cherished shrine."
+        },
+        "karuvalur": {
+          "name": "Karuvalur Mariamman Temple",
+          "role": "Renovator & Consecrator",
+          "description": "Restored and consecrated the Arulmigu Karuvalur Mariamman Temple in Kanakkampalayam, preserving centuries of devotion and cultural heritage for future generations."
+        },
+        "kabalee": {
+          "name": "Arudra Kabaleeswarar Temple",
+          "role": "Sacred Renovator",
+          "description": "Carried out sacred renovation and consecration works for the Arudra Kabaleeswarar Temple, restoring its spiritual grandeur and upholding the region's sacred traditions."
+        }
+      },
+      "trustActivities": {
+        "eyebrow": "Spiritual Legacy",
+        "title": "Religious Trust Activities",
+        "activities": {
+          "kkbTrust": {
+            "title": "K.K.B. Religious Trust",
+            "detail": "As Managing Trustee, organised a massive Mahabharatham discourse series delivered by renowned orators Suki Sivam and Nagai Mukundan — receiving overwhelming public response from the people of Erode."
+          },
+          "marriageHall": {
+            "title": "C.K.K. Centenary Marriage Hall",
+            "detail": "Constructed the C.K.K. Centenary Memorial Marriage Hall in memory of his grandfather C.K. Kandasamy Mudaliar and dedicated it entirely to public use."
+          },
+          "donationDrive": {
+            "title": "Temple Donation Drive",
+            "detail": "Contributed ₹1,00,000 each for the renovation and spiritual works of Arulmigu Netrunathar Temple, Perunduraiyar Temple, Kavundapadi Siva Temple, and Bhavani Sri Sangameswarar Temple."
+          }
+        }
+      }
+    },
+  "testimonialRecords": {
+    "eyebrow": "What People Say",
+    "title": "Voices of Impact",
+    "categories": {
+      "all": "All",
+      "student": "Student",
+      "teacher": "Teacher",
+      "communityLeader": "Community Leader",
+      "businessLeader": "Business Leader",
+      "beneficiary": "Beneficiary"
+    },
+    "items": {
+      "priyaLakshmi": {
+        "quote": "The fee concession I received changed everything. Without Mr. Arunkumar's initiative, my family could never have afforded this education. Today I am an engineer because of that one act of generosity.",
+        "name": "Priya Lakshmi",
+        "role": "Alumni, EHKN Matric School"
+      },
+      "karthikRajan": {
+        "quote": "Participating in the world record event in 2013 was the proudest day of my school life. He made us believe we could achieve something extraordinary.",
+        "name": "Karthik Rajan",
+        "role": "Student, Hindu Global School"
+      },
+      "mrsSaraswathi": {
+        "quote": "After 28 years of service, receiving my full gratuity on retirement was not something I expected. Mr. Arunkumar ensured every teacher was treated with the dignity they deserved.",
+        "name": "Mrs. Saraswathi",
+        "role": "Retired Teacher, EHKN"
+      },
+      "mrVenkadesh": {
+        "quote": "He built an institution where teachers are respected, not just employed. That culture starts from the top — from him.",
+        "name": "Mr. Venkatesh",
+        "role": "Senior Faculty, Erode Arts College"
+      },
+      "sSanthakumari": {
+        "quote": "The dialysis unit he supported has quietly saved over a thousand lives. He never sought credit — he just made sure it worked.",
+        "name": "S. Santhakumari",
+        "role": "Joint Director, Medical & Rural Health Services"
+      },
+      "cKathiravan": {
+        "quote": "In 13 years of the government-charity dialysis partnership, his team's consistency has been remarkable. Erode is fortunate to have such a son.",
+        "name": "C. Kathiravan",
+        "role": "District Collector, Erode"
+      },
+      "chandrasekar": {
+        "quote": "Leading the BNI Beacon Chapter alongside him was a masterclass in networking. ₹120 crores in business generated — and he made every member feel like family.",
+        "name": "Chandrasekar",
+        "role": "Managing Director, Escom Group"
+      },
+      "senthilKumar": {
+        "quote": "Ninety percent of textile shop owners on Bazaar Street learned the trade under his roof. That is not business — that is legacy.",
+        "name": "Senthil Kumar",
+        "role": "Director, Sakthi Masala"
+      },
+      "meenakshiDevi": {
+        "quote": "My husband needed dialysis three times a week. The free meals from Arul Seva Sangam meant I could stay by his side every single day without worrying about food.",
+        "name": "Meenakshi Devi",
+        "role": "Patient Attendant, Erode Govt Hospital"
+      },
+      "thalapathi": {
+        "quote": "He donated equipment worth ₹6 lakhs to our crematorium so families in grief would not face any hardship. That kind of service comes from the heart.",
+        "name": "Thalapathi",
+        "role": "Trustee, Erode Aatma"
+      }
+    }
+  },
+    "political": {
+      "title": "Public Leadership",
+      "subtitle": "Serving the people with integrity and compassion.",
+      "sections": {
+        "vision": {
+          "title": "Vision",
+          "body": "A prosperous, educated, and unified Tamil community guided by values of equity and progress."
+        },
+        "educationalImpact": {
+          "title": "Educational Impact",
+          "body": "Founded and supported schools, colleges, and skill development centres across Erode district."
+        },
+        "philanthropy": {
+          "title": "Philanthropy",
+          "body": "Charitable trusts, free medical camps, housing initiatives, and scholarships for the underprivileged."
+        },
+        "civicService": {
+          "title": "Civic Service",
+          "body": "Active participation in local governance, infrastructure development, and public welfare programmes."
+        },
+        "tamilDevelopment": {
+          "title": "Tamil Development",
+          "body": "Championing the Tamil language, arts, and cultural identity on regional and national platforms."
+        },
+        "heritagePreservation": {
+          "title": "Heritage Preservation",
+          "body": "Restoring temples, preserving folk arts, and documenting the cultural wealth of Kongu Nadu."
+        },
+        "awards": {
+          "title": "Awards & Recognition",
+          "body": "Honoured by state bodies, cultural organisations, and industry associations for lifelong contributions."
+        }
+      }
+    },
+  "pictures": {
+    "eyebrow": "Photo Gallery",
+    "tabs": {
+      "all": {
+        "label": "All",
+        "title": "A Life of Purpose & Legacy",
+        "description": "A curated collection of moments that define a journey shaped by service, honour, culture, and community — each image a chapter in an extraordinary story."
+      },
+      "business": {
+        "label": "Business",
+        "title": "Ventures & Visionary Leadership",
+        "description": "Milestones from boardrooms to groundbreakings — capturing the entrepreneurial spirit and strategic vision that built institutions and transformed industries."
+      },
+      "hkn": {
+        "label": "Hindu Kalvi Nilayam",
+        "title": "Hindu Kalvi Nilayam",
+        "description": "Dedicated to the pursuit of knowledge rooted in tradition — moments from the classrooms, ceremonies, and cultural events that nurture young minds with values and wisdom."
+      },
+      "awards": {
+        "label": "Awards & Recognition",
+        "title": "Honours Bestowed, Excellence Acknowledged",
+        "description": "A gallery of recognition from peers, institutions, and governments — celebrating achievements that have left an indelible mark on society and inspired generations."
+      },
+      "social": {
+        "label": "Social & Community",
+        "title": "Social & Community Activities",
+        "description": "From rural outreach to urban initiatives — documenting the relentless commitment to uplift communities, champion causes, and stand beside those who need it most."
+      },
+      "personal": {
+        "label": "Personal & Legacy",
+        "title": "Personal Moments & Enduring Legacy",
+        "description": "Intimate glimpses behind the public persona — family, reflection, celebration, and the quiet moments that shaped the character of a remarkable individual."
+      }
+    }
+  },
+  "galleryHero": {
+    "eyebrow": "Frames of a Journey",
+    "title": {
+      "row1": { "word1": "Seen", "word2": "With", "word3": "Legacy." },
+      "row2": { "word4": "Filled", "word5": "With", "word6": "Moments." }
+    },
+    "subtitle": "A collection of moments capturing leadership, legacy, growth, and the journey that continues to inspire generations.",
+    "stats": [
+      { "num": "3+", "label": "Decades of Excellence" },
+      { "num": "12", "label": "Industry Accolades" },
+      { "num": "50K+", "label": "Lives Transformed" }
+    ]
+  },
+    "gallery": {
+      "title": "Gallery",
+      "subtitle": "Moments that define a legacy."
+    },
+
+    "news": {
+      "title": "News & Media",
+      "subtitle": "Stay updated with the latest from KKB Group."
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Reach out to connect with the KKB Group.",
+      "name": "Your Name",
+      "email": "Email Address",
+      "message": "Your Message",
+      "send": "Send Message",
+      "address": "K.K. Balusamy & Co., Erode, Tamil Nadu, India",
+      "phone": "+91 00000 00000",
+      "emailAddress": "info@kkbgroup.com"
+    },
+    
+  "footer": {
+    "quote": "Greatness endures not in monuments of stone, but in the lives transformed by a single act of service.",
+    "quoteAuthor": "Arun Kumar Balusamy",
+    "brandMain": "Tradition & Legacy",
+    "tagline": "A life dedicated to community, commerce, and the timeless pursuit of excellence.",
+    "headings": {
+      "navigate": "Navigate",
+      "ventures": "Ventures"
+    },
+    "navigation": {
+      "home": "Home",
+      "about": "About",
+      "business": "Business",
+      "political": "Political",
+      "gallery": "Gallery",
+      "news": "News",
+      "contact": "Contact"
+    },
+    "ventures": {
+      "kkb": "Woven with tradition, worn with pride",
+      "hinduSchool": "Nurturing minds, shaping futures"
+    },
+    "stats": {
+      "leadership": "Years of Leadership",
+      "lives": "Lives Touched",
+      "initiatives": "Community Initiatives",
+      "institutions": "Institutions Built"
+    },
+    "closing": {
+      "line1": "Legacy is not what we leave behind —",
+      "line2": "it is what continues because we lived."
+    },
+    "copyright": "© 2026 Arun Kumar Balusamy. All Rights Reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "credit": "Crafted with purpose by"
+  }
+  },
+
+  "ta": {
+    "lang": "ta",
+    "nav": {
+      "home": "முகப்பு",
+      "about": "பற்றி",
+      "business": "வணிகம்",
+      "political": "அரசியல்",
+      "gallery": "படத்தொகுப்பு",
+      "news": "செய்திகள்",
+      "contact": "தொடர்பு",
+      "dropdowns": {
+        "about": ["பயணம்", "தொழில் வளர்ச்சி", "தலைமை", "சாதனைகள்"],
+        "business": [
+          "பிராண்ட் கதை",
+          "வணிக சேகரம்",
+          "மையக் கொள்கைகள்",
+          "தயாரிப்புகள் & தொழில்கள்",
+          "தாக்கம் & வளர்ச்சி",
+          "மைல்கல்கள் & மரபு"
+        ],
+        "political": [
+          "தொலைநோக்கு",
+          "கல்வி தாக்கம்",
+          "தொண்டு நோக்கு",
+          "குடிமை சேவை",
+          "தமிழ் வளர்ச்சி",
+          "பாரம்பரிய பாதுகாப்பு",
+          "விருதுகள் & அங்கீகாரம்"
+        ]
+      }
+    },
+    "hero": {
+      "established": "தொடக்கம். 2024",
+      "groupName": "KKB குழுமம்",
+      "honorific": "ஒரு தொலைநோக்கு சுயவிவரம்",
+      "namePrefix": "திரு. அருண்குமார்",
+      "nameSurname": "பாலுசாமி",
+      "role1": "நிர்வாக தலைவர்",
+      "role2": "KKB குங்கி பிராண்ட்",
+      "role3": "தொண்டர்",
+      "description": "வணிகமும் அனுதாபமும் கொண்ட ஒரு ஒளிமயமான ஆளுமை, அருண்குமார் பாலுசாமி KKB குங்கி பிராண்டை நம்பகத்தன்மை மற்றும் சிறந்த தரத்தின் அடையாளமாக உருவாக்கியுள்ளார் — தன்னை ஊக்கப்படுத்தும் சமூகங்களை வளப்படுத்துவதற்காக தன்னை அர்ப்பணித்துள்ளார்.",
+      "cta": "அவரது பயணத்தை அறிக",
+      "tagline": "மரபு & பாரம்பரியம்",
+      "subheading": "நிர்வாக இயக்குனர், KKB குழுமம்",
+      "cta_primary": "பயணத்தை அறிக",
+      "cta_secondary": "எங்கள் வணிகம்"
+    },
+    "vm": {
+      "eyebrow": "நோக்கம். ஆர்வம். முன்னேற்றம்.",
+      "title": "பயணத்தின் பின்னுள்ள நோக்கம்",
+      "cards": {
+        "vision": {
+          "label": "தொலைநோக்கு",
+          "text": "சிறப்பின் நிலையான அடையாளமாக இருந்து, ஒவ்வொரு தலைமுறையையும் கலை, அழகு மற்றும் நோக்கத்துடன் ஊக்குவிக்கும் ஒரு மரபு பிராண்டாக இருப்பது."
+        },
+        "mission": {
+          "label": "பணி",
+          "text": "அரியவற்றை தேர்ந்தெடுத்து, கலைஞர்களை கொண்டாடி, நினைவில் நிற்கும் அனுபவங்களை வழங்குவது."
+        }
+      }
+    },
+  "pictures": {
+    "eyebrow": "புகைப்படக் கூடம்",
+    "tabs": {
+      "all": {
+        "label": "அனைத்தும்",
+        "title": "நோக்கமும் பாரம்பரியமும் மிக்க வாழ்வு",
+        "description": "சேவை, கௌரவம், கலாச்சாரம் மற்றும் சமூகத்தால் வடிவமைக்கப்பட்ட ஒரு பயணத்தை வரையறுக்கும் தருணங்களின் தொகுப்பு — ஒவ்வொரு படமும் ஒரு அசாதாரண கதையின் அத்தியாயம்."
+      },
+      "business": {
+        "label": "வணிகம்",
+        "title": "வணிக முயற்சிகள் & தொலைநோக்கு தலைமை",
+        "description": "ஆலோசனைக் கூட்டங்கள் முதல் அடித்தள விழாக்கள் வரை — நிறுவனங்களை உருவாக்கி தொழில்துறைகளை மாற்றியமைத்த தொழில்முனைவோர் ஆர்வத்தையும் மூலோபாய பார்வையையும் படம்பிடித்தல்."
+      },
+      "hkn": {
+        "label": "இந்து கல்வி நிலையம்",
+        "title": "இந்து கல்வி நிலையம்",
+        "description": "பாரம்பரியத்தில் வேரூன்றிய அறிவைப் பின்தொடர்வதற்கான அர்ப்பணிப்பு — இளம் மனங்களை மதிப்புகள் மற்றும் ஞானத்துடன் வளர்க்கும் வகுப்பறைகள், விழாக்கள் மற்றும் கலாச்சார நிகழ்வுகளின் தருணங்கள்."
+      },
+      "awards": {
+        "label": "விருதுகள் & அங்கீகாரம்",
+        "title": "வழங்கப்பட்ட கௌரவங்கள், அங்கீகரிக்கப்பட்ட மேன்மை",
+        "description": "சகாக்கள், நிறுவனங்கள் மற்றும் அரசாங்கங்களின் அங்கீகாரக் கூடம் — சமூகத்தில் அழியாத முத்திரையைப் பதித்து, தலைமுறைகளுக்கு ஊக்கமளித்த சாதனைகளைக் கொண்டாடுதல்."
+      },
+      "social": {
+        "label": "சமூகம் & பொதுநலம்",
+        "title": "சமூக மற்றும் கூட்டுறவு நடவடிக்கைகள்",
+        "description": "கிராமப்புற மக்கள் தொடர்பு முதல் நகர்ப்புற முயற்சிகள் வரை — சமூகங்களை மேம்படுத்துவதற்கும், நல்வாழ்விற்காகப் போராடுவதற்கும், தேவைப்படுபவர்களின் பின்னே நிற்பதற்குமான அயராத அர்ப்பணிப்பைப் பதிவுசெய்தல்."
+      },
+      "personal": {
+        "label": "தனிப்பட்டவை & பாரம்பரியம்",
+        "title": "தனிப்பட்ட தருணங்கள் & நிலைத்திருக்கும் பாரம்பரியம்",
+        "description": "பொது வாழ்க்கைக்குப் பின்னால் இருக்கும் நெருக்கமான பார்வைகள் — குடும்பம், சிந்தனை, கொண்டாட்டம் மற்றும் ஒரு சிறந்த மனிதரின் ஆளுமையை வடிவமைத்த அமைதியான தருணங்கள்."
+      }
+    }
+  },
+  "testimonialRecords": {
+    "eyebrow": "மக்கள் கூறுபவை",
+    "title": "தாக்கத்தின் குரல்கள்",
+    "categories": {
+      "all": "அனைத்தும்",
+      "student": "மாணவர்",
+      "teacher": "ஆசிரியர்",
+      "communityLeader": "சமூகத் தலைவர்",
+      "businessLeader": "வணிகத் தலைவர்",
+      "beneficiary": "பயனடைந்தோர்"
+    },
+    "items": {
+      "priyaLakshmi": {
+        "quote": "நான் பெற்ற கல்வி கட்டணச் சலுகை எல்லாவற்றையும் மாற்றியது. திரு. அருண்குமாரின் இந்த முயற்சி இல்லையென்றால், என் குடும்பத்தினரால் இந்த படிப்பிற்கான செலவைச் சுமந்திருக்க முடியாது. இன்று நான் ஒரு பொறியியலாளராக இருக்கிறேன் என்றால் அதற்கு அவரது அந்த ஒரு பெருந்தன்மையான செயலே காரணம்.",
+        "name": "பிரியா லட்சுமி",
+        "role": "முன்னாள் மாணவர், EHKN மெட்ரிக் பள்ளி"
+      },
+      "karthikRajan": {
+        "quote": "2013 ஆம் ஆண்டு நடந்த உலக சாதனை நிகழ்வில் பங்கேற்றது என் பள்ளி வாழ்க்கையின் மிக பெருமையான நாளாகும். நாம் அசாதாரணமான ஒன்றை சாதிக்க முடியும் என்று அவர் எங்களை நம்ப வைத்தார்.",
+        "name": "கார்த்திக் ராஜன்",
+        "role": "மாணவர், இந்து குளோபல் பள்ளி"
+      },
+      "mrsSaraswathi": {
+        "quote": "28 ஆண்டுகள் பணிக்குப் பிறகு, ஓய்வு பெறும்போது எனது முழு பணிக்கொடையையும் பெறுவேன் என்று நான் எதிர்பார்க்கவில்லை. ஒவ்வொரு ஆசிரியரும் தங்களுக்குரிய கண்ணியத்துடன் நடத்தப்படுவதை திரு. அருண்குமார் உறுதி செய்தார்.",
+        "name": "திருமதி. சரஸ்வதி",
+        "role": "ஓய்வு பெற்ற ஆசிரியர், EHKN"
+      },
+      "mrVenkadesh": {
+        "quote": "ஆசிரியர்கள் வெறும் பணியாளர்களாக அல்லாமல், மதிக்கப்படும் ஒரு நிறுவனத்தை அவர் உருவாக்கினார். அந்தப் பண்பாடு அவரிடமிருந்தே தொடங்குகிறது.",
+        "name": "திரு. வெங்கடேஷ்",
+        "role": "மூத்த ஆசிரியர், ஈரோடு கலைக் கல்லூரி"
+      },
+      "sSanthakumari": {
+        "quote": "அவர் ஆதரவளித்த டயாலிசிஸ் பிரிவு ஆயிரத்திற்கும் மேற்பட்ட உயிர்களை அமைதியாகக் காப்பாற்றியுள்ளது. அவர் ஒருபோதும் விளம்பரத்தை விரும்பியதில்லை — அது சரியாகச் செயல்படுவதை மட்டுமே உறுதி செய்தார்.",
+        "name": "எஸ். சாந்தகுமாரி",
+        "role": "இணை இயக்குநர், மருத்துவம் மற்றும் ஊரக சுகாதாரப் பணிகள்"
+      },
+      "cKathiravan": {
+        "quote": "அரசு-அறக்கட்டளை டயாலிசிஸ் கூட்டுறவின் 13 ஆண்டுகளில், இவரது குழுவின் அர்ப்பணிப்பு மற்றும் நிலைத்தன்மை குறிப்பிடத்தக்கது. இப்படி ஒரு மகனைப் பெற ஈரோடு கொடுத்து வைத்திருக்கிறது.",
+        "name": "சி. கதிரவன்",
+        "role": "மாவட்ட ஆட்சியர், ஈரோடு"
+      },
+      "chandrasekar": {
+        "quote": "அவருடன் இணைந்து பி.என்.ஐ பீக்கன் சாப்டரை வழிநடத்தியது வணிகத் தொடர்புகளுக்கான ஒரு சிறந்த பாடமாகும். ₹120 கோடி வணிகம் உருவாக்கப்பட்டது — மேலும் அவர் ஒவ்வொரு உறுப்பினரையும் தன் குடும்பம்போல் உணரச் செய்தார்.",
+        "name": "சந்திரசேகர்",
+        "role": "மேலாண் இயக்குநர், எஸ்காம் குரூப்"
+      },
+      "senthilKumar": {
+        "quote": "பஜார் வீதியில் உள்ள ஜவுளிக் கடை உரிமையாளர்களில் தொண்ணூறு சதவீதம் பேர் இவருடைய வழிகாட்டுதலின் கீழ் தொழிலைக் கற்றுக்கொண்டவர்கள். அது வெறும் வணிகம் அல்ல — அதுவொரு மாபெரும் பாரம்பரியம்.",
+        "name": "செந்தில் குமார்",
+        "role": "இயக்குநர், சக்தி மசாலா"
+      },
+      "meenakshiDevi": {
+        "quote": "என் கணவருக்கு வாரத்திற்கு மூன்று முறை டயாலிசிஸ் செய்ய வேண்டியிருந்தது. அருள் சேவை சங்கத்தின் இலவச உணவு வழங்கல் திட்டத்தால், உணவைப் பற்றி கவலைப்படாமல் தினமும் அவருடன் என்னால் இருக்க முடிந்தது.",
+        "name": "மீனாட்சி தேவி",
+        "role": "நோயாளி உதவியாளர், ஈரோடு அரசு மருத்துவமனை"
+      },
+      "thalapathi": {
+        "quote": "துயரத்தில் இருக்கும் குடும்பங்கள் எந்தவொரு சிரமத்தையும் எதிர்கொள்ளக் கூடாது என்பதற்காக எங்கள் சுடுகாட்டிற்கு ₹6 லட்சம் மதிப்புள்ள உபகரணங்களை நன்கொடையாக வழங்கினார். அந்த வகையான சேவை இதயத்திலிருந்து மட்டுமே வரும்.",
+        "name": "தளபதி",
+        "role": "அறங்காவலர், ஈரோடு ஆத்மா"
+      }
+    }
+  },
+  "statisticalRecords": {
+    "eyebrow": "புள்ளிவிவரங்கள்",
+    "title": "புள்ளிவிவரங்களில் நம் தாக்கம்",
+    "subtitle": "வெறும் வார்த்தைகளால் அல்லாமல், மாற்றமடைந்த மனிதர்களின் வாழ்வாதாரம், பலப்படுத்தப்பட்ட கல்வி நிறுவனங்கள் மற்றும் மேம்படுத்தப்பட்ட சமூகங்களின் வழியே அளவிடப்படும் வாழ்நாள் சாதனைப் பயணம்.",
+    "metrics": {
+      "educationalSupport": {
+        "value": "₹23",
+        "unit": "கோடி",
+        "label": "கல்வித்\nதுறை ஆதரவு",
+        "sublabel": "மாணவர்களுக்கான கல்வி கட்டணச் சலுகைகள்"
+      },
+      "teacherWelfare": {
+        "value": "₹3",
+        "unit": "கோடி",
+        "label": "ஆசிரியர்கள்\nநலன்",
+        "sublabel": "வழங்கப்பட்ட ஓய்வூதியப் பணிக்கொடைகள்"
+      },
+      "dialysisTreatments": {
+        "value": "1லட்சம்+",
+        "unit": "",
+        "label": "டயாலிசிஸ்\nசிகிச்சைகள்",
+        "sublabel": "அரசு மருத்துவமனையில் காக்கப்பட்ட உயிர்கள்"
+      },
+      "businessReferrals": {
+        "value": "2000+",
+        "unit": "",
+        "label": "வணிகப்\nபரிந்துரைகள்",
+        "sublabel": "பி.என்.ஐ பீக்கன் அமைப்பு மூலம் வழங்கப்பட்டவை"
+      },
+      "businessGenerated": {
+        "value": "₹120",
+        "unit": "கோடி",
+        "label": "உருவாக்கப்பட்ட\nவணிகம்",
+        "sublabel": "பி.என்.ஐ நெட்வொர்க் மூலமாக உள்ளூர் வர்த்தகம்"
+      },
+      "studentsImpacted": {
+        "value": "10ஆயிரம்+",
+        "unit": "",
+        "label": "பயனடைந்த\nமாணவர்கள்",
+        "sublabel": "கல்வி நிறுவனங்கள் & கல்வி உதவித்தொகை மூலம்"
+      }
+    }
+  },
+
+    "templePreservation": {
+      "eyebrow": "பக்தி மற்றும் பாரம்பரியம்",
+      "title": "கோவில் & பாரம்பரியப் பாதுகாப்பு",
+      "subtitle": "ஈரோட்டின் ஆன்மீக அடையாளங்களையும் புனித மரபுகளையும் பாதுகாப்பதற்கான வாழ்நாள் அர்ப்பணிப்பு — கோவில்களைப் புதுப்பித்தல், குடமுழுக்கு நடத்துதல் மற்றும் அடுத்தடுத்த தலைமுறைகளுக்கு பக்தியை உயிர்ப்புடன் கடத்துதல்.",
+      "temples": {
+        "kasturi": {
+          "name": "கஸ்தூரி ரங்கநாதர் திருக்கோவில்",
+          "role": "ராஜகோபுர திருப்பணி அமைப்பாளர்",
+          "description": "ஈரோடு டவுன் கஸ்தூரி ரங்கநாதர் கோவிலுக்கு பிரமாண்டமான ராஜகோபுரத்தைக் கட்டி, ₹1,25,00,000 மதிப்பீட்டில் புனித மகா கும்பாபிஷேகப் பெருவிழாவை முன்னின்று நடத்தினார்."
+        },
+        "kamakshi": {
+          "name": "அருள்மிகு காமாட்சியம்மன் திருக்கோவில்",
+          "role": "திருப்பணி & கும்பாபிஷேக அமைப்பாளர்",
+          "description": "தனது சொந்த கிராமமான கணக்கம்பாளையத்தில் உள்ள அருள்மிகு காமாட்சியம்மன் கோவிலை 2008 ஆம் ஆண்டில் முழுமையாகப் புதுப்பித்து, குடமுழுக்கு நடத்தி இந்த வரலாற்றுச் சிறப்புமிக்க வழிபாட்டுத் தலத்திற்குப் புத்துயிர் ஊட்டினார்."
+        },
+        "karuvalur": {
+          "name": "கருவலூர் மாரியம்மன் திருக்கோவில்",
+          "role": "திருப்பணி & கும்பாபிஷேக அமைப்பாளர்",
+          "description": "கணக்கம்பாளையத்தில் உள்ள அருள்மிகு கருவலூர் மாரியம்மன் கோவிலைப் புனரமைத்துக் குடமுழுக்கு செய்து, பல நூற்றாண்டுகால பக்தி மற்றும் கலாச்சார பாரம்பரியத்தை எதிர்கால சந்ததியினருக்காகப் பாதுகாத்துள்ளார்."
+        },
+        "kabalee": {
+          "name": "ஆருத்ர கபாலீஸ்வரர் திருக்கோவில்",
+          "role": "புனித திருப்பணியாளர்",
+          "description": "ஆருத்ர கபாலீஸ்வரர் கோவிலுக்கான புனித திருப்பணிகளையும் குடமுழுக்கையும் மேற்கொண்டு, அதன் ஆன்மீக மகிமையை மீட்டெடுத்து, இப்பகுதியின் புனித மரபுகளை நிலைநாட்டினார்."
+        }
+      },
+      "trustActivities": {
+        "eyebrow": "ஆன்மீகப் பாரம்பரியம்",
+        "title": "அறக்கட்டளையின் ஆன்மீகப் பணிகள்",
+        "activities": {
+          "kkbTrust": {
+            "title": "கே.கே.பி ஆன்மீக அறக்கட்டளை",
+            "detail": "நிர்வாக அறங்காவலராக, ஈரோடு மக்களின் பெரும் ஆதரவோடு, புகழ்பெற்ற சொற்பொழிவாளர்கள் சுகி சிவம் மற்றும் நாகை முகுந்தன் ஆகியோரைக் கொண்டு பிரமாண்ட மகாபாரத சொற்பொழிவுத் தொடரை ஏற்பாடு செய்தார்."
+          },
+          "marriageHall": {
+            "title": "சி.கே.கே நூற்றாண்டு திருமண மண்டபம்",
+            "detail": "தனது பாட்டனார் சி.கே. கந்தசாமி முதலியார் அவர்களின் நினைவாக சி.கே.கே நூற்றாண்டு நினைவு திருமண மண்டபத்தைக் கட்டி, அதை முழுமையாகப் பொதுமக்களின் பயன்பாட்டிற்காக அர்ப்பணித்தார்."
+          },
+          "donationDrive": {
+            "title": "கோவில் திருப்பணி நன்கொடைகள்",
+            "detail": "அருள்மிகு நெற்றுநாதர் கோவில், பெருந்துறையார் கோவில், கவுந்தப்பாடி சிவன் கோவில் மற்றும் பவானி ஸ்ரீ சங்கமேஸ்வரர் கோவில் ஆகியவற்றின் திருப்பணிகள் மற்றும் ஆன்மீகப் பணிகளுக்காக தலா ₹1,00,000 நிதியுதவி வழங்கியுள்ளார்."
+          }
+        }
+      }
+    },
+    
+    "businessHighlight": {
+      "eyebrow": "வணிக சிறப்பம்சம்",
+      "title": "பிராண்டை கட்டமைத்தல்",
+      "cards": [
+        {
+          "id": "01",
+          "label": "பிராண்ட் மரபு",
+          "title": "நம்பிக்கையான அடையாளம் மற்றும் வலுவான முன்னிலை",
+          "description": "பிராண்ட் கதையை நவீனமாகவும் நுணுக்கமாகவும் வடிவமைத்து, எல்லா இடங்களிலும் பிரீமியம் மற்றும் நினைவில் நிற்கும் அனுபவத்தை உருவாக்குகிறது.",
+          "metric": "30+",
+          "metricLabel": "ஆண்டு நம்பிக்கை",
+          "cardText": "ஒரு மரபு சார்ந்த வணிகம் ஒவ்வொரு தொடர்பிலும் நுணுக்கம் மற்றும் நிலைத்தன்மையை காட்ட வேண்டும்."
+        },
+        {
+          "id": "02",
+          "label": "சில்லறை வலிமை",
+          "title": "ஒவ்வொரு சந்தையிலும் ஒரே தரநிலை அனுபவம்",
+          "description": "விநியோகம் முதல் வாடிக்கையாளர் அனுபவம் வரை, பிராண்ட் எல்லா இடங்களிலும் தெளிவான மற்றும் பிரீமியம் உணர்வை தருகிறது.",
+          "metric": "100+",
+          "metricLabel": "விற்பனையாளர் கூட்டாளர்கள்",
+          "cardText": "ஒவ்வொரு கடையும் ஒரே நம்பிக்கை மற்றும் தரத்தை வெளிப்படுத்த வேண்டும்."
+        },
+        {
+          "id": "03",
+          "label": "வாடிக்கையாளர் நினைவாற்றல்",
+          "title": "நினைவில் நிற்கும் பிராண்ட் அடையாளம்",
+          "description": "வடிவமைப்பு, அமைப்பு மற்றும் மொழி ஒருங்கிணைந்து பிராண்டை எளிதில் நினைவில் நிற்கச் செய்கிறது.",
+          "metric": "50K+",
+          "metricLabel": "வாடிக்கையாளர் பரப்பு",
+          "cardText": "பிரீமியம் பிராண்டுகள் தெளிவும் சமநிலையும் மூலம் மனதில் நிலைத்திருக்கும்."
+        }
+      ]
+    },
+    "communityWelfare": {
+      "eyebrow": "சமூகத்திற்கான அவரது சேவை",
+      "titleEmphasis": "சமூக",
+      "titleNormal": " நலன் & சமூக சேவை",
+      "lead": "சுயநலமற்ற சேவையின் மூன்று தூண்கள் — நோயாளிகளுக்கு உணவளித்தல், நலிவடைந்தோரை ஆதரித்தல் மற்றும் மறைந்தவர்களைக் கௌரவித்தல் — ஈரோடு மக்களுக்கு அருண்குமார் பாலுசாமியின் அர்ப்பணிப்பின் மையமாக விளங்குகின்றன.",
+      "closingQuote": "\"துன்பப்படுபவர்களுக்குச் செய்யும் சேவையே இறைவனுக்குச் செய்யும் சேவையாகும்.\"",
+      "closingAuthor": "— திருவள்ளுவரின் தூண்டுதலால்",
+      "pillars": {
+        "arul": {
+          "tag": "தினசரி ஊட்டச்சத்து",
+          "title": "அருசேவா அறக்கட்டளை",
+          "headline": "ஒரு வேளை உணவு, ஒரு கிருபையின் தருணம்",
+          "body": "நோய் ஆறுதலைப் பறித்துவிடுகிறது. அருண்குமார் பாலுசாமியின் மேலாண்மை அறங்காவலர் பொறுப்பின் கீழ் இயங்கும் அருசேவா அறக்கட்டளை, ஈரோடு அரசு மருத்துவமனையில் சிகிச்சை பெறும் எந்தவொரு நோயாளியும் — அல்லது அவர்களுடன் இருக்கும் குடும்பத்தினரும் — பசியை எதிர்கொள்ளாமல் இருப்பதை உறுதி செய்கிறது. ஒவ்வொரு நாளும், இலவச மதிய உணவு கண்ணியத்துடனும் அன்புடனும் வழங்கப்படுகிறது.",
+          "stats": {
+            "s1": "இலவச உணவு வழங்கப்படுகிறது",
+            "s2": "முற்றிலும் இலவசம்",
+            "s3": "கருணை வழங்கப்படுகிறது"
+          }
+        },
+        "dialysis": {
+          "tag": "உயிர் காக்கும் சிகிச்சை",
+          "title": "டயாலிசிஸ் ஆதரவு",
+          "headline": "ஒரு லட்சம் உயிர்கள் தொட்டன",
+          "body": "மாவட்ட நிர்வாகத்தின் அனுமதியுடன் தொடங்கப்பட்ட ஒளிரும் ஈரோடு அறக்கட்டளை மூலம், ஈரோடு அரசு மருத்துவமனைக்குள் ஒரு பிரத்யேக டயாலிசிஸ் பிரிவு இயங்கி வருகிறது. இதை சாத்தியமாக்கிய சமூகத் தலைவர்கள் மற்றும் நிர்வாகிகளில் அருண்குமார் பாலுசாமியும் ஒருவர். இப் பிரிவு ஒரு வரலாற்று மைல்கல்லைக் கடந்துள்ளது: 1,00,000 டயாலிசிஸ் சிகிச்சைகள் முடிக்கப்பட்டு, கடுமையான செலவுகளை எதிர்கொள்ள முடியாத 1,503 நோயாளிகளுக்கு சேவை செய்யப்பட்டுள்ளது.",
+          "stats": {
+            "s1": "சிகிச்சைகள் நிறைவடைந்தன",
+            "s2": "பயனடைந்த நோயாளிகள்",
+            "s3": "தொடர்ச்சியான சேவை ஆண்டுகள்"
+          }
+        },
+        "aatma": {
+          "tag": "இறுதி மரியாதை",
+          "title": "ஈரோடு ஆத்மா",
+          "headline": "பிரிவிலும் ஒரு கண்ணியம்",
+          "body": "வாழ்க்கையின் மிக உன்னதமான பாதையிலும், சமூகம் கண்ணியத்துடன் சேவை செய்யப்படுவதை அருண்குமார் பாலுசாமி உறுதி செய்தார். ஈரோடு ஆத்மா மின்மயானத்திற்கு ₹6 லட்சம் மதிப்புள்ள உபகரணங்களை நன்கொடையாக வழங்கிய அவர், அதன் தீவிர அறங்காவலர்களில் ஒருவராக தொடர்ந்து பணியாற்றி வருகிறார் — வாழ்க்கையின் ஒவ்வொரு கட்டத்திலும் கண்ணியம் என்பது உரிமை, சலுகை அல்ல என்ற அவரது நம்பிக்கையை இது பிரதிபலிக்கிறது.",
+          "stats": {
+            "s1": "உபகரணங்கள் நன்கொடை",
+            "s2": "தீவிர அறங்காவலர் பணி",
+            "s3": "எப்போதும் சமூகத்திற்கே முதலிடம்"
+          }
+        }
+      }
+    },
+    "culturalSection": {
+      "eyebrow": "பாரம்பரியம் · மொழி · இலக்கியம்",
+      "titleNormal1": "கலாச்சார & ",
+      "titleEmphasis": "தமிழ்",
+      "titleNormal2": " வளர்ச்சிப் பணிகள்",
+      "subtitle": "சி.கே.கே. அறக்கட்டளை மூலம் தமிழ் பாரம்பரியத்தை வளர்ப்பது, இலக்கியத் திறமைகளை ஊக்குவிப்பது மற்றும் கண்டங்கள் தாண்டி சமூகங்களை ஒன்றிணைப்பது.",
+      "banner": {
+        "tag": "அன்பின் நினைவாக நிறுவப்பட்டது",
+        "title": "சி.கே.கே. அறக்கட்டளை",
+        "descNormal1": "தனது பாட்டனார் ",
+        "descBold": "திரு. சி.கே. கந்தசாமி முதலியார்",
+        "descNormal2": " அவர்களின் நினைவாகத் தொடங்கப்பட்ட சி.கே.கே. அறக்கட்டளை, திரு. அருண்குமார் பாலுசாமியின் சமூகப் பணிகளின் கலாச்சார அடித்தளமாக விளங்குகிறது — ஆண்டுதோறும் தமிழ் இலக்கியம், கல்வி மற்றும் உலகளாவிய சமூகப் பிணைப்புகளை இது ஆதரிக்கிறது."
+      },
+      "pillars": {
+        "literary": {
+          "tag": "ஆண்டு முயற்சி",
+          "title": "இலக்கிய விழாக்கள்",
+          "body": "ஒவ்வொரு ஆண்டும், சி.கே.கே அறக்கட்டளை ஒரு பிரமாண்டமான இலக்கிய விழாவை ஏற்பாடு செய்கிறது — இது தமிழ் எழுத்துலகைக் கொண்டாடுவதோடு, இலக்கியத்தில் வளர்ந்து வரும் புதிய குரல்களைக் கண்டறிந்து கௌரவிக்கிறது.",
+          "points": [
+            "புதிய எழுத்தாளர்களுக்கு சிறப்புப் பரிசுகள் மற்றும் பண ஊக்கத்தொகை வழங்கப்படுகிறது",
+            "அறிமுக எழுத்தாளர்கள் பரந்த வாசகர்களைச் சென்றடைவதற்கான தளம்",
+            "புகழ்பெற்ற கல்வியாளர்கள் மற்றும் எழுத்தாளர்கள் பாராட்டிக் கௌரவிக்கப்படுகிறார்கள்",
+            "அனைத்து தலைமுறைகளிடையேயும் தமிழ் இலக்கியக் கலையை ஊக்குவிக்கிறது"
+          ]
+        },
+        "scholarships": {
+          "tag": "மாணவர் ஆதரவு",
+          "title": "கல்வித்தொகை & ஊக்கத்தொகை",
+          "body": "தகுதியுள்ள மாணவ, மாணவிகளுக்கு ஆண்டுதோறும் கல்வி உதவித்தொகைகளும் ஊக்கத்தொகைகளும் வழங்கப்படுகின்றன, இதன் மூலம் சூழ்நிலைகளால் திறமைகள் ஒருபோதும் முடங்கிவிடாமல் இருப்பது உறுதி செய்யப்படுகிறது.",
+          "points": [
+            "திறமையான மாணவர்களுக்கு ஆண்டுதோறும் கல்வித்தொகை விநியோகம்",
+            "மாணவிகள் மற்றும் மாணவர்கள் இருபாலருக்கும் உள்ளடக்கிய உதவி",
+            "கலாச்சார ஈடுபாட்டிற்காக இலக்கிய விழாவுடன் இணைக்கப்பட்ட நிகழ்வு"
+          ]
+        },
+        "debates": {
+          "tag": "அறிவுசார் கலந்துரையாடல்",
+          "title": "பட்டிமன்றங்கள் & கருத்தரங்குகள்",
+          "programs": {
+            "patti": {
+              "name": "பட்டிமன்றம்",
+              "desc": "ஆண்டுதோறும் நடைபெறும் போட்டி விவாத விழாக்கள்"
+            },
+            "chinthandai": {
+              "name": "சிந்தனை அரங்கம்",
+              "desc": "சிந்தனையைத் தூண்டும் மாநாட்டு மன்றங்கள்"
+            },
+            "scholar": {
+              "name": "அறிஞர்கள் சொற்பொழிவு",
+              "desc": "முன்னணி கல்வியாளர்கள் மற்றும் பேச்சாளர்களின் உரைகள்"
+            }
+          }
+        },
+        "programs": {
+          "tag": "பாரம்பரியப் பாதுகாப்பு",
+          "title": "தமிழ் வளர்ச்சித் திட்டங்கள்",
+          "body": "முறையான வருடாந்திர திட்டங்கள் மூலம், சி.கே.கே அறக்கட்டளை தமிழ் கலாச்சாரத்திற்கு உயிரூட்டுகிறது — அதன் வேர்களை மதிப்பதோடு, அடுத்த தலைமுறையை முன்னோக்கி எடுத்துச் செல்ல தூண்டுகிறது.",
+          "points": [
+            "தமிழ் மரபுகளைப் பாதுகாக்கும் வருடாந்திர கலாச்சார நிகழ்ச்சிகள்",
+            "தமிழ் இலக்கியம் மற்றும் கலைகளுக்கான பங்களிப்புகளை அங்கீகரித்தல்",
+            "கலாச்சார நடவடிக்கைகளில் இளைஞர்களின் பங்கேற்பை ஊக்குவித்தல்",
+            "செம்மொழித் தமிழ் பாரம்பரியத்தை சமகால வெளிப்பாட்டுடன் இணைத்தல்"
+          ],
+          "badge": { "label": "ஆண்டுதோறும் செலவிடப்படுகிறது" }
+        }
+      },
+      "canadaCard": {
+        "tag": "உலகளாவிய தமிழ் அவுட்ரீச்",
+        "title": "கனடா தமிழ் சங்க ஆதரவு",
+        "body": "தமிழரின் பெருமைக்கு எல்லைகள் இல்லை என்பதை நிரூபிக்கும் வகையில், திரு. அருண்குமார் பாலுசாமி கனடாவில் வாழும் புலம்பெயர் தமிழ் சமூகத்திற்கு ஒரு குறிப்பிடத்தக்க பங்களிப்பை வழங்கினார் — இது வெளிநாட்டில் வாழும் தமிழர்களிடையே கலாச்சார அடையாளத்தையும் ஒற்றுமையையும் பலப்படுத்துகிறது.",
+        "points": [
+          "கனடாவில் உள்ள தமிழ் சமூக நடவடிக்கைகளுக்கு நேரடியாக ஆதரவளித்தல்",
+          "தமிழ்நாட்டிற்கும் புலம்பெயர் மக்களுக்கும் இடையிலான கலாச்சார உறவுகளை வலுப்படுத்துதல்",
+          "சர்வதேச அரங்கில் தமிழ் மொழியையும் பாரம்பரியத்தையும் பரப்புதல்"
+        ],
+        "label": "கனடா தமிழ் சங்கத்திற்கு வழங்கப்பட்ட நிதி பங்களிப்பு"
+      },
+      "strip": {
+        "eyebrow": "வருடாந்திர கலாச்சார முதலீடு",
+        "heading": "ஒவ்வொரு ஆண்டும் தமிழ் கலாச்சார திட்டங்களுக்காக செலவிடப்படும் மொத்த தொகை",
+        "unit": "ஆண்டுதோறும்"
+      }
+    },
+  "awardsSection": {
+    "eyebrow": "விருதுகளும் அங்கீகாரங்களும்",
+    "title": "விருதுகள் & அங்கீகாரங்கள்",
+    "subtitle": "பல தசாப்தங்களாக மேற்கொண்ட பொதுநலச் சேவை, தொலைநோக்கு தலைமை மற்றும் கலாச்சாரப் பாதுகாப்புப் பணிகள் — தமிழக அளவிலும் சர்வதேச அளவிலும் உள்ள நிறுவனங்கள் மற்றும் அரசுகளால் அங்கீகரிக்கப்பட்டுள்ளன.",
+    "categories": {
+      "educational": "கல்விப் பணி விருது",
+      "community": "சமூகச் சேவை",
+      "business": "வணிகத் தலைமை",
+      "worldRecord": "உலக சாதனை",
+      "honorary": "கௌரவப் பாராட்டு",
+      "tamilContribution": "தமிழ்ப்பங்களிப்பு",
+      "communityLead": "சமூகத் தலைமை"
+    },
+    "items": {
+      "feeConcession": {
+        "title": "₹23 கோடி கல்வி கட்டணச் சலுகை",
+        "subtitle": "ஈரோடு இந்து கல்வி நிலையம்",
+        "description": "பொருளாதாரப் பின்னணியைப் பொருட்படுத்தாமல் தகுதியுள்ள அனைத்து குழந்தைகளுக்கும் தரமான கல்வி கிடைப்பதை உறுதி செய்ய, மாணவர்களுக்கு ₹23 கோடி கல்வி கட்டண சலுகைகளை வழங்கியுள்ளார்.",
+        "year": "2008 – தற்போது வரை"
+      },
+      "teacherGratuity": {
+        "title": "₹3 கோடி ஆசிரியர் பணிக்கொடை",
+        "subtitle": "ஆசிரியர் நல மேம்பாட்டுத் திட்டம்",
+        "description": "கல்விப் பணிக்கு ஆயுள் முழுவதும் பங்களிப்பு வழங்கிய அர்ப்பணிப்புமிக்க ஆசிரியர்களை அங்கீகரிக்கும் வகையில், ₹3 கோடியை ஓய்வூதியப் பணிக்கொடையாகவும் இதர பலன்களாகவும் வழங்கியுள்ளார்.",
+        "year": "2008 – தற்போது வரை"
+      },
+      "aruseva": {
+        "title": "அறுசுவை சங்கம்",
+        "subtitle": "நிர்வாக அறங்காவலர்",
+        "description": "ஈரோடு அரசு மருத்துவமனை நோயாளிகளுக்கும் அவர்களது உதவியாளர்களுக்கும் தினமும் மதிய உணவு இலவசமாக வழங்கும் அறக்கட்டளையை நிறுவி, தொடர்ந்து வழிநடத்தி வருகிறார்.",
+        "year": "2010 – தற்போது வரை"
+      },
+      "dialysisUnit": {
+        "title": "டயாலிசிஸ் மையப் பாராட்டு",
+        "subtitle": "ஒளிரும் ஈரோடு பவுண்டேஷன்",
+        "description": "ஈரோடு அரசு மருத்துவமனையின் இலவச டயாலிசிஸ் பிரிவில் 1,503 நோயாளிகளுக்கு 1 லட்சம் டயாலிசிஸ் சிகிச்சைகள் வழங்கிய மைல்கல் விழாவில் கௌரவிக்கப்பட்டார்.",
+        "year": "2024"
+      },
+      "bniBeacon": {
+        "title": "பி.என்.ஐ பீக்கன் சாப்டர் விருது",
+        "subtitle": "மண்டல அளவிலான நிறுவன விருது",
+        "description": "85 உறுப்பினர்களைக் கொண்ட பி.என்.ஐ பீக்கன் அமைப்பை வழிநடத்தி, ₹120 கோடி உள்ளூர் வணிகப் பங்களிப்பை உருவாக்கினார். இதற்காக ஜூலை 25 அன்று மதிப்புமிக்க பிராந்திய விருது வழங்கப்பட்டது.",
+        "year": "ஜூலை 25"
+      },
+      "balusamyCo": {
+        "title": "கே.கே. பாலுசாமி & கோ பொன் விழா",
+        "subtitle": "50 ஆண்டுகால சாதனைப் பயணம்",
+        "description": "குடும்ப ஜவுளி பாரம்பரிய நிறுவனமான கே.கே. பாலுசாமி & கோ நிறுவனத்தின் பொன்விழா கொண்டாட்டத்தை நிர்வாக இயக்குநராக முன்னின்று நடத்தி, சிறப்பு நினைவு மலரை வெளியிட்டார்.",
+        "year": "பொன் விழா"
+      },
+      "limcaBook": {
+        "title": "லிம்கா புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ்",
+        "subtitle": "36 சாதனைப் பிரிவுகள் — 2013",
+        "description": "ஈரோடு இந்து கல்வி நிலையம் மற்றும் இந்து இன்டர்நேஷனல் பள்ளியில் 36 பிரிவுகளில் உலக சாதனைப் போட்டிகளை ஒருங்கிணைத்து லிம்கா உலக சாதனைப் புத்தகத்தில் இடம் பிடித்தார்.",
+        "year": "2013"
+      },
+      "asianBook": {
+        "title": "ஏசியன் & தமிழன் புக் ஆஃப் ரெக்கார்ட்ஸ்",
+        "subtitle": "மாணவர் சாதனை இயக்கம்",
+        "description": "2013-ல் நடத்தப்பட்ட அதே பள்ளி அளவிலான உலக சாதனை இயக்கம், ஏசியன் புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ் மற்றும் தமிழன் புக் ஆஃப் ரெக்கார்ட்ஸ் ஆகியவற்றிலும் அங்கீகாரம் பெற்றது.",
+        "year": "2013"
+      },
+      "roleModel": {
+        "title": "மாநில முன்மாதிரி பாராட்டுச் சான்றிதழ்",
+        "subtitle": "டயாலிசிஸ் மையம் — தமிழ்நாடு அரசு",
+        "description": "அவரால் கூட்டாக நிர்வகிக்கப்படும் இலவச டயாலிசிஸ் பிரிவு, ஈரோடு மாவட்ட ஆட்சியர் சி. கதிரவன் அவர்களால் \"முழு தமிழகத்திற்கே ஒரு முன்மாதிரி\" என்று பகிரங்கமாகப் பாராட்டப்பட்டது.",
+        "year": "2024"
+      },
+      "rajagopuram": {
+        "title": "ராஜகோபுர மகா கும்பாபிஷேகம்",
+        "subtitle": "கஸ்தூரி ரங்கநாதர் திருக்கோவில்",
+        "description": "ஈரோடு டவுன் கஸ்தூரி ரங்கநாதர் கோவிலின் பிரமாண்ட ராஜகோபுரத்தை ₹1.25 கோடியில் அமைத்து குடமுழுக்கு செய்ததற்காக சமய மற்றும் குடிமைத் தலைவர்களால் பாராட்டப்பட்டார்.",
+        "year": "2008"
+      },
+      "canadaGrant": {
+        "title": "கனடா தமிழ் சங்க நிதி உதவி",
+        "subtitle": "சி.கே.கே அறக்கட்டளை — சர்வதேச அவுட்ரீச்",
+        "description": "சி.கே.கே அறக்கட்டளை மூலம் கனடா தமிழ் சங்கத்திற்கு ₹7 லட்சம் நிதியுதவி வழங்கி, ஈரோட்டின் கலாச்சார மற்றும் மொழி பாரம்பரியத்தை உலகளாவிய புலம்பெயர் தமிழர்களிடம் கொண்டு சேர்த்தார்.",
+        "year": "2022"
+      },
+      "politicalEminence": {
+        "title": "கட்சி கடந்த அரசியல் நன்மதிப்பு",
+        "subtitle": "முதலமைச்சர் & அமைச்சர்களின் வருகை",
+        "description": "அவரது சமூக அந்தஸ்துக்குச் சான்றாக — முன்னாள் முதலமைச்சர் எடப்பாடி கே. பழனிசாமி மற்றும் அமைச்சர் கே.ஏ. செங்கோட்டையன் ஆகியோர் கட்சி எல்லைகளைத் தாண்டி இவரை நேரில் சந்தித்து ஆதரவு கோரினர்.",
+        "year": "2024–2026"
+      }
+    }
+  },
+    "service": {
+      "eyebrow": "மக்களுக்கு அதிகாரம் அளித்தல்",
+      "title": "வணிகத்தைத் தாண்டிய சேவை",
+      "desc": "நாங்கள் வணிகத்தை மட்டும் நடத்தவில்லை — சமூகங்களில் முதலீடு செய்கிறோம், கலைஞர்களை மேம்படுத்துகிறோம், எந்தவொரு பரிவர்த்தனையையும் தாண்டி நிலைத்திருக்கும் தடம் பதிக்கிறோம்.",
+      "cards": {
+        "card1": {
+          "headline": "கல்வி ",
+          "headlineItalic": "ஆதரவு",
+          "sub": "சிந்தனைகளில் முதலீடு செய்தல், எதிர்காலத்தை வடிவமைத்தல்."
+        },
+        "card2": {
+          "tag": "கைவினைத்திறன்",
+          "headline": "கனவுகளை உருவாக்கும் கைகள்",
+          "headlineItalic": "உருவாக்கும்",
+          "sub": "உள்ளூர் தயாரிப்பாளர்கள் மற்றும் கலைஞர்களை ஆதரித்தல்."
+        },
+        "card3": {
+          "tag": "கதைகள்",
+          "headline": "சமூக தாக்கம்",
+          "headlineItalic": " திட்டங்கள்",
+          "sub": "முக்கியத்துவம் வாய்ந்த உரையாடல்கள்."
+        },
+        "card4": {
+          "quote": "சாதாரண விஷயங்களைத் தாண்டி — நம்மிடம் உள்ள வளங்களைக் கொண்டு பொருட்களை உருவாக்கவும், உலகை வரவேற்கவும், வடிவமைப்பின் மூலம் நமது கலாச்சாரத்தின் உயிர்வாழ்வை உறுதிப்படுத்தவும் நாம் உருவாக்கப்பட்டோம்.",
+          "attr": "— மைக்கேல் மர்பி, சமூகத் தலைவர்"
+        },
+        "card5": {
+          "tag": "அதிகாரமளித்தல்",
+          "headline": "தொண்டு மற்றும் ",
+          "headlineItalic": "நலன்புரி",
+          "sub": "உதவிக்கரங்கள் நீட்டுதல், ஆன்மாவை உயர்த்துதல்."
+        }
+      }
+    },
+
+    "publicLeadership": {
+      "eyebrow": "பொது வாழ்வு மற்றும் குடிமைத் தலைமை",
+      "titleEmphasis": "பெருமகனாரின்",
+      "titleNormal": " வாழ்வுப் பாரம்பரியம்",
+      "slides": {
+        "stewardship": {
+          "tag": "தேர்தல் வழிகாட்டுதல்",
+          "title": "தேர்தல் பங்களிப்புகள்",
+          "headline": "வெற்றியின் பின்னணியில் உள்ள மனிதர்",
+          "body": "ஈரோட்டில் பல குறிப்பிடத்தக்க தேர்தல் முடிவுகளுக்கு அருண்குமார் பாலுசாமி ஒரு அமைதியான சூத்திரதாரியாக இருந்துள்ளார். எந்தவொரு தனிப்பட்ட கட்சி அடையாளத்திற்கும் அப்பாற்பட்டு, தகுதியான வேட்பாளர்கள் மக்கள் ஆணையைப் பெறுவதை உறுதி செய்வதற்காக — 2011 சட்டமன்றத் தேர்தல் முதல் 2026 பொதுத் தேர்தல் வரை தனது நிறுவனத் திறன், சமூக அணுகல் மற்றும் அயராத அடிமட்ட உழைப்பை வழங்கியுள்ளார்.",
+          "highlights": [
+            "2011 & 2025 — வி.சி. சந்திரகுமார், சட்டமன்ற உறுப்பினர் வெற்றிகள்",
+            "2021 — திருமகன் ஈவெரா, ஈரோடு கிழக்கு சட்டமன்ற உறுப்பினர்",
+            "2025 இடைத்தேர்தல் — இ.வி.கே.எஸ். இளங்கோவன், சட்டமன்ற உறுப்பினர்",
+            "2026 — விஜய் பாலாஜி & கே. ஆனந்தமோகன், சட்டமன்ற உறுப்பினர்கள்"
+          ]
+        },
+        "grassroots": {
+          "tag": "அடிமட்ட மக்கள் சக்தி",
+          "title": "சமூக ஒருங்கிணைப்பு",
+          "headline": "மாற்றத்திற்கான ஒரு கூட்டு சக்தி",
+          "body": "எந்தவொரு தனிப்பட்ட நிறுவனத்திற்கும் அல்லது நிகழ்விற்கும் மேலாக, மக்களை ஒன்றிணைக்கும் அருண்குமார் பாலுசாமியின் திறனே அவரது பொது வாழ்க்கையை வரையறுக்கிறது. சாதி எல்லைகள், தொழில்முறை குழுக்கள் மற்றும் தலைமுறை இடைவெளிகளைக் கடந்து, பொதுவான நோக்கத்தின் கீழ் அவர் சமூகங்களை ஒன்றிணைத்துள்ளார் — கூட்டு ஆற்றலை குடிமை முன்னேற்றம் மற்றும் சமூக மேம்பாட்டை நோக்கி திருப்புகிறார்.",
+          "highlights": [
+            "ஈரோடு மாவட்டம் முழுவதும் பரந்த சமூக ஒருங்கிணைப்பு",
+            "வணிகம், கல்வி மற்றும் சமூக நெட்வொர்க்குகளை அணிதிரட்டுதல்",
+            "பொதுமக்களுக்கும் நிர்வாகத்திற்கும் இடையே நம்பகமான பாலமாகச் செயல்படுதல்",
+            "பெரிய அளவிலான சமூக நிகழ்வுகள் மற்றும் கூட்டங்களை முன்னின்று நடத்துதல்"
+          ]
+        },
+        "civic": {
+          "tag": "குடிமைச் சமூக இருப்பு",
+          "title": "பொது ஈடுபாடு",
+          "headline": "எப்போதும் முன்னணியில், எப்போதும் சேவையில்",
+          "body": "ஒரு பாராட்டு விழாவிற்குத் தலைமை தாங்குவது, ஒரு சமூக முயற்சியைத் தொடங்கி வைப்பது அல்லது ஒரு பொது நோக்கத்திற்காகத் தனது குரலையும் இருப்பையும் தருவது என எதுவாக இருந்தாலும், எப்போதும் களத்தில் இருக்கும் ஒரு மனிதராக அருண்குமார் பாலுசாமி நற்பெயர் பெற்றுள்ளார். அவரது பொது ஈடுபாடு வெறும் நெறிமுறைகளுக்கு அப்பாற்பட்டது — இது பொதுமக்கள், அதிகாரிகள் மற்றும் நிறுவனங்களுடன் கொண்டுள்ள உண்மையான உறவுகளில் வேரூன்றியது.",
+          "highlights": [
+            "மாவட்ட அளவிலான குடிமை மன்றங்களில் வழக்கமான பங்கேற்பு",
+            "கல்வி மற்றும் கலாச்சார நிகழ்வுகளில் சிறப்பு அழைப்பாளர்",
+            "ஈரோடு அரசு மருத்துவமனை முயற்சிகளில் தீவிரமான பங்களிப்பு",
+            "மாவட்ட ஆட்சியர்கள் மற்றும் ஆணையர்களால் அங்கீகரிக்கப்பட்டவர்"
+          ]
+        },
+        "organisational": {
+          "tag": "நிறுவனத் தலைமை",
+          "title": "பல்வேறு அமைப்புகளின் தலைமைத்துவம்",
+          "headline": "முன்னின்று வழிநடத்தும் ஆளுமை",
+          "body": "அருண்குமார் பாலுசாமி தூரத்திலிருந்து வழிநடத்துபவர் அல்ல. கே.கே.பி ஆன்மீக அறக்கட்டளையின் நிர்வாக அறங்காவலர், பல கல்வி அறக்கட்டளைகளின் இணைச் செயலாளர், இளம் வர்த்தகர்கள் நலச் சங்கத்தின் அறங்காவலர் மற்றும் பி.என்.ஐ ஈரோடு பீக்கான் அமைப்பின் சாப்டர் இயக்குநர் என ஆன்மீகம், கல்வி, வணிகம், சமூகம் என அனைத்துத் துறைகளிலும் களத்தில் இறங்கிச் செயலாற்றும் தலைமைத்துவப் பதிவை உருவாக்கியுள்ளார்.",
+          "highlights": [
+            "பி.என்.ஐ பீக்கான் சாப்டர் — ₹120 கோடிக்கு மேல் வணிக உருவாக்கம்",
+            "முதலியார் கல்வி அறக்கட்டளை — இணைச் செயலாளர்",
+            "கே.கே.பி ஆன்மீக அறக்கட்டளை — நிர்வாக அறங்காவலர்",
+            "ஐம்பா (AIMPA) இளைஞர் அணி — மண்டலத் தலைவர்"
+          ]
+        },
+        "respect": {
+          "tag": "கட்சி கடந்த மரியாதை",
+          "title": "அனைவராலும் மதிக்கப்படுபவர்",
+          "headline": "கட்சிகளுக்கு அப்பாற்பட்ட அரசியல் முதிர்ச்சி",
+          "body": "ஒரு பொதுப் புள்ளியின் தகுதிக்கான உண்மையான அளவுகோல் அவர் சார்ந்திருக்கும் கட்சி அல்ல, மாறாக அனைத்துத் தரப்பிலிருந்தும் அவர் பெறும் மரியாதையாகும். முன்னாள் முதலமைச்சர் எடப்பாடி கே. பழனிசாமி மற்றும் அமைச்சர் கே.ஏ. செங்கோட்டையன் ஆகியோர் அருண்குமார் பாலுசாமியின் ஆலோசனையையும் ஆதரவையும் தனிப்பட்ட முறையில் நாடியுள்ளனர் — இது பல தசாப்த கால சீரான, கொள்கைப்பூர்வமான சேவையின் மூலம் அவர் பெற்றுள்ள அரிய நம்பிக்கைக்கு சான்றாகும்.",
+          "highlights": [
+            "தமிழக அரசியல் தளத்தில் உள்ள அனைத்துத் தலைவர்களாலும் நாடப்படுபவர்",
+            "நியாயமான, நடுநிலையான சமூகப் பிரதிநிதித்துவத்திற்காக அறியப்பட்டவர்",
+            "முன்னாள் முதல்வர் மற்றும் அமைச்சர்களின் தனிப்பட்ட வருகைகள்",
+            "ஈரோடு குடிமைச் சமூகத்தின் முக்கிய வழிகாட்டியாகக் கருதப்படுபவர்"
+          ]
+        }
+      }
+    },
+    "achievements": {
+      "eyebrow": "அங்கீகாரங்கள் & மைல்கற்கள்",
+      "titleNormal": "விருதுகள் & ",
+      "titleAccent": "சாதனைகள்",
+      "subtitle": "தமிழ்நாடு மற்றும் அதற்கு அப்பாலும் பரந்த வணிகம், தலைமைத்துவம் மற்றும் சமூக தாக்கத்தின் புகழ்பெற்ற மரபு.",
+      "namecard": {
+        "name": "கே.கே.பி.பி. அருண்குமார்",
+        "role": "நிர்வாக இயக்குனர், கே.கே.பி. & கோ."
+      },
+      "orbitLabels": {
+        "legacy": "பாரம்பரியம்",
+        "growth": "வளர்ச்சி",
+        "nation": "தேசம்",
+        "people": "மக்கள்",
+        "world": "உலகம்",
+        "honor": "மதிப்பு"
+      },
+      "cards": {
+        "card1": {
+          "category": "நிறுவன பாரம்பரியம்",
+          "tagline": "50 ஆண்டுகால வணிக நேர்மை",
+          "title": "பொன் விழா மைல்கல்",
+          "desc": "கே.கே.பி. பழனிசாமி & கோ நிறுவனத்தை அதன் அடுத்த அரை நூற்றாண்டு காலத்திற்குள் வழிநடத்தி, மாநில முக்கிய பிரமுகர்களுடன் இணைந்து மதிப்புமிக்க பொன்விழா நினைவு மலரை வெளியிட்டார்.",
+          "highlight": "50-வது ஆண்டு விழா"
+        },
+        "card2": {
+          "category": "பி.என்.ஐ தலைமைத்துவம்",
+          "tagline": "ஈரோடு பீக்கன் கிளை",
+          "title": "பி.என்.ஐ மண்டல விருது",
+          "desc": "விதிவிலக்கான நெட்வொர்க்கிங் திறமையின் மூலம் ₹120 கோடி வணிக மதிப்பை உருவாக்கினார், 2,000+ உயர் மதிப்புள்ள பரிந்துரைகளை வழங்கினார், மற்றும் 800+ தேசிய & சர்வதேச பார்வையாளர்களை வரவேற்றார்.",
+          "highlight": "₹120 கோடி வணிக மதிப்பு"
+        },
+        "card3": {
+          "category": "மாநில பாராட்டு",
+          "tagline": "ஐ.ஏ.எஸ் தலைமைத்துவ அங்கீகாரம்",
+          "title": "அரசு பாராட்டுக்கள்",
+          "desc": "முன்னோடி வர்த்தகம் மற்றும் சமூக பொறுப்புணர்வு (CSR) செயல்பாடுகளுக்காக டாக்டர் எஸ். பிரபாகர், I.A.S. (சிறப்புச் செயலாளர், தமிழ்நாடு) மற்றும் டாக்டர் எஸ். கந்தசாமி, I.A.S. (மாவட்ட ஆட்சியர், ஈரோடு) ஆகியோரால் அதிகாரப்பூர்வமாகப் பாராட்டப்பட்டார்.",
+          "highlight": "முன்னணி ஐ.ஏ.எஸ் அதிகாரிகள்"
+        },
+        "card4": {
+          "category": "தொழில்துறை மேம்பாடு",
+          "tagline": "ஐயூமா (EUMA) முன்முயற்சி",
+          "title": "தொழில்முனைவோர் வழிகாட்டுதல்",
+          "desc": "ஈரோட்டின் முதன்மை ஜவுளிச் சந்தையில் உள்ள 90% தொழில்முனைவோர் இவரது நிறுவனத்திற்குள் பயிற்சி பெற்றவர்கள். சில்லறை வர்த்தக அமைப்புகளை நவீனப்படுத்த பிரத்யேக B2C பிரிவை நிறுவினார்.",
+          "highlight": "90% சந்தை தாக்கம்"
+        },
+        "card5": {
+          "category": "சமூக-குடிமை தலைமை",
+          "tagline": "இளைஞர்கள் & சமூகம்",
+          "title": "தேசிய இளைஞர் தலைவர்",
+          "desc": "இளந்தொழில் அதிபர்கள் நலச் சங்கத்தின் அறங்காவலர் மற்றும் ஐம்பா (AIMPA) அமைப்பின் தேசிய இளைஞர் பிரிவின் தலைவர் என, அடுத்த தலைமுறை தொழிலதிபர்களையும் சமூகத் தலைவர்களையும் தீவிரமாக ஊக்குவித்து வருகிறார்.",
+          "highlight": "AIMPA தேசிய தலைவர்"
+        },
+        "card6": {
+          "category": "உலக சாதனைகள்",
+          "tagline": "லிம்கா · ஏசியன் · தமிழன் புத்தகங்கள்",
+          "title": "உலக சாதனை மன்றம்",
+          "desc": "ஈரோடு இந்து கல்வி நிறுவனத்தில் 36 துறைகளில் பலதரப்பட்ட உலக சாதனை மன்றத்தை ஒருங்கிணைத்து, நூற்றுக்கணக்கான மாணவர்களைத் திரட்டி 3 உலகளாவிய பதிவேடுகளில் சான்றிதழ்களைப் பெற்றார்.",
+          "highlight": "36 துறைகள் · 3 பதிவேடுகள்"
+        }
+      }
+    },
+    "principles": {
+      "eyebrow": "அவரது வழிகாட்டும் தத்துவம்",
+      "titleNormal": "",
+      "titleEmphasis": "மக்களுக்கான",
+      "titleSuffix": " ஒரு தொலைநோக்குப் பார்வை",
+      "tagline": "அர்ப்பணிக்கப்பட்ட வாழ்நாளின் சேவையை வரையறுக்கும் ஐந்து தூண்கள்",
+      "pillars": {
+        "education": {
+          "label": "கல்விக்கு முதலிடம்",
+          "sub": "அறிவை ஒளிரச் செய்தல், எதிர்காலத்தை உருவாக்குதல்"
+        },
+        "welfare": {
+          "label": "சமூக நலன்",
+          "sub": "ஒவ்வொரு ஆன்மாவிற்கும் கண்ணியத்துடன் சேவையாற்றுதல்"
+        },
+        "youth": {
+          "label": "இளைஞர் மேம்பாடு",
+          "sub": "நாளை வழிநடத்தும் தலைவர்களை ஊக்குவித்தல்"
+        },
+        "culture": {
+          "label": "கலாச்சார பாதுகாப்பு",
+          "sub": "பாரம்பரியத்தை மதித்தல், பெருமிதத்தை ஊட்டுதல்"
+        },
+        "growth": {
+          "label": "நிலையான வளர்ச்சி",
+          "sub": "நோக்கத்துடன் கூடிய இலக்கு நோக்கிய முன்னேற்றம்"
+        }
+      }
+    },
+    "aboutHero": {
+      "eyebrow": "பார்வையின் பின்னணியில் உள்ள கதை",
+      "titleRow1": {
+        "w1": "வழிநடத்த",
+        "w2": "வந்த",
+        "w3": "தலைமை."
+      },
+      "titleRow2": {
+        "w4": "ஊக்கமளிக்க",
+        "w5": "உருவான",
+        "w6": "ஆளுமை."
+      },
+      "subtitle": "ஒழுக்கம், தொலைநோக்கு பார்வை மற்றும் சிறந்து விளங்குவதற்கான அயராத உழைப்பால் உருவான ஒரு பயணம் — எளிய ஆரம்பம் முதல் செல்வாக்கின் உச்சி வரை.",
+      "stats": [
+        { "num": "3+", "label": "பல தசாப்த கால சிறப்பு" },
+        { "num": "12", "label": "தொழில்துறை விருதுகள்" },
+        { "num": "50K+", "label": "மாற்றமடைந்த உயிர்கள்" }
+      ]
+    },
+    "journey": {
+      "eyebrow": "எங்கள் கதை",
+      "title": "பயணம்",
+      "prevLabel": "முந்தைய ஆண்டு",
+      "nextLabel": "அடுத்த ஆண்டு",
+      "stepLabel": "படி",
+      "nodes": {
+        "node1": {
+          "title": "பிறப்பு & எளிய ஆரம்பம்",
+          "subtitle": "தொலைநோக்கு மற்றும் மதிப்புகளில் வேரூன்றியது",
+          "description": "ஜவுளிப் பாரம்பரியம் மற்றும் சமூகத் தலைமைத்துவத்தில் மூழ்கிய குடும்பத்தில் பிறந்த அருண் குமார் பாலுசாமி, தனது தந்தையான புகழ்பெற்ற தொழிலதிபர் கே.கே. பாலுசாமியிடமிருந்து ஒழுக்கம், நேர்மை மற்றும் வணிக நெறிமுறைகளை மரபாகப் பெற்றார். வெற்றி அவருக்கு எளிதாகக் கிடைக்கவில்லை; உழைப்பால் ஈட்டப்பட்டது."
+        },
+        "node2": {
+          "title": "பள்ளி — ஈரோடு இந்து கல்வி நிலையம்",
+          "subtitle": "ஒழுக்கத்தில் உருவான குணம்",
+          "description": "இவரது பள்ளிப் பருவ ஆண்டுகள் வலுவான தனிமனித திறன்கள், போட்டி மனப்பான்மை மற்றும் இயல்பான தலைமைத்துவத்திற்கான அடித்தளத்தை அமைத்தன. கவனம், நடைமுறைத்தன்மை மற்றும் உந்துதல் — இந்த பண்புகள் அவர் எதிர்காலத்தில் உருவாகவிருந்த தொழிலதிபரை வடிவமைத்தன."
+        },
+        "node3": {
+          "title": "பிஎஸ்ஜி கலை மற்றும் அறிவியல் கல்லூரி",
+          "subtitle": "கல்விக்கு அப்பாற்பட்ட ஆர்வம்",
+          "description": "தமிழ்நாட்டின் முன்னணி நிறுவனங்களில் ஒன்றில் பிபிஎம்/பிபிஏ (BBM/BBA) பயின்றபோது, அவர் துணிகள், சந்தை செயல்பாடுகள் மற்றும் வணிக நிர்வாகம் ஆகியவற்றில் ஆழமான ஆர்வத்தைக் கண்டறிந்தார் — கல்வி அறிவை நிஜ உலக தொழில்துறை பார்வையுடன் இணைத்தார்."
+        },
+        "node4": {
+          "title": "லேபிள் உதவியாளர் — கே.கே. பாலுசாமி & கோ.",
+          "subtitle": "அடிப்படை மட்டத்திலிருந்து உச்சி வரை",
+          "description": "அவர் குடும்ப வணிகத்தில் ஒரு வாரிசாக நுழையவில்லை, மாறாக ஒரு லேபிள் உதவியாளராக நுழைந்தார் — பசை கலப்பது, லேபிள்களைக் கையாளுவது, செயல்பாடுகளைக் கற்றுக்கொள்வது எனப் பணியாற்றினார். அயராத அர்ப்பணிப்பு மற்றும் தொடர்ச்சியான கற்றல் மூலம், அவர் முற்றிலும் தனது சொந்தத் தகுதியால் உயர்ந்தார்."
+        },
+        "node5": {
+          "title": "தொலைநோக்கு தலைவராக எழுச்சி",
+          "subtitle": "\"எதற்கும் இல்லை என்று சொல்லாத\" மனநிலை",
+          "description": "நிறுவனத்தை பின்னலாடை ஆடைகள், முறையான ஆடைகள், வேட்டிகள், வீட்டு உபயோக ஜவுளிகள் மற்றும் நெசவுப் பிரிவுகளாக விரிவுபடுத்திய அவர் — தயாரிப்பு மேம்பாடு, மூலோபாய திட்டமிடல், நிதி வளர்ச்சி மற்றும் B2C பரிணாம வளர்ச்சியை தைரியத்துடனும் தனித்துவமான சிந்தனையுடனும் வழிநடத்தினார்."
+        },
+        "node6": {
+          "title": "சமூகப் பொறுப்பு",
+          "subtitle": "சமூகங்களை மேம்படுத்துதல்",
+          "description": "இளந்தொழில் அதிபர்கள் நலச் சங்கத்தின் அறங்காவலராகவும், ஐம்பா (AIMPA) அமைப்பின் இளைஞர் பிரிவின் தலைவராகவும் பணியாற்றிய அவர், ஆயிரக்கணக்கான தொழிலாளர்களுக்கு வழிகாட்டி அவர்களை சுயாதீன தொழில்முனைவோராக மாற்றினார் மற்றும் உலக சாதனை இளைஞர் மன்றங்களை ஒருங்கிணைத்தார்."
+        },
+        "node7": {
+          "title": "நிர்வாக இயக்குனர்",
+          "subtitle": "செயல் மூலம் தலைமைத்துவம்",
+          "description": "இன்று அவர் நிர்வாக இயக்குனர், அறங்காவலர், உரிமையாளர், கூட்டாளி மற்றும் இணைச் செயலாளர் எனப் பல பொறுப்புகளில் — தைரியத்துடனும் அயராத உழைப்புடனும் வழிநடத்தி வருகிறார். லேபிள் உதவியாளரிலிருந்து நிர்வாக இயக்குனர் வரையான இவரது பயணம் தகுதி அடிப்படையிலான தலைமைத்துவத்திற்கு ஒரு சிறந்த எடுத்துக்காட்டாகும்."
+        },
+        "node8": {
+          "title": "பாரம்பரியம் & தொடரும் தொலைநோக்கு பார்வை",
+          "subtitle": "வணிகத்திற்கு அப்பாற்பட்ட தாக்கம்",
+          "description": "அர்ப்பணிப்புள்ள குடும்ப மனிதர், தீவிர வாசகர், உடற்பயிற்சி ஆர்வலர் என — அருண் குமார் பாலுசாமி தொழில் முனைவோர் ஆர்வம், தொலைநோக்கு தலைமை மற்றும் நிலையான சமூக அர்ப்பணிப்பு ஆகியவற்றின் அடையாளமாக நின்று, அடுத்த தலைமுறை தொழிலதிபர்களுக்கு ஊக்கமளிக்கிறார்."
+        }
+      }
+    },
+    "businessHero": {
+      "eyebrowText": "பாரம்பரியத்தின் பின்னணியில்",
+      "subtitleText": "புதுமை, உற்பத்தி மற்றும் வளர்ச்சியின் ஒரு பயணம்—நிலையான தாக்கத்தை தொடர்ந்து உருவாக்கி வரும் தொலைநோக்கு பார்வை, தயாரிப்புகள் மற்றும் சாதனைகளை வெளிப்படுத்துகிறது.",
+      "headlineRows": [
+        [
+          { "text": "வளர்ச்சியை", "isSerif": false },
+          { "text": "நோக்கி.", "isSerif": true }
+        ],
+        [
+          { "text": "தாக்கத்தை", "isSerif": false },
+          { "text": "நோக்கிய", "isSerif": false },
+          { "text": "கட்டமைப்பு.", "isSerif": true }
+        ]
+      ],
+      "stats": [
+        { "num": "3+", "label": "தசாப்த கால சிறப்பு" },
+        { "num": "12", "label": "தொழில்துறை விருதுகள்" },
+        { "num": "50K+", "label": "மாற்றமடைந்த உயிர்கள்" }
+      ]
+    },
+    "milestonesTimeline": {
+      "backgroundWord": "பாரம்பரியம்",
+      "headerTag": "எங்கள் பயணம்",
+      "titleNormal": "மைல்கற்கள்",
+      "titleAmpersand": " மற்றும் ",
+      "titleLegacy": "பாரம்பரியம்",
+      "subtitle": "பல தசாப்த கால உறுதிப்பாடு, அசைக்க முடியாத வளர்ச்சியின் கதையாக நெய்யப்பட்டுள்ளது.",
+      "footerText": "தொடக்கம் 1998",
+      "milestones": {
+        "m1": {
+          "title": "கேகேபி கார்மெண்ட்ஸ் தொடக்கம்",
+          "description": "வரும் தலைமுறைகளுக்கு தரமான ஆடைகளை உருவாக்க வேண்டும் என்ற தொலைநோக்கு பார்வையுடன் ஒரு ஜவுளி பாரம்பரியத்திற்கு அடிக்கல் நாட்டப்பட்டது."
+        },
+        "m2": {
+          "title": "உற்பத்தியில் விரிவாக்கம்",
+          "description": "நவீன உற்பத்தி வசதிகளுடன் செயல்பாடுகள் விரிவுபடுத்தப்பட்டு, உற்பத்தி திறன் மற்றும் தரக் குறியீடுகள் பலமடங்கு அதிகரிக்கப்பட்டன."
+        },
+        "m3": {
+          "title": "அருண் மில்ஸ் நிறுவுதல்",
+          "description": "ஒரு வரலாற்றுச் சிறப்புமிக்க முயற்சி — அருண் மில்ஸ் ஜவுளித் துறையில் ஒரு சிறந்த ஆற்றல் மையமாக உருவெடுத்து, ஒவ்வொரு நூலிலும் லட்சியத்தை நெய்தது."
+        },
+        "m4": {
+          "title": "வணிக பன்முகத்தன்மை",
+          "description": "பலதரப்பட்ட துறைகளில் எல்லைகளை விரிவுபடுத்தி, ஒரு குறிப்பிட்ட இலக்குடைய நிறுவனத்தை ஒரு நெகிழ்வான பல்துறை குழுமமாக மாற்றியது."
+        },
+        "m5": {
+          "title": "தொழில்துறை அங்கீகாரம்",
+          "description": "பல தசாப்த கால சிறந்த செயல்பாடுகள், தலைமைத்துவம் மற்றும் தொழில்துறைக்கான நீடித்த பங்களிப்பை உறுதிப்படுத்தும் மதிப்புமிக்க விருதுகள் பெறப்பட்டன."
+        }
+      }
+    },
+    "impactStats": {
+      "eyebrow": "எண்ணிக்கையில் எங்கள் பாரம்பரியம்",
+      "title": "தாக்கம் & வளர்ச்சி",
+      "subtitle": "அசைக்க முடியாத அர்ப்பணிப்பு, நீடித்த கூட்டாண்மை மற்றும் தலைமுறைகளைக் கடந்து கட்டமைக்கப்பட்ட ஒரு பாரம்பரியத்தின் சான்று.",
+      "stats": {
+        "experience": {
+          "label": "ஆண்டுகள் அனுபவம்",
+          "subLabel": "பல தசாப்த கால ஆளுமை"
+        },
+        "businesses": {
+          "label": "நிர்வகிக்கப்படும் வணிகங்கள்",
+          "subLabel": "பல்வேறு துறைகளில்"
+        },
+        "workforce": {
+          "label": "ஆதரிக்கப்படும் பணியாளர்கள்",
+          "subLabel": "வாழ்வாதார மேம்பாடு"
+        },
+        "customers": {
+          "label": "நிறைவடைந்த வாடிக்கையாளர்கள்",
+          "subLabel": "காலத்தால் பெற்ற நம்பிக்கை"
+        },
+        "reach": {
+          "label": "தொழில்துறை சென்றடைதல்",
+          "subLabel": "முன்னணி வகிக்கும் துறைகள்"
+        }
+      }
+    },
+    "businessStory": {
+      "heading": "வெற்றிக் கதைகள்",
+      "slides": [
+        {
+          "title": "பயணம் எவ்வாறு தொடங்கியது",
+          "role": "நிர்வாக இயக்குநர், கே.கே. பாலுசாமி & கோ.",
+          "body": "அருண் குமார் பாலுசாமியின் ஜவுளித்துறை பயணம் அவருக்கு எளிதாகக் கிடைத்துவிடவில்லை — அது உழைப்பால் ஈட்டப்பட்டது. புகழ்பெற்ற ஜவுளித் அதிபரான தனது தந்தை கே.கே. பாலுசாமியால் ஈர்க்கப்பட்ட அவர், குடும்ப வணிகத்தில் ஒரு வாரிசாக அல்லாமல், ஒரு புதிய கற்றல் முகமாகவே நுழைந்தார். அவரது முதல் பணி என்ன தெரியுமா? தயாரிப்பு லேபிள்களுக்கான பசை கலப்பது. அந்த எளிய தொடக்கத்திலிருந்து அவர் ஒவ்வொன்றையும் கவனித்து, உள்வாங்கி, வளர்ந்தார் — வணிகத்தின் ஒவ்வொரு தளத்தைப் பற்றியும் ஆழமான புரிதலை உருவாக்கினார். கோயம்புத்தூர் பி.எஸ்.ஜி கலை மற்றும் அறிவியல் கல்லூரியின் பி.பி.எம் (BBM) பட்டம் அவருக்கு கல்வி சார்ந்த அடித்தளத்தை அளித்தது, ஆனால் ஜவுளி மீதான அவரது தணியாத ஆர்வமே அவரது இலக்கை நிர்ணயித்தது."
+        },
+        {
+          "title": "ஆரம்பகால சவால்கள்",
+          "role": "நிர்வாக இயக்குநர், கே.கே. பாலுசாமி & கோ.",
+          "body": "60 ஆண்டுகால பாரம்பரியமிக்க ஒரு வணிகத்தில் அடியெடுத்து வைக்கும் போது, மரபுகளை மதித்து அதே நேரத்தில் மாற்றங்களை முன்னெடுப்பதற்கான அழுத்தம் மிக அதிகமாக இருந்தது. கடுமையான போட்டி நிறைந்த ஜவுளிச் சந்தையைக் கையாள்வது, 5,000-க்கும் மேற்பட்ட வாடிக்கையாளர் தளத்தை நிர்வகிப்பது மற்றும் ஒரு குடும்ப நிறுவனத்திற்குள் தனது சொந்த அடையாளத்தை உருவாக்குவது ஆகியவை அசாதாரண மன உறுதியைக் கோரின. இருப்பினும், அருண் ஒவ்வொரு தடையையும் தனது தனித்துவமான \"எதற்கும் இல்லை என்று சொல்லாத\" (Never Say No) அணுகுமுறையுடன் எதிர்கொண்டார் — சிரமங்களால் முடங்கிவிட மறுத்தார். அவர் மரபுசாரா உத்திகளை ஏற்றுக்கொண்டார், மேலும் வாரிசுரிமை மூலம் அல்லாமல் தனது அர்ப்பணிப்பு மற்றும் திறமையின் மூலம் தனது ஆற்றலை நிரூபித்தார்."
+        },
+        {
+          "title": "வளர்ச்சியின் மைல்கற்கள்",
+          "role": "நிர்வாக இயக்குநர், கே.கே. பாலுசாமி & கோ.",
+          "body": "அருண் குமாரின் நிர்வாகத்தின் கீழ், ஈரோட்டில் ஐஎஸ்ஓ சான்றளிக்கப்பட்ட ஆடை தயாரிப்பு நிறுவனமான கே.கே. பாலுசாமி & கோ அதன் தொடக்க நிலைகளைத் தாண்டி விரிவடைந்தது. அவர் கேகேபி கார்மெண்ட்ஸ் (KKB Garments) மற்றும் அருண் மில்ஸ் (Arun Mills) ஆகியவற்றை நிறுவுவதற்கு தலைமை தாங்கினார், குழுமத்தின் வணிகப் பிரிவுகளை பல்வகைப்படுத்தினார், மேலும் நீண்ட கால திட்டமிடல் மற்றும் கட்டமைக்கப்பட்ட நிதி மேம்பாட்டை அறிமுகப்படுத்தினார். இன்று கேகேபி குழுமம் இந்தியா முழுவதும் உள்ள வாடிக்கையாளர்களுக்குச் சேவை செய்யும் ஜவுளித் தொழிலின் ஒரு முக்கிய தூணாகத் திகழ்கிறது. அருண் இப்போது நிர்வாக இயக்குநர், இணைச் செயலாளர், உரிமையாளர், அறங்காவலர் மற்றும் கூட்டாளர் எனப் பல பொறுப்புகளை வகிக்கிறார் — இது அவரது பரந்த தொலைநோக்கு பார்வைக்கு சான்றாகும்."
+        },
+        {
+          "title": "வணிக தத்துவம்",
+          "role": "நிர்வாக இயக்குநர், கே.கே. பாலுசாமி & கோ.",
+          "body": "அருண் குமாரின் வெற்றியின் மையத்தில் ஆர்வம், நோக்கம் மற்றும் மக்கள் ஆகியவற்றின் மீது கட்டமைக்கப்பட்ட ஒரு தத்துவம் உள்ளது. கடுமையான போட்டியும் இடைவிடாத மாற்றங்களும் நிறைந்த இந்த யுகத்தில், தனித்து நிற்பதற்கான ஒரே வழி அர்த்தமுள்ள ஒரு கொள்கைக்காக உறுதியாக நிற்பதே என்று அவர் நம்புகிறார். அவரது தலைமைப் பண்பு களத்தில் நேரடியாகச் செயல்படக்கூடியது — அவர் வழியைக் காட்டுவது மட்டுமல்லாமல், தனது குழுவினருடன் இணைந்து அவரும் பயணிக்கிறார். அவர் ஊக்கமூட்டும் இலக்கியங்களில் இருந்து உத்வேகம் பெறுகிறார், உடற்பயிற்சி, யோகா மற்றும் சைக்கிள் ஓட்டுதல் மூலம் தனது ஆற்றலைச் செலுத்துகிறார், மேலும் சிறந்து விளங்குவதில் தனது கவனத்தைத் தக்கவைத்துக் கொள்கிறார். \"ஆர்வம்,\" என்று அவர் கூறுகிறார், \"அதுவே எனது வெற்றியின் ரகசியம்.\""
+        }
+      ]
+    },
+    "productsIndustries": {
+      "headerTitle": "தயாரிப்புகள் & தொழில்கள்",
+      "headerSubtitle": "பாரம்பரிய கைத்தறி நெசவு முதல் நவீன ஜவுளி செயலாக்கம் வரை, உலகளவில் பிரீமியம் துணிகளை வழங்குவதற்காக பாரம்பரிய கைவினைத்திறனை உயர் திறன் உற்பத்தியுடன் ஒருங்கிணைக்கிறோம்.",
+      "sectionLabel": "எங்கள் தயாரிப்புகள்",
+      "slides": {
+        "s1": {
+          "heading": "பாரம்பரிய லுங்கி தயாரிப்புகள்",
+          "headingAccent": "லுங்கி",
+          "tagline": "பிரீமியம் இன உடைகள் மூலம் பாரம்பரியத்தை பாதுகாத்தல்.",
+          "body": "நாங்கள் பிரீமியம் பாரம்பரிய லுங்கிகளின் தயாரிப்பில் நிபுணத்துவம் பெற்றுள்ளோம், நம்பகமான நெசவு வடிவங்களை விதிவிலக்கான வசதியுடன் இணைக்கிறோம். உயர்தர பருத்தி மற்றும் சிறந்த நூல்களிலிருந்து வடிவமைக்கப்பட்ட எங்கள் சேகரிப்புகள், நவீன நுகர்வோரால் கோரப்படும் ஆயுள், சுவாசம் மற்றும் சிறந்த வண்ண நிலைத்தன்மையை உறுதி செய்யும் அதே வேளையில் காலத்தால் சோதிக்கப்பட்ட கலாச்சார பாணிகளை மதிக்கின்றன."
+        },
+        "s2": {
+          "heading": "ஜவுளி உற்பத்தி",
+          "headingAccent": "உற்பத்தி",
+          "tagline": "அதிவேக உற்பத்தி மற்றும் நூல் நெசவு.",
+          "body": "அதிவேக தறிகள் மற்றும் தானியங்கி நூற்பு இயந்திரங்களின் மேம்பட்ட கட்டமைப்பைக் கொண்டு, எங்களது உற்பத்திப் பிரிவு மூல நார்களை உயர்தர ஜவுளிகளாக மாற்றுகிறது. எங்களது வலுவான செயல்பாட்டு உள்கட்டமைப்பு சீரான தரம் மற்றும் நெசவு சீரான தன்மையை உறுதி செய்கிறது, இது பெரிய அளவிலான தொழில்துறை ஒப்பந்த ஆர்டர்களை முழுமையான துல்லியத்துடன் நிறைவேற்ற அனுமதிக்கிறது."
+        },
+        "s3": {
+          "heading": "துணி செயலாக்கம்",
+          "headingAccent": "செயலாக்கம்",
+          "tagline": "மேம்பட்ட சாயம் போடுதல், முடித்தல் மற்றும் தரமான சிகிச்சை.",
+          "body": "எங்களின் அதிநவீன செயலாக்க அலகுகள் வெளுப்பாக்குதல், துடிப்பான சூழல் நட்பு சாயம் போடுதல் மற்றும் மேம்பட்ட துணி முடித்தல் ஆகியவற்றைக் கையாளுகின்றன. துல்லியமான இரசாயன பதப்படுத்துதல் மற்றும் கடுமையான முன்கூட்டிய சுருக்க சிகிச்சைகளைப் பயன்படுத்துவதன் மூலம், கடுமையான ஜவுளித் தரங்களைச் சந்திக்க துணியின் மென்மை மற்றும் வண்ணத் தக்கவைப்பை மேம்படுத்துகிறோம்."
+        },
+        "s4": {
+          "heading": "விநியோகம் & சந்தை சென்றடைதல்",
+          "headingAccent": "சந்தை",
+          "tagline": "தடையற்ற விநியோக சங்கிலி மற்றும் உலகளாவிய தளவாடங்கள்.",
+          "body": "சுறுசுறுப்பான விநியோக நெட்வொர்க்கால் ஆதரிக்கப்படுகிறது, எங்களது உற்பத்தி மையங்களை உள்நாட்டு மொத்த விற்பனை மையங்கள் மற்றும் சர்வதேச சந்தைகளுடன் தடையின்றி இணைக்கிறோம். எங்களது உகந்த விநியோகச் சங்கிலி தளவாடங்கள், பல்வேறு புவியியல் முழுவதும் சரியான நேரத்தில் விநியோகம், வலுவான சரக்கு மேலாண்மை மற்றும் நம்பகமான சில்லறை விற்பனை குழாய் ஆதரவை உறுதி செய்கின்றன."
+        }
+      }
+    },
+    "manufacturingExcellence": {
+      "eyebrow": "எங்களது முக்கிய தூண்கள்",
+      "titleNormal": "உற்பத்தித் ",
+      "titleEmphasized": "சிறப்புத்திறன்",
+      "subtitle": "நவீன உள்கட்டமைப்பு மற்றும் தரத்தின் மீதான எங்களது அசைக்க முடியாத அர்ப்பணிப்புடன், எங்களது உற்பத்தி செயல்பாடுகள் நிலையான, உயர்-துல்லியமான தொழில்துறை தீர்வுகளை உந்துகின்றன.",
+      "badges": [
+        "ISO சான்றளிக்கப்பட்டது",
+        "பூஜ்ஜிய-குறைபாடு கொள்கை",
+        "பசுமை உற்பத்தி",
+        "உலகளாவிய தரநிலைகள்"
+      ],
+      "pillars": {
+        "p1": {
+          "heading": "தரத்திற்கு முதலிடம்",
+          "tagline": "உன்னதமான தயாரிப்புகள் மற்றும் தரநிலைகளுக்கான அர்ப்பணிப்பு.",
+          "body": "உற்பத்தியின் ஒவ்வொரு கட்டத்திலும் கடுமையான சர்வதேச தரக் குறியீடுகளை நாங்கள் பின்பற்றுகிறோம். துல்லியமான பொறியியல் மற்றும் தொடர்ச்சியான கண்காணிப்பு மூலம், ஒவ்வொரு தயாரிப்பும் மிக உயர்ந்த நம்பகத்தன்மை மற்றும் செயல்திறனை பூர்த்தி செய்வதை நாங்கள் உறுதிசெய்கிறோம்."
+        },
+        "p2": {
+          "heading": "நவீன உள்கட்டமைப்பு",
+          "tagline": "மேம்பட்ட உற்பத்தி வசதிகள் மற்றும் இயந்திரங்கள்.",
+          "body": "எங்கள் உற்பத்தி பிரிவுகள் அடுத்த தலைமுறை ஆட்டோமேஷன் மற்றும் அதிநவீன தொழில்துறை இயந்திரங்களைக் கொண்டுள்ளன. இந்த வலுவான தொழில்நுட்ப உள்கட்டமைப்பு உற்பத்தி செயல்திறனை மேம்படுத்துகிறது, செயல்பாட்டுத் தடைகளைக் குறைக்கிறது மற்றும் உலகளாவிய தேவைகளை தடையின்றி பூர்த்தி செய்கிறது."
+        },
+        "p3": {
+          "heading": "திறமையான பணியாளர்கள்",
+          "tagline": "சிறந்த உற்பத்தியை உந்தும் உழைப்பாளர்கள்.",
+          "body": "எங்களின் செயல்பாட்டு சிறப்பு எங்கள் பணியாளர்களின் ஆற்றலால் இயக்கப்படுகிறது. மிகவும் பயிற்சி பெற்ற பொறியாளர்கள், தொழில்நுட்ப வல்லுநர்கள் மற்றும் நிபுணர்களைக் கொண்ட எங்கள் குழு, துல்லியமான செயல்பாட்டையும் பணியிட பாதுகாப்பையும் உறுதி செய்கிறது."
+        },
+        "p4": {
+          "heading": "நிலையான வளர்ச்சி",
+          "tagline": "பொறுப்பான மற்றும் சுற்றுச்சூழல் விழிப்புணர்வுடன் கூடிய வணிக நடைமுறைகள்.",
+          "body": "ஒரு குறிப்பிட்ட நோக்கத்துடனான உற்பத்தியில் நாங்கள் நம்பிக்கை கொண்டுள்ளோம். சூழல் நட்பு செயல்முறைகளை ஒருங்கிணைப்பதன் மூலமும், வள நுகர்வை மேம்படுத்துவதன் மூலமும், கழிவுகளை குறைப்பதன் மூலமும் சுற்றுச்சூழல் பாதுகாப்பிற்கு பங்களிக்கிறோம்."
+        }
+      }
+    },
+    "businessPortfolio": {
+      "eyebrow": "நிறுவனங்கள் & முயற்சிகள்",
+      "heading": "வணிக போர்ட்ஃபோலியோ",
+      "subhead": "அருண் குமார் பாலுசாமி வழிநடத்தும், கட்டமைக்கும் மற்றும் ஊக்குவிக்கும் வணிகங்களின் தொகுப்பு — ஒவ்வொன்றும் தொழில்துறை மற்றும் தாக்கத்தின் ஒரு முக்கிய அத்தியாயம்.",
+      "businesses": {
+        "kkb-garments": {
+          "tag": "ஜவுளி பாரம்பரியம்",
+          "name": "கேகேபி கார்மெண்ட்ஸ் (KKB Garments)",
+          "tagline": "ஒவ்வொரு நூலிலும் பாரம்பரியத்தை நெய்தல்",
+          "description": "பல தசாப்த கால ஜவுளித் தேர்ச்சியிலிருந்து உருவான கேகேபி கார்மெண்ட்ஸ், சமரசமற்ற கைவினைத்திறனின் வாழும் சான்றாகத் திகழ்கிறது. ஒவ்வொரு தயாரிப்பும் பாரம்பரியத்தின் மதிப்பையும் நவீன உற்பத்தியின் துல்லியத்தையும் கொண்டுள்ளது — நிலையான தரம் மற்றும் துல்லியமான கவனத்திற்காக இந்தியா முழுவதும் உள்ள சந்தைகளால் நம்பப்படுகிறது.",
+          "points": [
+            {
+              "label": "சிறப்புத் துறை",
+              "value": "பாரம்பரிய கைவினைத்திறனுடன் கூடிய பிரீமியம் லுங்கி தயாரிப்பு"
+            },
+            {
+              "label": "சந்தை இருப்பு",
+              "value": "தென்னிந்திய சந்தைகளில் ஆழமாக வேரூன்றிய விசுவாசமான வாடிக்கையாளர் தளம்"
+            },
+            {
+              "label": "கைவினைத்திறன்",
+              "value": "பாரம்பரிய ஜவுளி கலையை மதிக்கும் கடுமையான தரக் குறியீடுகள்"
+            }
+          ]
+        },
+        "arun-mills": {
+          "tag": "உற்பத்தி ஆற்றல்",
+          "name": "அருண் மில்ஸ் (Arun Mills)",
+          "tagline": "பெரிய அளவிலான உற்பத்தியை இயக்குதல்",
+          "description": "அருண் மில்ஸ் என்பது கேகேபி குழுமத்தின் செயல்பாட்டு முதுகெலும்பாகத் திகழ்கிறது — இது துல்லியம், வேகம் மற்றும் பெரிய அளவிலான உற்பத்திக்காக கட்டமைக்கப்பட்ட ஒரு வசதியாகும். வலுவான உள்கட்டமைப்பு மற்றும் செயல்திறனை அடிப்படையாகக் கொண்ட உற்பத்தி தத்துவத்துடன், அருண் மில்ஸ் தொழில்துறைக்குத் தேவையான சிறந்த உற்பத்தித் திறனை வழங்குகிறது.",
+          "points": [
+            {
+              "label": "செயல்பாடுகள்",
+              "value": "நெறிப்படுத்தப்பட்ட, நவீன உற்பத்தி பணிப்பாய்வுகளுடன் கூடிய உயர் திறன் உற்பத்தி"
+            },
+            {
+              "label": "திறன்கள்",
+              "value": "பல கீழ்நிலை வணிகங்களை ஆதரிக்கும் எண்ட்-டு-எண்ட் (End-to-End) ஜவுளி உற்பத்தி"
+            },
+            {
+              "label": "தொழில்துறை பங்கு",
+              "value": "பிராந்திய ஜவுளி விநியோகச் சங்கிலிக்கு ஒரு அடிப்படை பங்களிப்பாளர்"
+            }
+          ]
+        },
+        "kkb-group": {
+          "tag": "குழும முயற்சிகள்",
+          "name": "கேகேபி குழும கூட்டமைப்புகள்",
+          "tagline": "எல்லைகளுக்கு அப்பால் விரிவடையும் தொலைநோக்கு",
+          "description": "அருண் குமாரின் செல்வாக்கு ஒரு தனி நிறுவனத்தைத் தாண்டியும் பரந்து விரிந்துள்ளது. பல கூட்டு முயற்சிகளில் நம்பகமான தலைவராகவும் மூலோபாய ஆலோசகராகவும், அவர் தனது ஞானம், தொலைநோக்கு பார்வை மற்றும் வணிக நுண்ணறிவு மூலம் சிறந்த முடிவுகளை வடிவமைக்கிறார் — பகிரப்பட்ட மதிப்புகளால் வழிநடத்தப்படும் ஒரு குழும சுற்றுச்சூழல் அமைப்பை வளர்க்கிறார்.",
+          "points": [
+            {
+              "label": "முயற்சிகள்",
+              "value": "ஜவுளி, வர்த்தகம் மற்றும் தொழில்துறையைச் சார்ந்த பல்வேறுபட்ட வணிகங்களின் தொகுப்பு"
+            },
+            {
+              "label": "தலைமைத்துவம்",
+              "value": "குழுமத்தின் கீழ் இயங்கும் இணைந்த நிறுவனங்களில் செயலில் உள்ள ஆலோசனை மற்றும் இயக்குநர் பொறுப்புகள்"
+            },
+            {
+              "label": "மூலோபாயம்",
+              "value": "நிலையான குழும வளர்ச்சியை உந்தும் நீண்ட கால திட்டமிடல் மற்றும் வழிகாட்டுதல்"
+            }
+          ]
+        }
+      }
+    },
+  "galleryHero": {
+    "eyebrow": "ஒரு பயணத்தின் தாளங்கள்",
+    "title": {
+      "row1": { "word1": "பாரம்பரிய", "word2": "வழியில்", "word3": "பார்வை." },
+      "row2": { "word4": "நினைவுகள்", "word5": "நிறைந்த", "word6": "தருணங்கள்." }
+    },
+    "subtitle": "தலைமைத்துவம், பாரம்பரியம், வளர்ச்சி மற்றும் தலைமுறைகளைத் தொடர்ந்து ஊக்கப்படுத்தும் ஒரு பயணத்தை வெளிப்படுத்தும் தருணங்களின் தொகுப்பு.",
+    "stats": [
+      { "num": "3+", "label": "சாதனைப் பதிற்றாண்டுகள்" },
+      { "num": "12", "label": "தொழில்துறை விருதுகள்" },
+      { "num": "50K+", "label": "மாற்றமடைந்த வாழ்வாதாரங்கள்" }
+    ]
+  },
+    "careerGrowth": {
+      "kicker": "தொழில் வளர்ச்சி & கார்ப்பரேட் உயர்வு",
+      "title": "உயர்வு இங்கே தொடங்குகிறது",
+      "intro": "அடக்கம், செயல்பாட்டு நிபுணத்துவம் மற்றும் கே.கே.பி லுங்கிகள் மற்றும் அருண் மில்ஸ் நிறுவனங்களை மிகவும் வலுவான எதிர்காலத்தை நோக்கி கொண்டு செல்லும் பொறுப்புணர்வு ஆகியவற்றால் வடிவமைக்கப்பட்ட ஒரு எழுச்சி.",
+      "controls": {
+        "prevLabel": "முந்தைய அட்டை",
+        "nextLabel": "அடுத்த அட்டை",
+        "navLabel": "அட்டை வழிசெலுத்தல்",
+        "goToLabel": "செல்லவும்",
+        "viewLabel": "காண்பிக்கவும்"
+      },
+      "cards": {
+        "card1": {
+          "eyebrow": "வணிக உலகில் நுழைதல்",
+          "title": "லேபிள் உதவியாளரிலிருந்து வணிகத் தலைவர் வரை",
+          "description": "திரு. அருண்குமார் தனது பயணத்தை எம்/எஸ். கே.கே. பாலுசாமி & கோ நிறுவனத்தில் மிக எளிய லேபிள் உதவியாளர் பொறுப்பிலிருந்து தொடங்கினார். தயாரிப்பு லேபிள்களுக்கு பசை தயாரிப்பதில் இருந்து தினசரி உற்பத்தி நகர்வுகளைப் புரிந்துகொள்வது வரை, அவர் உண்மையான உழைப்பு, ஒழுக்கம் மற்றும் கூர்ந்து கவனிப்பதன் மூலம் வணிகத்தைக் கற்றுக்கொண்டார்.",
+          "highlight": "அந்த ஆரம்பகால அனுபவம் மனிதர்கள், செயல்முறைகள், தயாரிப்புகள் மற்றும் அழுத்தங்களை உள்வாங்கிக் புரிந்துகொண்ட ஒரு சிறந்த தலைவரை உருவாக்கியது."
+        },
+        "card2": {
+          "eyebrow": "குடும்ப வணிகம், ஈட்டப்பட்ட பொறுப்பு",
+          "title": "கே.கே.பி லுங்கிகளின் பாரம்பரியத்தை வலுப்படுத்துதல்",
+          "description": "கே.கே.பி லுங்கிஸ் ஒரு மதிக்கத்தக்க குடும்ப வணிகமாகும், ஆனால் இவரது பதவி அவரது அர்ப்பணிப்பு மற்றும் தொடர்ச்சியான பங்களிப்பால் ஈட்டப்பட்டது. அவர் லூங்கி வர்த்தகத்தின் தன்மையை ஆராய்ந்தார், நிர்வாகத்தை வலுப்படுத்தினார், மேலும் பிராண்டை பொறுப்புடன் முன்னோக்கி கொண்டு சென்றார்.",
+          "highlight": "கே.கே.பி லுங்கீஸ் நிறுவனத்தின் நிர்வாக இயக்குநராக, அவர் பரந்த கே.கே.பி குழும நிறுவனங்களுக்கு நம்பகமான தூணாக விளங்குகிறார்."
+        },
+        "card3": {
+          "eyebrow": "கார்ப்பரேட் எழுச்சி",
+          "title": "செயல்பாட்டினால் வரையறுக்கப்பட்ட ஒரு நிர்வாக இயக்குனர்",
+          "description": "\"எதற்கும் இல்லை என்று சொல்லாத\" உறுதியான மனப்பான்மையுடன், அவர் பாரம்பரிய சவால்களை கட்டமைக்கப்பட்ட வாய்ப்புகளாக மாற்றினார். அவரது தலைமைத்துவம் துல்லியமான நிதி திட்டமிடல், வலுவான அமைப்புகள் மற்றும் நுகர்வோர் நேரடி (B2C) வளர்ச்சியை நோக்கிய நம்பிக்கையான நகர்வைக் கொண்டு வந்தது.",
+          "highlight": "அவர் அருண் மில்ஸ் நிறுவனத்திற்கும் உரிமையாளராக உள்ளார், இது அவரது ஜவுளி தொலைநோக்கு பார்வைக்கு உற்பத்தி ஆழம், அளவு மற்றும் எதிர்காலத்திற்கான வலிமையை சேர்க்கிறது."
+        },
+        "card4": {
+          "eyebrow": "மூலோபாய விரிவாக்கம்",
+          "title": "பாரம்பரியத்தை ஒரு பரந்த ஜவுளி தொலைநோக்காக விரிவுபடுத்துதல்",
+          "description": "இவரது வழிகாட்டுதலின் கீழ், இந்த குழுமம் பின்னலாடை ஆடைகள், முறையான ஆடைகள், பிரீமியம் வேட்டிகள், வீட்டு உபயோக ஜவுளிகள், சுயசார்பு நெசவு அலகுகள் மற்றும் சாம்பல் நிற துணி (grey material) உற்பத்தி என விரிவடைந்தது.",
+          "highlight": "இவரது வளர்ச்சி வரலாறு பாரம்பரியத்தை முன்னேற்றத்துடன் இணைக்கிறது, கே.கே.பி-யின் வேர்களைப் பாதுகாக்கும் அதே வேளையில் பரந்த ஜவுளி எதிர்காலத்தை உருவாக்குகிறது."
+        }
+      }
+    },
+    "earlyLife": {
+      "eyebrow": "நோக்கமும் சேவையும் நிறைந்த ஒரு வாழ்க்கை",
+      "titlePre": "தலைமைத்துவம் & ",
+      "titleEm": "பாரம்பரியம்",
+      "subtitle": "தாக்கத்தை ஏற்படுத்தும் வாழ்க்கையை வரையறுக்கும் ஐந்து தூண்கள்",
+      "placeholderText": "புகைப்படம்",
+      "controls": {
+        "viewMore": "மேலும் அறிய",
+        "prevChapter": "முந்தைய அத்தியாயம்",
+        "nextChapter": "அடுத்த அத்தியாயம்",
+        "goTo": "செல்லவும்",
+        "prevBtn": "← முந்தைய",
+        "nextBtn": "அடுத்து →",
+        "close": "மூடவும்",
+        "viewMoreDetails": "கூடுதல் விவரங்களைக் காண்க"
+      },
+      "chapters": {
+        "ch1": {
+          "category": "கல்விப் பணி",
+          "title": "கல்வியின் பாதுகாவலர்",
+          "tagline": "எதிர்காலத்தை உருவாக்குதல், தலைமுறைகளை வடிவமைத்தல்",
+          "body": "ஹிந்து குளோபல் சிபிஎஸ்இ பள்ளியின் (நிறுவப்பட்டது 2022) நிறுவனர், இவர் ஈரோட்டிற்கு சர்வதேச தரத்திலான கல்வியை வழங்குகிறார். முதலியார் கல்வி அறக்கட்டளையின் இணைச் செயலாளராக, ஈரோடு கலை மற்றும் அறிவியல் கல்லூரி, டாக்டர் ஆர்.ஏ.என்.எம் கலை மற்றும் அறிவியல் கல்லூரி, இ.ஐ.டி பாலிடெக்னிக் மற்றும் காமாட்சியம்மன் ஐ.டி.ஐ ஆகியவற்றை மேற்பார்வையிடுகிறார்.",
+          "quote": "கல்விச் சேவையில் ஒரு சரஸ்வதி — மாணவர்களின் பெருமை, அறிவின் பாதுகாவலர்.",
+          "expandTitle": "கல்விக்காக அர்ப்பணிக்கப்பட்ட ஒரு வாழ்நாள்",
+          "traits": [
+            "நிறுவனர் — ஹிந்து குளோபல் சிபிஎஸ்இ பள்ளி, 2022",
+            "இணைச் செயலாளர் — முதலியார் கல்வி அறக்கட்டளை",
+            "5 கல்வி நிறுவனங்களை மேற்பார்வையிடுகிறார்",
+            "சி.கே.கே. அறக்கட்டளை மூலம் ஆண்டு கல்வி உதவித்தொகை"
+          ],
+          "expandContent": [
+            "ஈரோடு இந்து கல்வி நிலையம் அறக்கட்டளையின் கீழ், ஈரோடு இந்து கல்வி நிலையம் எம்.எச்.எஸ்.எஸ், ஹிந்து குளோபல் சிபிஎஸ்இ பள்ளி மற்றும் இரண்டு இடங்களில் உள்ள ஈரோடு இந்து நர்சரி & தொடக்கப் பள்ளிகளின் பொறுப்பை அவர் வகிக்கிறார்.",
+            "தனது தாத்தா திரு. சி.கே. கந்தசாமி முதலியாரின் நினைவாக நிறுவப்பட்ட சி.கே.கே. அறக்கட்டளை மூலம் — அவர் ஆண்டுதோறும் இலக்கிய விழாக்கள், பட்டிமன்றங்கள் மற்றும் சிந்தனைப் பகிர்வு அமர்வுகளை நடத்தி, ஒவ்வொரு ஆண்டும் மாணவ, மாணவிகள் இருபாலருக்கும் கல்வி உதவித்தொகை வழங்குகிறார்.",
+            "ஈரோடு இந்து கல்வி நிலையம் எம்.எச்.எஸ்.எஸ்-ன் 51 ஓய்வு பெற்ற ஆசிரியர்கள் மற்றும் பணியாளர்களுக்கு ₹55 லட்சம் மதிப்பிலான பணிக்கொடை (gratuity) காசோலைகளை வழங்கி — கல்வியில் அவர்களின் வாழ்நாள் சேவையை கௌரவித்தார்."
+          ]
+        },
+        "ch2": {
+          "category": "வணிக சாதனை",
+          "title": "தொழில்முனைவோருக்கான தொழில்முனைவோர்",
+          "tagline": "வணிகங்களை உருவாக்குதல், வெறும் நிறுவனங்களை அல்ல",
+          "body": "கே.கே.பி & கோ நிறுவனத்தில் அவரது முக்கிய முயற்சியான இயூமா (EUMA) — தொழிலாளர்களுக்கு பயிற்சி அளிப்பதுடன் நின்றுவிடாமல், அவர்களை சுயாதீன தொழில்முனைவோராக மாற்றியது. இன்று, ஈரோடு பஜார் வீதியில் உள்ள 90% ஜவுளித் தொழிலாளர்கள் அவரது நிறுவனத்திலிருந்தே தங்களின் வணிக வேர்களைத் தொடங்கினர். இவரது பி2சி (B2C) மாதிரி இப்பகுதியின் சில்லறை வர்த்தகத்தை மறுவரையறை செய்தது.",
+          "quote": "எண்ணற்ற தொழில்முனைவோர் உருவாக்கப்பட்டனர். அவர்கள் திறன்களை மட்டும் பெற்றுச் செல்லவில்லை — தங்களின் எதிர்காலத்தையே பெற்றுச் சென்றனர்.",
+          "expandTitle": "ஒரு நிறுவனத்திலிருந்து, பல நிறுவனங்கள்",
+          "traits": [
+            "90% ஈரோடு பஜார் ஜவுளித் தொழிலாளர்கள் — கே.கே.பி முன்னாள் ஊழியர்கள்",
+            "இயூமா (EUMA) — தொழில்முனைவிற்கான திறன் மேம்பாட்டு வழித்தடம்",
+            "சில்லறை வணிக வளர்ச்சிக்கான பி2சி (B2C) அமைப்பு",
+            "ஈரோட்டில் தொழில்துறை தொழில் காப்பகத்தின் முன்னோடி"
+          ],
+          "expandContent": [
+            "இயூமா (கே.கே.பி & கோ-வின் கீழ்) தொழிலாளர்களுக்கு ஜவுளி சார்ந்த தொழில்நுட்ப திறன்களைக் கற்றுக் கொடுத்தது — பின்னர் அவர்கள் சுயாதீன வணிகங்களைத் தொடங்குவதற்கு தீவிரமாக ஆதரவளித்தது, இது இந்த நிறுவனத்தை வாழ்வாதாரங்களின் உண்மையான காப்பகமாக மாற்றியது.",
+            "உற்பத்தியாளர்களுக்கும் நுகர்வோருக்கும் இடையிலான இடைவெளியைக் குறைப்பதற்கும், இப்பகுதியில் நேரடி வர்த்தக கலாச்சாரத்தை வளர்ப்பதற்கும் சில்லறை வணிகத்தை ஊக்குவிப்பதற்காகவே பி2சி (B2C) அமைப்பு சிறப்பாக நிறுவப்பட்டது.",
+            "வணிகத்திற்கான இவரது அணுகுமுறை எப்போதும் சுற்றுச்சூழல் அமைப்புக்கு முன்னுரிமை அளிப்பதாகும்: ஒரு வலுவான நிறுவனத்தை உருவாக்குங்கள், அதிலிருந்து இன்னும் நூறு நிறுவனங்களை வளர்த்தெடுங்கள். இந்த தத்துவம் அவரை ஈரோட்டின் மிகவும் செல்வாக்குமிக்க தொழில்துறை தலைவர்களில் ஒருவராக்கியது."
+          ]
+        },
+        "ch3": {
+          "category": "சமூக சேவை",
+          "title": "சமூகத்திற்கு சேவை செய்தல்",
+          "tagline": "முதியோருக்கு பாதுகாவலர், தேவையுடையோருக்கு ஒரு பலம்",
+          "body": "அறு சேவை சங்கத்தின் நிர்வாக அறங்காவலராக, ஈரோடு அரசு மருத்துவமனையில் உள்ள நோயாளிகளுக்கும் அவர்களது உதவியாளர்களுக்கும் தினமும் இலவச உணவு வழங்கி வருகிறார். ஈரோடு ஆத்மா (மின்மயானம்) அமைப்பிற்கு ₹6 லட்சம் மதிப்பிலான உபகரணங்களை நன்கொடையாக வழங்கியதோடு அதன் அறங்காவலராகவும் பணியாற்றி வருகிறார் — வாழ்க்கையின் இறுதி தருணங்களிலும் கண்ணியத்தை நிலைநாட்டுகிறார்.",
+          "quote": "இளைஞர்களின் அன்பிற்குரியவர், முதியோர்களின் பாதுகாவலர் — எங்கு தேவை அதிகமாக இருக்கிறதோ அங்கு சேவை செய்கிறார்.",
+          "expandTitle": "செயலில் காட்டும் கருணை",
+          "expandContent": [
+            "அறு சேவை சங்கம், இவரது நிர்வாக அறங்காவலர் தலைமையின் கீழ், ஈரோடு அரசு மருத்துவமனையில் சிகிச்சை பெற்று வரும் நோயாளிகளுக்கும், அவர்களது குடும்ப உதவியாளர்களுக்கும் தொடர்ந்து இலவச மதிய உணவு வழங்கி வருகிறது — இது அமைதியான முறையில் செய்யப்படும் அசாதாரணமான ஒரு கருணைச் செயலாகும்.",
+            "ஈரோடு ஆத்மா (மின்மயானம்) அமைப்பிற்கு ₹6 லட்சம் உபகரணங்களை வழங்கிய பங்களிப்பு, அத்துடன் அங்கு அறங்காவலராகவும் பணியாற்றுவது, சமூகத்தில் உள்ள ஏழை எளிய குடும்பங்களுக்கும் கண்ணியமான இறுதிச் சடங்குகளை உறுதி செய்கிறது.",
+            "இந்த சேவைச் செயல்கள், தலைமையை அதிகாரமாகப் பார்க்காமல் பொறுப்பாகப் பார்க்கும் ஒரு மனிதரைப் பிரதிபலிக்கின்றன — தேவை அதிகமாகவும் விளம்பரம் குறைவாகவும் உள்ள இடங்களைத் தேர்ந்தெடுத்து சேவை செய்கிறார்."
+          ]
+        },
+        "ch4": {
+          "category": "அறக்கட்டளை & ஆன்மீகம்",
+          "title": "பக்தி, பாரம்பரியம் & சமூகம்",
+          "tagline": "புனித இடங்களைப் பாதுகாத்தல், பொதுவான இடங்களை உருவாக்குதல்",
+          "body": "ஈரோடு கஸ்தூரி ரங்கநாதர் கோயிலில் இராஜகோபுரம் அமைத்தார் — இது ₹1.25 கோடி மதிப்பிலான பக்திச் செயலாகும். ஆருத்ர கபாலீஸ்வரர் கோயிலைப் புதுப்பித்தார், காமாட்சியம்மன் கோயில் (2008) மற்றும் கருவலூர் மாரியம்மன் கோயில் (2025) ஆகியவற்றை மீட்டெடுத்தார், மேலும் பொதுப் பயன்பாட்டிற்காக சி.கே.கே நூற்றாண்டு நினைவு திருமண மண்டபத்தைக் கட்டினார்.",
+          "quote": "கல் கல்லாக, அவர் வெறும் கோயில்களை மட்டும் கட்டவில்லை — ஒரு சமூகத்தின் ஆன்மாவை உருவாக்கினார்.",
+          "expandTitle": "கல்லில் செதுக்கப்பட்ட ஒரு பாரம்பரியம்",
+          "expandContent": [
+            "ஈரோடு டவுன் கஸ்தூரி ரங்கநாதர் கோயிலில் ₹1,25,00,000 மதிப்பில் இராஜகோபுரம் கட்டப்பட்டு கும்பாபிஷேகம் நடத்தப்பட்டது, இது இவரது பக்தி மற்றும் சமூகப் பங்களிப்பின் மிக முக்கியமான சான்றுகளில் ஒன்றாகும்.",
+            "ஆருத்ர கபாலீஸ்வரர் கோயில், இவரது சொந்த கிராமமான கணக்கம்பாளையத்தில் உள்ள அருள்மிகு காமாட்சியம்மன் கோயில் (2008), மற்றும் அருள்மிகு கருவலூர் மாரியம்மன் கோயில் (2025) ஆகியவற்றிற்கு திருப்பணிகள் செய்து கும்பாபிஷேக விழாக்களை நடத்தினார்.",
+            "கே.கே.பி அறக்கட்டளை மூலம், சுகி சிவம் மற்றும் நாகை முகுந்தன் ஆகியோரால் நிகழ்த்தப்பட்ட வரலாற்றுச் சிறப்புமிக்க மகாபாரத சொற்பொழிவுத் தொடரை ஒருங்கிணைத்தார் — இது ஈரோடு முழுவதிலுமிருந்து பெரும் பொது வரவேற்பைப் பெற்றது. பொதுமக்களின் நலனுக்காக சி.கே.கே நூற்றாண்டு நினைவு திருமண மண்டபத்தையும் கட்டினார்."
+          ]
+        },
+        "ch5": {
+          "category": "அரசியல் & தொழிலாளர் நலம்",
+          "title": "வணிகத்திற்கு அப்பாற்பட்ட தலைமைத்துவம்",
+          "tagline": "செயல்பாட்டின் ஆற்றல்மிக்க மனிதர்",
+          "body": "2011 தமிழ்நாடு சட்டமன்றத் தேர்தலில், வி.சி. சந்திரகுமார் அவர்களுக்கான பிரச்சாரத்திற்குத் தலைமை தாங்கி — தீர்க்கமான வெற்றியைப் பெற்றுத் தந்தார். ஈரோடு இந்து கல்வி நிலையத்தின் ஊழியர்களுக்கு பணிக்கொடை வழங்கியுள்ளார், மேலும் ஈ.வி.கே.எஸ் இளங்கோவன் மற்றும் அவர் சேவை செய்யும் சமூகங்களுக்கு ஒரு உறுதியான கூட்டாளியாக நிற்கிறார்.",
+          "quote": "தோன்றின் புகழோடு தோன்றுக அஃதிலார் தோன்றலின் தோன்றாமை நன்று. — திருவள்ளுவர்",
+          "expandTitle": "முழுமையான ஒரு தலைவர்",
+          "expandContent": [
+            "2011 சட்டமன்றத் தேர்தலில் திரு. வி.சி. சந்திரகுமார் அவர்களுக்காக இவர் மேற்கொண்ட தேர்தல் பிரச்சாரப் பணி — அவரை வெற்றிகரமான சட்டமன்ற உறுப்பினராக்கியது — இவரது செல்வாக்கும் நிறுவனத் திறனும் வர்த்தகத்தைத் தாண்டி தமிழ்நாட்டின் அரசியல் கட்டமைப்பிலும் பரவியிருந்ததை நிரூபித்தது.",
+            "இவரது தொழிலாளர் நல அர்ப்பணிப்பும் சமமான முக்கியத்துவம் வாய்ந்தது: ஈரோடு இந்து கல்வி நிலையத்தின் அர்ப்பணிப்புள்ள ஊழியர்களுக்கு வழங்கப்பட்ட பணிக்கொடை, தான் வழிநடத்தும் நிறுவனங்களை உருவாக்கிய மனிதர்களை ஒருபோதும் மறக்காத ஒரு தலைவரைப் பிரதிபலிக்கிறது.",
+            "\"பல்வேறு துறைகளில் உன்னதப் பணிகளை ஆற்றிய ஒரு பண்பட்ட மனிதர் — இளம் வயதிலேயே செயல்பாட்டின் ஆற்றல்மிக்க மனிதராகவும் முன்மாதிரியாகவும் விளங்குகிறார்.\" இவரது சேவைகள் கல்வி, தொழில்துறை, சமூகம், ஆன்மீகம் மற்றும் நிர்வாகம் எனப் பரந்து விரிந்துள்ளன — ஒவ்வொரு அர்த்தத்திலும் ஒரு முழுமையான தலைவர்."
+          ]
+        }
+      }
+    },
+    "milestonesModule": {
+      "eyebrow": "சாதனைகள் நிறைந்த ஒரு வாழ்க்கை",
+      "titlePre": "வெற்றியின் ",
+      "titleEm": "மைல்கற்கள்",
+      "subtitle": "பல தசாப்த கால அர்ப்பணிப்பு, அங்கீகாரம் மற்றும் பாரம்பரியம் — அத்தியாயம் அத்தியாயமாக",
+      "controls": {
+        "prev": "முந்தைய",
+        "next": "அடுத்த மைல்கல்",
+        "complete": "நிறைவு"
+      },
+      "items": [
+        {
+          "id": 1,
+          "category": "தொழில்துறை அங்கீகாரம்",
+          "tag": "பிஎன்ஐ விருது",
+          "visualTitlePre": "மண்டல ",
+          "visualTitleEm": "விருது",
+          "visualTitlePost": " வெற்றியாளர்",
+          "contentTitle": "பிஎன்ஐ மண்டல விருது — வணிகச் சிறப்பு கௌரவிக்கப்பட்டது",
+          "highlights": [
+            { "val": "2,000+", "lbl": "பரிந்துரைகள்" },
+            { "val": "800+", "lbl": "பார்வையாளர்கள்" },
+            { "val": "₹120 கோடி", "lbl": "வணிக மதிப்பு" }
+          ],
+          "paragraphs": [
+            "ஈரோட்டைச் சேர்ந்த கேகேபி & கோ நிறுவனத்தின் நிர்வாக இயக்குநர் அருண்குமார் பழனிசாமி அவர்களுக்கு, பிசினஸ் நெட்வொர்க் இன்டர்நேஷனல் (BNI) சுற்றுச்சூழல் அமைப்பில் சிறப்பான தொழில்முறை அர்ப்பணிப்பு மற்றும் மாற்றத்தக்க வணிகத் தாக்கத்தைப் பாராட்டி, மதிப்புமிக்க பிஎன்ஐ மண்டல விருது (BNI Regional Award) வழங்கப்பட்டது."
+          ],
+          "points": [
+            "2,000-க்கும் மேற்பட்ட வணிகப் பரிந்துரைகளை (Referrals) உருவாக்கி, அமைப்பின் வளர்ச்சிக்கு நேரடியாக வழிவகுத்தார்.",
+            "800-க்கும் மேற்பட்ட பார்வையாளர்களை வரவேற்று உபசரித்து, ஈரோடு பீக்கன் அமைப்பின் இருப்பையும் எல்லையையும் பலப்படுத்தினார்.",
+            "ஒரே சாப்டரில் (Chapter) ₹120 கோடி மதிப்பிலான பிரம்மாண்டமான வணிக அளவை எட்டி அசாதாரண சாதனை படைத்துள்ளார்.",
+            "கூட்டுத் கூட்டுத் தலைமையின் மூலம் ஜூலை 25 அன்று ஈரோடு பீக்கன் சாப்டரின் மண்டல விருதை உறுதி செய்தார்."
+          ],
+          "presenterLine": "மகேஷ் பி.வி. கிரி மற்றும் ஆயுஷ் பன்சால் இணைந்து இந்த விருதை வழங்கினர், மேலும் அருண்குமாரின் இந்த மைல்கற்கள் அனைத்து பிஎன்ஐ உறுப்பினர்களுக்கும் உத்வேகம் அளிப்பதாகக் குறிப்பிட்டனர்."
+        },
+        {
+          "id": 2,
+          "category": "பாரம்பரியம் & நிறுவனம்",
+          "tag": "பொன் விழா",
+          "visualTitlePre": "50 ஆண்டுகால ",
+          "visualTitleEm": "பாரம்பரியம்",
+          "visualTitlePost": "",
+          "contentTitle": "பொன் விழா — அரை நூற்றாண்டு கால வணிகச் சிறப்பு",
+          "highlights": [
+            { "val": "1974", "lbl": "தொடங்கப்பட்ட ஆண்டு" },
+            { "val": "50வது", "lbl": "ஆண்டு விழா" },
+            { "val": "3 தலைமுறை", "lbl": "தலைமை" }
+          ],
+          "paragraphs": [
+            "ஈரோடு தெற்கு அக்ரஹாரம் வீதியில் அனு மந்தராயன் கோவில் அருகில் அமைந்துள்ள கேகேபி பழனிசாமி & கோ நிறுவனத்தின் பிரம்மாண்டமான பொன் விழா, ஈரோடு இந்து கல்வி நிறுவனத்தில் மிகச் சிறப்புடன் கொண்டாடப்பட்டது. இது ஜவுளி வர்த்தகத்தில் ஐந்து தசாப்த கால தொடர் சாதனையை குறிக்கிறது."
+          ],
+          "points": [
+            "சூர்யா பொறியியல் கல்லூரிச் செயலாளர் கலைச்செல்வன் பொன் விழா நினைவு மலரை வெளியிட, சண்முகா சால்ட் நிறுவனத் தலைவர் இராஜமாணிக்கம் அதனைப் பெற்றுக் கொண்டார்.",
+            "தொலைநோக்கு பார்வை கொண்ட கே.கே.பி. பழனிசாமி அவர்களால் நிறுவப்பட்டு, அவரது மகன் கே.கே.பி.பி. அருண்குமார் அவர்களால் நிர்வாக இயக்குநராக சிறப்பாக வழிநடத்தப்படுகிறது.",
+            "சூர்யா பொறியியல் கல்லூரியின் கண்கவர் இசை நிகழ்ச்சியுடன் விழா நடைபெற்றது. இதில் பெருந்திரளான பொதுமக்களும் தொழில்துறை பிரமுகர்களும் கலந்து கொண்டனர்.",
+            "முதல்வர் மணிமோகன், துணை முதல்வர் காந்தி மற்றும் மக்கள் தொடர்பு அலுவலர் வேலுமணி ஆகியோரின் சிறப்பான ஏற்பாடுகள் விழாவைச் செப்பனிட்டன."
+          ]
+        },
+        {
+          "id": 3,
+          "category": "அரசு கௌரவம்",
+          "tag": "மாநில அங்கீகாரம்",
+          "visualTitlePre": "ஐஏஎஸ் அதிகாரிகள் ",
+          "visualTitleEm": "கௌரவித்த",
+          "visualTitlePost": " அங்கீகாரம்",
+          "contentTitle": "தமிழ்நாட்டின் மூத்த ஐஏஎஸ் அதிகாரிகளால் கௌரவிப்பு",
+          "badgeText": "அதிகாரப்பூர்வ மாநில அரசு அங்கீகாரம்",
+          "highlights": [
+            { "val": "அரசு", "lbl": "தமிழக அரசு" },
+            { "val": "TNIAMP", "lbl": "திட்டம்" },
+            { "val": "மாவட்டம்", "lbl": "ஆட்சியர்" }
+          ],
+          "paragraphs": [
+            "அரசாங்கத்தின் சிறப்பான அங்கீகாரமாக, அருண்குமார் பழனிசாமி அவர்கள் தமிழ்நாட்டின் மூத்த ஐஏஎஸ் அதிகாரிகளால் அதிகாரப்பூர்வமாக கௌரவிக்கப்பட்டார். இது வர்த்தகத்தைத் தாண்டி குடிமை மற்றும் வளர்ச்சி சார்ந்த தளங்களில் அவரது பரந்த பங்களிப்பிற்கு சான்றாகும்."
+          ],
+          "points": [
+            "தமிழ்நாடு நீர்ப்பாசன விவசாய நவீனமயமாக்கல் திட்டத்தின் (TNIAMP) அரசு சிறப்புச் செயலாளர் மதிப்பிற்குரிய டாக்டர் எஸ். பிரபாகர், ஐ.ஏ.எஸ். அவர்களால் சமூக தாக்கத்திற்காக கௌரவிக்கப்பட்டார்.",
+            "ஈரோடு மாவட்ட ஆட்சியர் மதிப்பிற்குரிய டாக்டர் எஸ். கந்தசாமி, ஐ.ஏ.எஸ். அவர்களாலும் இணைந்து கௌரவிக்கப்பட்டார் — இது மாவட்ட அளவிலான மதிப்பிற்கு சான்றாகும்.",
+            "இந்த கௌரவம், ஈரோடு பிராந்தியத்தின் பொருளாதாரம் மற்றும் விவசாய நிலப்பரப்பை வடிவமைக்கும் ஒரு சிறந்த வணிகத் தலைவராக அவரது நற்பெயரை அடிக்கோடிட்டுக் காட்டுகிறது."
+          ]
+        },
+        {
+          "id": 4,
+          "category": "தொழில்முனைவு",
+          "tag": "இயூமா பாரம்பரியம்",
+          "visualTitlePre": "90% ",
+          "visualTitleEm": "ஈரோட்டின்",
+          "visualTitlePost": " தொழில்முனைவோர்",
+          "contentTitle": "தொழில்முனைவோரை உருவாக்குதல் — இயூமா பாரம்பரியம்",
+          "highlights": [
+            { "val": "90%", "lbl": "சந்தை பங்கு" },
+            { "val": "100+", "lbl": "தொழில்முனைவோர்" },
+            { "val": "EUMA", "lbl": "அமைப்பு" }
+          ],
+          "paragraphs": [
+            "இயூமா (EUMA - ஈரோடு சீருடை உற்பத்தியாளர்கள் சங்கம்) தளத்தின் மூலம், கேகேபி & கோ வெறும் வணிகத்தை மட்டும் நடத்தவில்லை — ஈரோடு ஜவுளிச் சூழலில் ஒட்டுமொத்த தலைமுறை தொழில்முனைவோரை உருவாக்குவதற்கான ஒரு தளமாக மாறியுள்ளது."
+          ],
+          "points": [
+            "இயூமா அமைப்பு ஜவுளித் தொழில்நுட்பத் திறன்களை மட்டுமின்றி, கேகேபி & கோ-வில் இணைந்த ஒவ்வொரு ஊழியருக்கும் வணிக நுணுக்கங்கள், வழிகாட்டுதல் மற்றும் மூலதன திட்டமிடல் ஆலோசனைகளையும் தீவிரமாக வழங்கியுள்ளது.",
+            "இந்த வழிகாட்டுதல் மாதிரியின் மூலம் எண்ணற்ற சுயாதீன வணிக முயற்சிகள் உருவாகி, ஒரு சுயசார்பு தொழில்முனைவோர் சங்கிலியை உருவாக்கியுள்ளன.",
+            "தற்போது ஈரோடு ஜவுளிச் சந்தையில் இயங்கி வரும் தொழில்முனைவோர் மற்றும் தொழிலாளர்களில் வியப்பூட்டும் வகையில் 90% பேர் கேகேபி & கோ-வின் பயிற்சி மற்றும் வேலைவாய்ப்பிலிருந்து தங்களின் தொழில் வாழ்க்கையைத் தொடங்கியவர்களாவர்.",
+            "சில்லறை வணிகத் துறையை மேம்படுத்துவதற்கும் உயர்த்துவதற்கும், அதன் அணுகல் மற்றும் எல்லையை விரிவுபடுத்துவதற்கும் பி2சி (B2C) முன்முயற்சி மேலும் நிறுவப்பட்டது."
+          ]
+        },
+        {
+          "id": 5,
+          "category": "இளைஞர் நலம் & வர்த்தகம்",
+          "tag": "சங்கங்கள்",
+          "visualTitlePre": "இளம் வணிக ",
+          "visualTitleEm": "வர்த்தக",
+          "visualTitlePost": " முன்னோடி",
+          "contentTitle": "வர்த்தகம் & ஜவுளித்துறையில் இளைஞர்களை ஊக்குவித்தல்",
+          "highlights": [
+            { "val": "YMWA", "lbl": "சங்கம்" },
+            { "val": "AIMPA", "lbl": "இளைஞர் அணி" },
+            { "val": "85", "lbl": "பிஎன்ஐ உறுப்பினர்கள்" }
+          ],
+          "paragraphs": [
+            "நிறுவனத்தைத் தாண்டி, அருண்குமார் பழனிசாமி அவர்கள் எதிர்காலத்திற்காக ஆழமாக முதலீடு செய்துள்ளார் — வளர்ந்து வரும் வணிகர்களை நல்வாய்ப்புகளுடன் இணைக்கும் இளைஞர் மேம்பாடு, வர்த்தக சங்கங்கள் மற்றும் தேசிய நெட்வொர்க்குகளில் தனது ஆற்றலைச் செலுத்துகிறார்."
+          ],
+          "points": [
+            "தனது தந்தையால் தொடங்கப்பட்ட இளம் வணிகர் நலம் நாடும் சங்கத்தின் (Young Merchants Welfare Association) அறங்காவலராகப் பொறுப்பேற்று, ஜவுளித்துறையில் இளைஞர்களை ஒருங்கிணைக்கும் பணியை மேற்கொள்கிறார்.",
+            "தனது தந்தையின் தொடக்கத் தொலைநோக்குப் பார்வையை உயிர்ப்புடன் வைத்து, அடுத்த தலைமுறை ஜவுளி வியாபாரிகளுக்கு தீவிரமாக வழிகாட்டி, சங்கத்தைத் தொடர் வளர்ச்சியுடன் வழிநடத்துகிறார்.",
+            "AIMPA-வின் இளைஞர் அணியின் (Youth Way) தலைவராகப் பொறுப்பு வகித்து — தேசிய அளவில் இளைஞர்களின் குரலை முன்வைக்கிறார்.",
+            "85 உறுப்பினர்களைக் கொண்ட பிஎன்ஐ-யின் ஈரோடு பீக்கன் சாப்டரில் செயல்படுகிறார் — அங்கு அவரது தனிப்பட்ட பங்களிப்புகள் ₹120 கோடி வர்த்தகத்திற்கு வழிவகுத்தன."
+          ]
+        },
+        {
+          "id": 6,
+          "category": "சாதனைப் பதிவு",
+          "tag": "உலக சாதனைகள்",
+          "visualTitlePre": "உலக ",
+          "visualTitleEm": "சாதனை",
+          "visualTitlePost": " படைப்பாளர்",
+          "contentTitle": "மூன்று உலக சாதனைகள் — 2013ல் 36 பிரிவுகள்",
+          "highlights": [
+            { "val": "36", "lbl": "பிரிவுகள்" },
+            { "val": "3", "lbl": "உலக சாதனைகள்" },
+            { "val": "2013", "lbl": "ஆண்டு" }
+          ],
+          "paragraphs": [
+            "2013 ஆம் ஆண்டில், அருண்குமார் பழனிசாமி குடிமைத் தலைமையில் ஒரு குறிப்பிடத்தக்க சாதனையை நிகழ்த்தினார் — ஈரோடு இந்து கல்வி நிறுவனம் மற்றும் பெருந்துறை சாலையில் உள்ள இந்து சர்வதேசப் பள்ளியில் 36 வெவ்வேறு பிரிவுகளில் உலக சாதனை போட்டிகளை ஒருங்கிணைத்து, பள்ளி மாணவர்கள் உலக அரங்கில் வரலாறு படைக்க வழிவகை செய்தார்."
+          ],
+          "points": [
+            "36 போட்டிப் பிரிவுகளில் பங்கேற்பை ஒருங்கிணைத்து, மாணவர்கள், கல்வியாளர்கள் மற்றும் சமூக உறுப்பினர்களை ஒரே மைல்கல் நிகழ்விற்காகத் திரட்டினார்.",
+            "மாணவர்கள் இந்தியாவின் மிக உயர்ந்த அங்கீகாரங்களில் ஒன்றான லிம்கா புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ் (Limca Book of World Records) சாதனையைப் பெற்று அசத்தினர்.",
+            "ஆசியன் புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ் (Asian Book of World Records) சாதனையும் உறுதி செய்யப்பட்டு, மாணவர்களையும் ஈரோட்டையும் ஆசிய வரைபடத்தில் இடம்பிடிக்கச் செய்தது.",
+            "தமிழ் கலாச்சார பெருமிதத்தை வெளிப்படுத்தும் தமிழன் புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ் (Tamilan Book of World Records) அங்கீகாரத்தையும் பெற்று நிறைவுற்றது."
+          ],
+          "presenterLine": "நடைபெற்ற இடம்: ஈரோடு இந்து கல்வி நிறுவனம் & இந்து சர்வதேசப் பள்ளி, பெருந்துறை சாலை — 2013"
+        }
+      ]
+    },
+    "politicalHero": {
+      "eyebrow": "தலைமைத்துவத்தின் பின்னாலுள்ள நோக்கம்",
+      "subTitle": "தூரநோக்குப்பார்வை, சேவை மற்றும் மக்கள் மீதான உறுதியான அர்ப்பணிப்பு ஆகியவற்றால் வடிவமைக்கப்பட்ட ஒரு கதை — நம்பிக்கையை உருவாக்குதல், சமூகங்களை மேம்படுத்துதல் மற்றும் மாற்றத்தை தூண்டுதல்.",
+      "title": {
+        "row1": {
+          "word1": "நோக்கத்தோடு",
+          "word2": "முன்னின்று",
+          "word3": "வழிநடத்துங்கள்."
+        },
+        "row2": {
+          "word1": "அன்போடு",
+          "word2": "மக்களுக்கு",
+          "word3": "சேவையாற்றுங்கள்."
+        }
+      },
+      "metrics": {
+        "experience": "பல தசாப்த கால சிறந்த சேவை",
+        "accolades": "தொழில்துறை விருதுகள்",
+        "transformed": "மறுமலர்ச்சி பெற்ற வாழ்வாதாரங்கள்"
+      }
+    },
+    "educationalLegacy": {
+      "eyebrow": "அவரது மிகச்சிறந்த பங்களிப்பு",
+      "titleNormal": "கல்விப் ",
+      "titleEmphasis": "பாரம்பரியம்",
+      "subtitle": "அறிவின் மூலம் வாழ்க்கையை மாற்றுவதில் பல தசாப்த கால அசைக்க முடியாத அர்ப்பணிப்பு",
+      "chapters": {
+        "ch1": {
+          "label": "அத்தியாயம் 01",
+          "title": "இந்து கல்வி நிலையம்",
+          "sub": "ஒரு பாரம்பரியத்தின் வேர்கள்",
+          "quote": "கல்வி என்பது ஒரு பாத்திரத்தை நிரப்புவது அல்ல, அது ஒரு நெருப்பை மூட்டுவது.",
+          "quoteAuthor": "டபிள்யூ.பி. யீட்ஸ்",
+          "body": "கல்வி மனித வாழ்க்கையை மாற்றியமைக்கும் என்ற அசைக்க முடியாத நம்பிக்கையுடன் தொடங்கப்பட்ட ஈரோடு இந்து கல்வி நிலையம் அறக்கட்டளை, தமிழ்நாட்டின் மிகச்சிறந்த கல்வி நிறுவனங்களில் ஒன்றாகத் திகழ்கிறது. பாலுசாமி குடும்பத்தின் தொலைநோக்குத் தலைமையின் கீழ், இந்த அறக்கட்டளை ஒரு தனிப் பள்ளியிலிருந்து ஆயிரக்கணக்கான மாணவர்களுக்குச் சேவை செய்யும் நிறுவனங்களின் கூட்டமைப்பாக வளர்ந்துள்ளது.",
+          "items": [
+            {
+              "name": "இந்து கல்வி நிலையம் மெட்ரிக் மேல்நிலைப் பள்ளி",
+              "detail": "மாமரத்துப்பாளையம், ஈரோடு – 04 · முதன்மை நிறுவனம்"
+            },
+            {
+              "name": "இந்து குளோபல் சிபிஎஸ்இ பள்ளி",
+              "detail": "தொடக்கம் 2022 · சர்வதேச தரத்திலான சிபிஎஸ்இ பாடத்திட்டம்"
+            },
+            {
+              "name": "மழலையர் & தொடக்கப் பள்ளி",
+              "detail": "இடையன்காட்டு வலசு, ஈரோடு"
+            },
+            {
+              "name": "மழலையர் & தொடக்கப் பள்ளி",
+              "detail": "சூரம்பட்டி – 2, ஈரோடு"
+            },
+            {
+              "name": "மழலையர் & தொடக்கப் பள்ளி",
+              "detail": "பெரியார் நகர், ஈரோடு"
+            }
+          ]
+        },
+        "ch2": {
+          "label": "அத்தியாயம் 02",
+          "title": "கல்வி நிறுவனங்கள்",
+          "sub": "முதலியார் கல்வி அறக்கட்டளை",
+          "quote": "கல்வி ஒரு மனிதனை எந்த திசையில் தொடங்குகிறதோ, அதுவே அவனது எதிர்காலத்தை தீர்மானிக்கும்.",
+          "quoteAuthor": "பிளாட்டோ",
+          "body": "முதலியார் கல்வி அறக்கட்டளையின் இணைச் செயலாளராக, அருண்குமார் பாலுசாமி இப்பகுதி முழுவதும் ஆயிரக்கணக்கான மாணவர்களின் வாழ்க்கையை வடிவமைத்த கல்லூரிகள் மற்றும் பாலிடெக்னிக்குகளின் கூட்டமைப்பை மேற்பார்வையிடுகிறார். இந்த அறக்கட்டளையின் நிறுவனங்கள் கல்விச் சிறப்பிற்கும் தொழில்முறை பயிற்சிக்கும் கலங்கரை விளக்கங்களாக விளங்குகின்றன.",
+          "items": [
+            {
+              "name": "ஈரோடு கலை & அறிவியல் கல்லூரி",
+              "detail": "ரங்கம்பாளையம், ஈரோடு – அரசு உதவி பெறும் நிறுவனம்"
+            },
+            {
+              "name": "டாக்டர் RANM கலை & அறிவியல் கல்லூரி",
+              "detail": "ரங்கம்பாளையம், ஈரோடு – 09"
+            },
+            {
+              "name": "இஐடி பாலிடெக்னிக் கல்லூரி",
+              "detail": "கவுந்தபாடி – தொழில்நுட்பம் மற்றும் பொறியியல் துறைகள்"
+            },
+            {
+              "name": "காமாட்சியம்மாள் ஐடிஐ",
+              "detail": "கவுந்தபாடி – தொழில்துறை பயிற்சி நிறுவனம்"
+            }
+          ]
+        },
+        "ch3": {
+          "label": "அத்தியாயம் 03",
+          "title": "எதிர்காலத்தை வடிவமைத்தல்",
+          "sub": "வாழ்நாள் முழுவதும் கொடை",
+          "quote": "நீங்கள் செய்யக்கூடிய மிகச்சிறந்த முதலீடு மற்றொருவரின் கல்வியில் முதலீடு செய்வதாகும்.",
+          "quoteAuthor": "வாரன் பபெட்",
+          "body": "நிறுவனங்களை உருவாக்குவதைத் தாண்டி, நேரடி நிதி உதவி மூலம் மாற்றியமைக்கப்பட்ட மக்களின் வாழ்க்கையில்தான் அருண்குமார் பாலுசாமியின் மிகப்பெரிய பாரம்பரியம் உள்ளது. அவரது தொண்டு நடவடிக்கைகள் வறுமையின் தடைகளை உடைத்து, ஓய்வூதியத்தில் கண்ணியத்தை உறுதி செய்து, எளிய மாணவர்களுக்கான கதவுகளைத் திறந்துவிட்டுள்ளன.",
+          "items": [
+            {
+              "name": "₹23 கோடி கட்டணச் சலுகைகள்",
+              "detail": "இந்து கல்வி நிலையம் மெட்ரிக் பள்ளி மாணவர்களுக்கு வழங்கப்பட்ட கல்விச் சலுகைகள்"
+            },
+            {
+              "name": "₹3 கோடி ஓய்வூதியப் பயன்கள்",
+              "detail": "அர்ப்பணிப்புடன் பணியாற்றிய ஆசிரியர்களுக்கு வழங்கப்பட்ட பணிக்கொடை மற்றும் ஓய்வூதியப் பயன்கள்"
+            },
+            {
+              "name": "பெற்றோரை இழந்த குழந்தைகளுக்கு முழு கட்டண விலக்கு",
+              "detail": "தாய், தந்தை இருவரையும் இழந்த குழந்தைகளுக்கு முழுமையான கல்வி கட்டண விலக்கு சலுகைகள்"
+            },
+            {
+              "name": "சி.கே.கே. அறக்கட்டளை உதவித்தொகை",
+              "detail": "ஆண்டு உதவித்தொகை மற்றும் இலக்கிய மற்றும் கல்வி நிகழ்வுகளுக்காக ₹6 லட்சம் செலவிடப்படுகிறது"
+            }
+          ]
+        },
+        "ch4": {
+          "label": "அத்தியாயம் 04",
+          "title": "கல்வித் தொலைநோக்கு",
+          "sub": "நாளைய தலைவர்களை உருவாக்குதல்",
+          "quote": "ஒரு பெண்ணுக்கு கல்வியளித்தால் ஒரு தலைமுறையையே உருவாக்குவீர்கள்; ஒரு ஆணுக்கு கல்வியளித்தால் நாட்டை உருவாக்குவீர்கள்.",
+          "quoteAuthor": "தமிழ் பழமொழி",
+          "body": "அருண்குமார் பாலுசாமியின் கல்வித் தத்துவம் வெறும் பாடப்புத்தக கல்வியைத் தாண்டியது. முன்னாள் மாணவர் சங்கம் மூலம், அவர் பழைய மாணவர்களை மீண்டும் இணைத்து வாழ்நாள் பிணைப்புகளை உருவாக்குகிறார். தனது பள்ளிகளில் 36 பிரிவுகளில் உலக சாதனை போட்டிகள் நடத்துவதன் மூலம், இளம் மனங்களில் தன்னம்பிக்கையையும் சாதனை உணர்வையும் விதைத்தார்.",
+          "items": [
+            {
+              "name": "உலக சாதனைகள் (2013)",
+              "detail": "36 பிரிவுகள் · லிம்கா, ஏசியன் மற்றும் தமிழன் உலக சாதனை புத்தகங்கள்"
+            },
+            {
+              "name": "இந்து குளோபல் சிபிஎஸ்இ பள்ளி",
+              "detail": "தொடக்கம் 2022 — சர்வதேச தரத்திலான கல்வியை வழங்குதல்"
+            },
+            {
+              "name": "முன்னாள் மாணவர் சங்கம்",
+              "detail": "பட்டதாரிகளை மீண்டும் இணைத்து, வாழ்நாள் சமூக பிணைப்புகளை வளர்த்தல்"
+            },
+            {
+              "name": "சி.கே.கே. இலக்கிய விழா",
+              "detail": "புதிய எழுத்தாளர்களுக்கான வருடாந்திர விருதுகள், விவாதங்கள் மற்றும் கல்விசார் சொற்பொழிவுகள்"
+            },
+            {
+              "name": "உலகளாவிய தமிழ் பங்களிப்பு",
+              "detail": "கனடா தமிழ் சங்கத்திற்கு ₹7 லட்சம் நிதியுதவி"
+            }
+          ]
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "அவரது பயணம்",
+      "titleLine1": "மரபின் பின்னால்",
+      "titleLine2": "உள்ள மனிதர்",
+      "desc1": "திரு. அருண்குமார் பாலுசாமி ஒரு தொலைநோக்கு தொழிலதிபர் மற்றும் அர்ப்பணிப்புள்ள அரசியல் தலைவர், பாரம்பரிய வணிக சிறப்பையும் நவீன தலைமை மதிப்புகளையும் இணைப்பதில் அறியப்படுகிறார்.",
+      "desc2": "KKB லுங்கி பிராண்டின் நிர்வாக இயக்குனராக, அவர் ஜவுளி தொழிலில் வலுவான நற்பெயரை கட்டியெழுப்பியுள்ளார், அதே நேரத்தில் சமூக வளர்ச்சி மற்றும் பொது சேவைக்கும் தீவிரமாக பங்களித்து வருகிறார்.",
+      "stats": {
+        "experience": { "value": "10+", "label": "ஆண்டு அனுபவம்" },
+        "customers": { "value": "50K+", "label": "வாடிக்கையாளர்கள்" },
+        "dealers": { "value": "100+", "label": "விற்பனையாளர்கள்" }
+      },
+      "title": "அருண்குமார் பாலுசாமி பற்றி",
+      "subtitle": "நோக்கம், மன உறுதி மற்றும் பெருமையுடன் நெய்யப்பட்ட வாழ்க்கை.",
+      "sections": {
+        "journey": {
+          "title": "பயணம்",
+          "body": "ஈரோட்டின் எளிய தொடக்கத்திலிருந்து ஒரு வளமான ஜவுளி சாம்ராஜ்யத்தின் தலைவர் வரை, அருண்குமார் பாலுசாமியின் பயணம் உறுதி மற்றும் தொலைநோக்கின் சான்று."
+        },
+        "careerGrowth": {
+          "title": "தொழில் வளர்ச்சி",
+          "body": "ஜவுளி தொழிலில் படிப்படியாக உயர்ந்து, கே.கே. பாலுசாமி & கோ.வை பன்முக நிறுவனமாக மாற்றினார்."
+        },
+        "leadership": {
+          "title": "தலைமை",
+          "body": "அவரது தலைமைத்துவ தத்துவம் பாரம்பரிய மதிப்புகளையும் நவீன வணிக நுண்ணறிவையும் இணைக்கிறது."
+        },
+        "achievements": {
+          "title": "சாதனைகள்",
+          "body": "தொழில், கல்வி மற்றும் சமூக நலனுக்கு பங்களிப்பதற்காக பல மாநில மற்றும் தேசிய அங்கீகாரங்கள் பெற்றவர்."
+        }
+      }
+    },
+    "business": {
+      "title": "வணிகம்",
+      "subtitle": "நேர்மையில் வேரூன்றிய ஒரு சாம்ராஜ்யத்தை கட்டமைத்தல்.",
+      "sections": {
+        "brandStory": {
+          "title": "பிராண்ட் கதை",
+          "body": "கே.கே. பாலுசாமி & கோ. நான்கு தசாப்தங்களுக்கும் மேலாக இந்திய ஜவுளி சந்தையில் தரம் மற்றும் நம்பகத்தன்மையின் சின்னமாக நிற்கிறது."
+        },
+        "portfolio": {
+          "title": "வணிக சேகரம்",
+          "body": "நூல் ஆலைகள், நெசவு அலகுகள் மற்றும் சில்லறை விற்பனை கடைகள் என தமிழ்நாடு முழுவதும் KKB குழுமம் குறிப்பிடத்தக்க இடத்தை பெற்றுள்ளது."
+        },
+        "corePillars": {
+          "title": "மையக் கொள்கைகள்",
+          "body": "தரம், நேர்மை, புதுமை மற்றும் சமூகம் — KKB மரபு நிற்கும் நான்கு தூண்கள்."
+        },
+        "products": {
+          "title": "தயாரிப்புகள் & தொழில்கள்",
+          "body": "மூல பருத்தியிலிருந்து பிரீமியம் முடிக்கப்பட்ட துணிகள் வரை, குழுமம் முழு ஜவுளி மதிப்பு சங்கிலியை உள்ளடக்கியது."
+        },
+        "impact": {
+          "title": "தாக்கம் & வளர்ச்சி",
+          "body": "ஆயிரக்கணக்கான வாழ்வாதாரங்கள் நிலைநிறுத்தப்பட்டு, புதிய சந்தைகள் ஆய்வு செய்யப்பட்டு, தொடர்ச்சியான ஆண்டு வளர்ச்சி அடையப்பட்டது."
+        },
+        "milestones": {
+          "title": "மைல்கல்கள் & மரபு",
+          "body": "ஐந்து தசாப்தகால மைல்கல்கள் — ஒவ்வொரு அத்தியாயமும் மீள்திறன், விரிவாக்கம் மற்றும் சமூக அர்ப்பணிப்பை பிரதிபலிக்கிறது."
+        }
+      }
+    },
+    "political": {
+      "title": "பொது தலைமை",
+      "subtitle": "நேர்மையுடனும் அனுதாபத்துடனும் மக்களுக்கு சேவை செய்தல்.",
+      "sections": {
+        "vision": {
+          "title": "தொலைநோக்கு",
+          "body": "சமத்துவம் மற்றும் முன்னேற்றத்தின் மதிப்புகளால் வழிநடத்தப்படும் வளமான, கல்வியறிவு பெற்ற மற்றும் ஒன்றுபட்ட தமிழ் சமூகம்."
+        },
+        "educationalImpact": {
+          "title": "கல்வி தாக்கம்",
+          "body": "ஈரோடு மாவட்டம் முழுவதும் பள்ளிகள், கல்லூரிகள் மற்றும் திறன் மேம்பாட்டு மையங்களை நிறுவி ஆதரவளித்தார்."
+        },
+        "philanthropy": {
+          "title": "தொண்டு நோக்கு",
+          "body": "தொண்டு அறக்கட்டளைகள், இலவச மருத்துவ முகாம்கள், வீட்டுவசதி முயற்சிகள் மற்றும் ஏழை மாணவர்களுக்கு உதவித்தொகை."
+        },
+        "civicService": {
+          "title": "குடிமை சேவை",
+          "body": "உள்ளூர் ஆட்சி, உள்கட்டமைப்பு வளர்ச்சி மற்றும் பொது நல திட்டங்களில் தீவிர பங்கேற்பு."
+        },
+        "tamilDevelopment": {
+          "title": "தமிழ் வளர்ச்சி",
+          "body": "மாநில மற்றும் தேசிய தளங்களில் தமிழ் மொழி, கலைகள் மற்றும் கலாசார அடையாளத்தை முன்னிலைப்படுத்துதல்."
+        },
+        "heritagePreservation": {
+          "title": "பாரம்பரிய பாதுகாப்பு",
+          "body": "கோயில்களை மீட்டெடுத்தல், நாட்டுப்புற கலைகளை பாதுகாத்தல் மற்றும் கொங்கு நாட்டின் கலாசார செல்வத்தை ஆவணப்படுத்துதல்."
+        },
+        "awards": {
+          "title": "விருதுகள் & அங்கீகாரம்",
+          "body": "வாழ்நாள் பங்களிப்புகளுக்காக மாநில அமைப்புகள், கலாசார நிறுவனங்கள் மற்றும் தொழில் சங்கங்களால் கௌரவிக்கப்பட்டவர்."
+        }
+      }
+    },
+    "gallery": {
+      "title": "படத்தொகுப்பு",
+      "subtitle": "ஒரு மரபை வரையறுக்கும் தருணங்கள்."
+    },
+    "news": {
+      "title": "செய்திகள் & ஊடகம்",
+      "subtitle": "KKB குழுமத்தின் சமீபத்திய செய்திகளுடன் புதுப்பித்துக் கொள்ளுங்கள்."
+    },
+    "contact": {
+      "title": "தொடர்பு",
+      "subtitle": "KKB குழுமத்துடன் தொடர்பு கொள்ளுங்கள்.",
+      "name": "உங்கள் பெயர்",
+      "email": "மின்னஞ்சல் முகவரி",
+      "message": "உங்கள் செய்தி",
+      "send": "செய்தி அனுப்பு",
+      "address": "கே.கே. பாலுசாமி & கோ., ஈரோடு, தமிழ்நாடு, இந்தியா",
+      "phone": "+91 00000 00000",
+      "emailAddress": "info@kkbgroup.com"
+    },
+  "footer": {
+    "quote": "பெருமை என்பது கல்லால் ஆன நினைவுச் சின்னங்களில் நிலைத்திருப்பதில்லை, ஒரு சிறிய சேவையால் உருமாறிய மனிதர்களின் வாழ்க்கையில் மட்டுமே வாழ்கிறது.",
+    "quoteAuthor": "அருண் குமார் பாலுசாமி",
+    "brandMain": "பாரம்பரியம் & மரபு",
+    "tagline": "சமூகம், வணிகம் மற்றும் உன்னதத்தை நோக்கிய காலமற்ற தேடலுக்காக அர்ப்பணிக்கப்பட்ட ஒரு வாழ்க்கை.",
+    "headings": {
+      "navigate": "வழிசெலுத்தல்",
+      "ventures": "நிறுவனங்கள்"
+    },
+    "navigation": {
+      "home": "முகப்பு",
+      "about": "பற்றி",
+      "business": "வணிகம்",
+      "political": "அரசியல்",
+      "gallery": "புகைப்படங்கள்",
+      "news": "செய்திகள்",
+      "contact": "தொடர்பு"
+    },
+    "ventures": {
+      "kkb": "பாரம்பரியத்துடன் நெய்யப்பட்டு, பெருமையுடன் அணியப்படுகிறது",
+      "hinduSchool": "மனங்களை வளர்ப்பது, எதிர்காலத்தை வடிவமைப்பது"
+    },
+    "stats": {
+      "leadership": "தலைமைத்துவ ஆண்டுகள்",
+      "lives": "மாற்றமடைந்த வாழ்வாதாரங்கள்",
+      "initiatives": "சமூக முயற்சிகள்",
+      "institutions": "உருவாக்கப்பட்ட நிறுவனங்கள்"
+    },
+    "closing": {
+      "line1": "பாரம்பரியம் என்பது நாம் விட்டுச் செல்வது அல்ல —",
+      "line2": "நாம் வாழ்ந்ததால் தொடர்ந்து நீடிப்பது மட்டுமே."
+    },
+    "copyright": "© 2026 அருண் குமார் பாலுசாமி. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+    "privacyPolicy": "தனியுரிமைக் கொள்கை",
+    "termsOfUse": "பயன்பாட்டு விதிமுறைகள்",
+    "credit": "வடிவமைத்தவர்கள்"
+  }
+  }
+}

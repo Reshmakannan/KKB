@@ -248,27 +248,281 @@
 }
 .Gallery-hero.in-view .gh-wave { opacity: 1; }
 
-/* ── Responsive ─────────────────────────────────────────── */
-@media (max-width: 768px) {
-  .Gallery-hero { min-height: 65vh; }
+/* ══════════════════════════════════════════════════════════
+   1024px Responsive
+   ══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
 
-  .gh-content { padding: 4rem 1.5rem 8rem; gap: 1.3rem; }
+  .Gallery-hero {
+    min-height: 90vh;
+  }
 
-  .gh-stats { max-width: 100%; }
+  .gh-content {
+    max-width: 720px;
+    padding: 7rem 2rem 8rem;
+    gap: 1.4rem;
+  }
 
-  .gh-stat__label { font-size: 0.55rem; letter-spacing: 0.12em; }
+  .gh-ornament {
+    width: 80px;
+    height: 80px;
+  }
 
-  .gh-ornament { width: 70px; height: 70px; }
+  .gh-ornament--tl {
+    top: 1rem;
+    left: 1rem;
+  }
 
-  .gh-wave { height: 75px; }
+  .gh-ornament--tr {
+    top: 1rem;
+    right: 1rem;
+  }
+
+  .gh-eyebrow {
+    gap: 0.8rem;
+  }
+
+  .gh-eyebrow__line {
+    max-width: 48px;
+  }
+
+  .gh-eyebrow__text {
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+  }
+
+  .gh-title {
+    gap: 0.05em;
+  }
+
+  .gh-word {
+    font-size: clamp(2.5rem, 6vw, 4.8rem);
+  }
+
+  .gh-subtitle {
+    max-width: 500px;
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+
+  .gh-stats {
+    max-width: 520px;
+    padding-top: 0.8rem;
+  }
+
+  .gh-stat__num {
+    font-size: 1.7rem;
+  }
+
+  .gh-stat__label {
+    font-size: 0.56rem;
+    letter-spacing: 0.15em;
+  }
+
+  .gh-stat-divider {
+    height: 32px;
+  }
+
+  .gh-wave {
+    height: 90px;
+  }
 }
 
-@media (max-width: 480px) {
-  .Gallery-hero { min-height: 60vh; }
+/* ══════════════════════════════════════════════════════════
+   768px Responsive
+   ══════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
 
-  .gh-stats { gap: 0; }
+  .Gallery-hero {
+    min-height: auto;
+  }
 
-  .gh-stat-divider { height: 28px; }
+  .gh-content {
+    max-width: 100%;
+    padding: 6.5rem 1.5rem 7rem;
+    gap: 1.25rem;
+  }
 
-  .gh-wave { height: 60px; }
+  /* Corner ornaments */
+  .gh-ornament {
+    width: 60px;
+    height: 60px;
+  }
+
+  .gh-ornament--tl {
+    top: 0.8rem;
+    left: 0.8rem;
+  }
+
+  .gh-ornament--tr {
+    top: 0.8rem;
+    right: 0.8rem;
+  }
+
+  /* Eyebrow */
+  .gh-eyebrow {
+    gap: 0.7rem;
+  }
+
+  .gh-eyebrow__line {
+    max-width: 36px;
+  }
+
+  .gh-eyebrow__text {
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+  }
+
+  /* Heading */
+  .gh-title {
+    gap: 0.1em;
+  }
+
+  .gh-title__row {
+    gap: 0.18em;
+  }
+
+  .gh-word {
+    font-size: clamp(2.2rem, 8vw, 3.8rem);
+    line-height: 1.08;
+  }
+
+  /* Subtitle */
+  .gh-subtitle {
+    max-width: 90%;
+    font-size: 0.9rem;
+    line-height: 1.8;
+  }
+
+  /* Stats */
+  .gh-stats {
+    max-width: 100%;
+    padding-top: 1rem;
+  }
+
+  .gh-stat__num {
+    font-size: 1.4rem;
+  }
+
+  .gh-stat__label {
+    font-size: 0.52rem;
+    letter-spacing: 0.12em;
+  }
+
+  .gh-stat-divider {
+    height: 28px;
+  }
+
+  /* Wave */
+  .gh-wave {
+    height: 70px;
+  }
+
+  /* Reduce floating particles */
+  .gh-particle--9,
+  .gh-particle--10,
+  .gh-particle--11,
+  .gh-particle--12 {
+    display: none;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════
+   425px Responsive
+   ══════════════════════════════════════════════════════════ */
+@media (max-width: 425px) {
+
+  .Gallery-hero {
+    min-height: auto;
+  }
+
+  .gh-content {
+    padding: 5.5rem 1.2rem 5rem;
+    gap: 1rem;
+  }
+
+  /* Hide ornaments on mobile */
+  .gh-ornament {
+    display: none;
+  }
+
+  /* Eyebrow */
+  .gh-eyebrow {
+    gap: 0.5rem;
+  }
+
+  .gh-eyebrow__line {
+    max-width: 24px;
+  }
+
+  .gh-eyebrow__text {
+    font-size: 0.55rem;
+    letter-spacing: 0.15em;
+    text-align: center;
+  }
+
+  /* Title */
+  .gh-title {
+    gap: 0.12em;
+  }
+
+  .gh-title__row {
+    gap: 0.12em;
+  }
+
+  .gh-word {
+    font-size: clamp(1.9rem, 10vw, 2.8rem);
+    line-height: 1.1;
+    text-align: center;
+  }
+
+  /* Subtitle */
+  .gh-subtitle {
+    max-width: 100%;
+    font-size: 0.82rem;
+    line-height: 1.7;
+    padding: 0 0.2rem;
+  }
+
+  /* Stats */
+  .gh-stats {
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 220px;
+    margin: 0 auto;
+    padding-top: 1rem;
+  }
+
+  .gh-stat {
+    width: 100%;
+  }
+
+  .gh-stat__num {
+    font-size: 1.35rem;
+  }
+
+  .gh-stat__label {
+    font-size: 0.5rem;
+    letter-spacing: 0.12em;
+  }
+
+  .gh-stat-divider {
+    width: 50px;
+    height: 1px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(244, 199, 100, 0.35),
+      transparent
+    );
+  }
+
+  /* Hide extra particles */
+  .gh-particle:nth-child(n) {
+    display: none;
+  }
+
+  .gh-wave {
+    height: 50px;
+  }
 }
