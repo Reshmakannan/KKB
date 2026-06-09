@@ -91,7 +91,7 @@
   border-radius: 6px;
   box-shadow: 0 4px 28px var(--clr-shadow);
   overflow: hidden;
-  height: 300px;
+  height: 450px;
   border: 1px solid var(--clr-border);
 
   animation: bstoryReveal 0.9s cubic-bezier(.22,.61,.36,1);
@@ -154,15 +154,15 @@
 
 .bstory-body {
   font-family: var(--font-body);
-  font-size: 0.8rem;
-  font-weight: 300;
+  font-size: 1rem;
+  font-weight: 500;
   color: #555;
-  line-height: 1.65;
+  line-height: 2;
 
   display: -webkit-box;
   -webkit-line-clamp: 5;
   -webkit-box-orient: vertical;
-  overflow: hidden;
+  overflow: visible;
 }
 
 /* ── Navigation ───────────────────────────────────────────── */
@@ -565,4 +565,95 @@
     opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1),
     transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
   transition-delay: 0.15s;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   TAMIL LANGUAGE OVERRIDES — .bstory-section--tamil
+   ═══════════════════════════════════════════════════════════ */
+
+.bstory-section--tamil .bstory-heading {
+  font-family: 'Noto Serif Tamil', serif;
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+.bstory-section--tamil .bstory-name {
+  font-family: 'Noto Serif Tamil', serif;
+  font-size: clamp(1rem, 1.8vw, 1.3rem);
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+
+.bstory-section--tamil .bstory-role {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.74rem;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+
+.bstory-section--tamil .bstory-body {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.85;
+  font-weight: 400;
+  letter-spacing: 0;
+
+  height: auto;
+  max-height: none;
+  overflow: visible;
+  display: block;
+}
+
+.bstory-section--tamil .bstory-slide-num {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+/* ── Tamil: 1024px ── */
+@media (max-width: 1024px) {
+  .bstory-section--tamil .bstory-heading {
+    font-size: 1.8rem;
+  }
+  .bstory-section--tamil .bstory-name {
+    font-size: 1.2rem;
+  }
+  .bstory-section--tamil .bstory-body {
+    font-size: 0.8rem;
+    line-height: 1.85;
+  }
+}
+
+/* ── Tamil: 768px ── */
+@media (max-width: 768px) {
+  .bstory-section--tamil .bstory-heading {
+    font-size: 1.65rem;
+  }
+  .bstory-section--tamil .bstory-name {
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+  .bstory-section--tamil .bstory-body {
+    font-size: 0.79rem;
+    line-height: 1.9;
+  }
+}
+
+/* ── Tamil: 425px ── */
+@media (max-width: 425px) {
+  .bstory-section--tamil .bstory-heading {
+    font-size: 1.4rem;
+    line-height: 1.4;
+  }
+  .bstory-section--tamil .bstory-name {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .bstory-section--tamil .bstory-role {
+    font-size: 0.68rem;
+  }
+  .bstory-section--tamil .bstory-body {
+    font-size: 0.76rem;
+    line-height: 1.95;
+  }
 }

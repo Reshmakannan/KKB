@@ -539,3 +539,135 @@
     height: 2px;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   TAMIL LANGUAGE OVERRIDES — .bp-section--tamil
+   ═══════════════════════════════════════════════════════════ */
+
+.bp-section--tamil .bp-eyebrow {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  letter-spacing: 0.04em;
+  font-size: 0.68rem;
+}
+
+.bp-section--tamil .bp-heading {
+  font-family: 'Noto Serif Tamil', serif;
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+.bp-section--tamil .bp-subhead {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.9;
+  letter-spacing: 0;
+}
+
+.bp-section--tamil .bp-tag {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.02em;
+}
+
+.bp-section--tamil .bp-name {
+  font-family: 'Noto Serif Tamil', serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.bp-section--tamil .bp-tagline {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.7rem;
+  font-style: normal;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+.bp-section--tamil .bp-desc {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.78rem;
+  line-height: 1.9;
+  letter-spacing: 0;
+}
+
+.bp-section--tamil .bp-point-label {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.03em;
+}
+
+.bp-section--tamil .bp-point-value {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+
+/* ── Tamil: 1024px ── */
+@media (max-width: 1024px) {
+  .bp-section--tamil .bp-heading {
+    font-size: 1.85rem;
+  }
+  .bp-section--tamil .bp-name {
+    font-size: 0.92rem;
+  }
+  .bp-section--tamil .bp-desc {
+    font-size: 0.75rem;
+    line-height: 1.85;
+  }
+}
+
+/* ── Tamil: 768px ── */
+@media (max-width: 768px) {
+  .bp-section--tamil .bp-heading {
+    font-size: 1.65rem;
+    line-height: 1.45;
+  }
+  .bp-section--tamil .bp-name {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  .bp-section--tamil .bp-desc {
+    font-size: 0.74rem;
+    line-height: 1.9;
+  }
+  .bp-section--tamil .bp-subhead {
+    font-size: 0.79rem;
+    line-height: 1.9;
+  }
+}
+
+/* ── Tamil: 425px ── */
+@media (max-width: 425px) {
+  .bp-section--tamil .bp-heading {
+    font-size: 1.4rem;
+    line-height: 1.5;
+  }
+  .bp-section--tamil .bp-eyebrow {
+    font-size: 0.62rem;
+  }
+  .bp-section--tamil .bp-subhead {
+    font-size: 0.74rem;
+    line-height: 1.95;
+  }
+  .bp-section--tamil .bp-name {
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+  .bp-section--tamil .bp-tagline {
+    font-size: 0.66rem;
+  }
+  .bp-section--tamil .bp-desc {
+    font-size: 0.72rem;
+    line-height: 1.95;
+  }
+  .bp-section--tamil .bp-point-label {
+    font-size: 0.57rem;
+  }
+  .bp-section--tamil .bp-point-value {
+    font-size: 0.7rem;
+    line-height: 1.8;
+  }
+}

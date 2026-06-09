@@ -886,3 +886,150 @@
     width: 16px;
   }
 }
+
+/* ═══════════════════════════════════════════════
+   TAMIL PREMIUM TYPOGRAPHY
+═══════════════════════════════════════════════ */
+
+.journey-section--tamil {
+  --font-tamil: "Noto Serif Tamil",
+                "Noto Sans Tamil",
+                "Latha",
+                serif;
+}
+
+/* Header */
+.journey-section--tamil .journey-eyebrow {
+  font-family: var(--font-tamil);
+  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.journey-section--tamil .journey-title {
+  font-family: var(--font-tamil);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.35;
+  max-width: 850px;
+}
+
+/* Timeline */
+.journey-section--tamil .node-year {
+  font-family: var(--font-tamil);
+}
+
+.journey-section--tamil .image-caption {
+  font-family: var(--font-tamil);
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  line-height: 1.7;
+}
+
+/* Year Badge */
+.journey-section--tamil .journey-year-badge span {
+  font-family: var(--font-tamil);
+  letter-spacing: 0.02em;
+}
+
+/* Content */
+.journey-section--tamil .journey-card-title {
+  font-family: var(--font-tamil);
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: 700;
+}
+
+.journey-section--tamil .journey-card-desc {
+  font-family: var(--font-tamil);
+  font-size: 1.05rem;
+  line-height: 2.05;
+  letter-spacing: 0;
+  font-weight: 400;
+  color: #5a3535;
+  text-align: justify;
+}
+
+/* Buttons */
+.journey-section--tamil .badge-back,
+.journey-section--tamil .badge-next {
+  font-family: var(--font-tamil);
+}
+
+/* ───────── TABLET ───────── */
+@media (max-width: 1024px) {
+
+  .journey-section--tamil .journey-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.4;
+  }
+
+  .journey-section--tamil .journey-card-title {
+    font-size: 1.9rem;
+    line-height: 1.5;
+  }
+
+  .journey-section--tamil .journey-card-desc {
+    font-size: 1rem;
+    line-height: 2;
+  }
+}
+
+/* ───────── 768px ───────── */
+@media (max-width: 768px) {
+
+  .journey-section--tamil .journey-title {
+    line-height: 1.45;
+  }
+
+  .journey-section--tamil .journey-card-title {
+    font-size: 1.7rem;
+    line-height: 1.55;
+  }
+
+  .journey-section--tamil .journey-card-desc {
+    font-size: 0.96rem;
+    line-height: 1.95;
+    text-align: center;
+  }
+
+  .journey-section--tamil .image-caption {
+    font-size: 0.78rem;
+  }
+}
+
+/* ───────── 425px ───────── */
+@media (max-width: 425px) {
+
+  .journey-section--tamil .journey-eyebrow {
+    font-size: 0.7rem;
+  }
+
+  .journey-section--tamil .journey-title {
+    font-size: 1.9rem;
+    line-height: 1.5;
+  }
+
+  .journey-section--tamil .journey-card-title {
+    font-size: 1.45rem;
+    line-height: 1.6;
+    padding: 0 4px;
+  }
+
+  .journey-section--tamil .journey-card-desc {
+    font-size: 0.9rem;
+    line-height: 1.9;
+    text-align: left;
+  }
+
+  .journey-section--tamil .image-caption {
+    font-size: 0.72rem;
+    line-height: 1.7;
+  }
+
+  .journey-section--tamil .journey-year-badge span {
+    font-size: 0.8rem;
+  }
+}

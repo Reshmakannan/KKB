@@ -4,11 +4,11 @@ import { useLanguage } from '../Context/Languagecontext';
 
 const STATS_LAYOUT_BLUEPRINT = [
   { id: 1, keyId: 'educationalSupport', icon: '🎓' },
-  { id: 2, keyId: 'teacherWelfare',       icon: '📚' },
-  { id: 3, keyId: 'dialysisTreatments',  icon: '🏥' },
-  { id: 4, keyId: 'businessReferrals',   icon: '🤝' },
-  { id: 5, keyId: 'businessGenerated',   icon: '📈' },
-  { id: 6, keyId: 'studentsImpacted',    icon: '✨' },
+  { id: 2, keyId: 'teacherWelfare',     icon: '📚' },
+  { id: 3, keyId: 'dialysisTreatments', icon: '🏥' },
+  { id: 4, keyId: 'businessReferrals',  icon: '🤝' },
+  { id: 5, keyId: 'businessGenerated',  icon: '📈' },
+  { id: 6, keyId: 'studentsImpacted',   icon: '✨' },
 ];
 
 function useCountUp(target, duration = 1800, active = false) {
@@ -45,8 +45,8 @@ function useCountUp(target, duration = 1800, active = false) {
 }
 
 function StatCard({ stat, index, active }) {
-  const raw = stat.value.replace(/[^0-9.]/g, '');
-  const prefix = stat.value.match(/^[^0-9]*/)?.[0] || '';
+  const raw    = stat.value.replace(/[^0-9.]/g, '');
+  const prefix = stat.value.match(/^[^0-9]*/)?.[0]  || '';
   const suffix = stat.value.match(/[^0-9.]+$/)?.[0] || '';
 
   const count = useCountUp(raw, 1600, active);
@@ -86,9 +86,7 @@ function StatCard({ stat, index, active }) {
             ))}
           </div>
 
-          <p className="vimpact-sublabel">
-            {stat.sublabel}
-          </p>
+          <p className="vimpact-sublabel">{stat.sublabel}</p>
         </div>
 
         <div className="vimpact-edge-accent" aria-hidden="true" />
@@ -100,9 +98,8 @@ function StatCard({ stat, index, active }) {
 export default function Impact() {
   const sectionRef = useRef(null);
   const [active, setActive] = useState(false);
-  const { t } = useLanguage();
-  
-  // Point to the renamed json namespace structure here
+  const { t, lang } = useLanguage();
+
   const statsSectionCopy = t.statisticalRecords;
 
   useEffect(() => {
@@ -116,10 +113,7 @@ export default function Impact() {
       { threshold: 0.25 }
     );
 
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
-    }
-
+    if (sectionRef.current) observer.observe(sectionRef.current);
     return () => observer.disconnect();
   }, []);
 
@@ -128,11 +122,11 @@ export default function Impact() {
     return STATS_LAYOUT_BLUEPRINT.map((structure) => {
       const copy = metricsTranslations[structure.keyId] || {};
       return {
-        id: structure.id,
-        icon: structure.icon,
-        value: copy.value || '',
-        unit: copy.unit || '',
-        label: copy.label || '',
+        id:       structure.id,
+        icon:     structure.icon,
+        value:    copy.value    || '',
+        unit:     copy.unit     || '',
+        label:    copy.label    || '',
         sublabel: copy.sublabel || '',
       };
     });
@@ -140,26 +134,17 @@ export default function Impact() {
 
   return (
     <section
-      className="vimpact-section"
+      className={`vimpact-section ${lang === 'ta' ? 'vimpact-section--tamil' : ''}`}
       id="stats"
       ref={sectionRef}
     >
-      <div className="vimpact-glow vimpact-glow--left" aria-hidden="true" />
+      <div className="vimpact-glow vimpact-glow--left"  aria-hidden="true" />
       <div className="vimpact-glow vimpact-glow--right" aria-hidden="true" />
 
       <div className="vimpact-header">
-        <span className="vimpact-eyebrow">
-          {statsSectionCopy?.eyebrow}
-        </span>
-
-        <h2 className="vimpact-title">
-          {statsSectionCopy?.title}
-        </h2>
-
-        <p className="vimpact-subtitle">
-          {statsSectionCopy?.subtitle}
-        </p>
-
+        <span className="vimpact-eyebrow">{statsSectionCopy?.eyebrow}</span>
+        <h2 className="vimpact-title">{statsSectionCopy?.title}</h2>
+        <p className="vimpact-subtitle">{statsSectionCopy?.subtitle}</p>
         <div className="vimpact-rule" aria-hidden="true">
           <span />
           <span className="vimpact-rule__gem">✦</span>
@@ -167,11 +152,7 @@ export default function Impact() {
         </div>
       </div>
 
-      <div
-        className={`vimpact-row ${
-          active ? 'vimpact-row--visible' : ''
-        }`}
-      >
+      <div className={`vimpact-row ${active ? 'vimpact-row--visible' : ''}`}>
         {localizedStats.map((stat, i) => (
           <StatCard
             key={stat.id}

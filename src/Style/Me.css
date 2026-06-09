@@ -668,3 +668,134 @@
     height: 4px;
   }
 }
+
+
+/* ═══════════════════════════════════════════════════════════
+   TAMIL LANGUAGE OVERRIDES — .mfg-section--tamil
+   ═══════════════════════════════════════════════════════════ */
+
+.mfg-section--tamil .mfg-eyebrow {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  letter-spacing: 0.06em;
+  font-size: 0.64rem;
+}
+
+.mfg-section--tamil .mfg-title {
+  font-family: 'Noto Serif Tamil', serif;
+  font-size: clamp(1.75rem, 3.5vw, 2.7rem);
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+.mfg-section--tamil .mfg-title em {
+  font-style: normal;
+}
+
+.mfg-section--tamil .mfg-subtitle {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.86rem;
+  line-height: 1.95;
+  letter-spacing: 0;
+}
+
+.mfg-section--tamil .mfg-pillar-num {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  letter-spacing: 0.06em;
+  font-size: 0.65rem;
+}
+
+.mfg-section--tamil .mfg-pillar-heading {
+  font-family: 'Noto Serif Tamil', serif;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.mfg-section--tamil .mfg-pillar-tagline {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.64rem;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  line-height: 1.65;
+}
+
+.mfg-section--tamil .mfg-pillar-body {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.76rem;
+  line-height: 1.95;
+  letter-spacing: 0;
+}
+
+.mfg-section--tamil .mfg-badge {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.66rem;
+  letter-spacing: 0.02em;
+}
+
+/* ── Tamil: 1024px ── */
+@media (max-width: 1024px) {
+  .mfg-section--tamil .mfg-title {
+    font-size: 2.2rem;
+  }
+  .mfg-section--tamil .mfg-pillar-heading {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  .mfg-section--tamil .mfg-pillar-body {
+    font-size: 0.7rem;
+    line-height: 1.9;
+  }
+}
+
+/* ── Tamil: 768px ── */
+@media (max-width: 768px) {
+  .mfg-section--tamil .mfg-title {
+    font-size: 1.85rem;
+    line-height: 1.45;
+  }
+  .mfg-section--tamil .mfg-subtitle {
+    font-size: 0.8rem;
+    line-height: 1.95;
+  }
+  .mfg-section--tamil .mfg-pillar-heading {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  .mfg-section--tamil .mfg-pillar-tagline {
+    font-size: 0.6rem;
+  }
+  .mfg-section--tamil .mfg-pillar-body {
+    font-size: 0.72rem;
+    line-height: 1.95;
+  }
+}
+
+/* ── Tamil: 425px ── */
+@media (max-width: 425px) {
+  .mfg-section--tamil .mfg-eyebrow {
+    font-size: 0.58rem;
+  }
+  .mfg-section--tamil .mfg-title {
+    font-size: 1.5rem;
+    line-height: 1.5;
+  }
+  .mfg-section--tamil .mfg-subtitle {
+    font-size: 0.73rem;
+    line-height: 2;
+  }
+  .mfg-section--tamil .mfg-pillar-heading {
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+  .mfg-section--tamil .mfg-pillar-tagline {
+    font-size: 0.58rem;
+    line-height: 1.7;
+  }
+  .mfg-section--tamil .mfg-pillar-body {
+    font-size: 0.7rem;
+    line-height: 2;
+  }
+  .mfg-section--tamil .mfg-badge {
+    font-size: 0.62rem;
+  }
+}

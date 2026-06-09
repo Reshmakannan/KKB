@@ -526,3 +526,245 @@
     height: 50px;
   }
 }
+
+/* ═══════════════════════════════════════════════
+   TAMIL PREMIUM POLITICAL HERO
+   ═══════════════════════════════════════════════ */
+
+.Political-hero--tamil .ph-content{
+  max-width: 1100px;
+  gap: 1.2rem;
+}
+
+/* ─────────────────────────────
+   Eyebrow
+   ───────────────────────────── */
+
+.Political-hero--tamil .ph-eyebrow{
+  gap: .8rem;
+}
+
+.Political-hero--tamil .ph-eyebrow__text{
+  font-size: .75rem;
+  letter-spacing: .06em;
+  font-weight: 500;
+}
+
+.Political-hero--tamil .ph-eyebrow__line{
+  max-width: 50px;
+}
+
+/* ─────────────────────────────
+   Title - Compact Premium Tamil
+   ───────────────────────────── */
+
+.Political-hero--tamil .ph-title{
+  gap: .18em;
+  margin-bottom: .2rem;
+}
+
+.Political-hero--tamil .ph-title__row{
+  gap: .22em;
+}
+
+.Political-hero--tamil .ph-word{
+  font-family: var(--font-display);
+
+  font-size: clamp(1.55rem, 3vw, 2.9rem);
+
+  font-weight: 500;
+
+  line-height: 1.42;
+
+  letter-spacing: -.01em;
+
+  text-rendering: geometricPrecision;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.Political-hero--tamil.in-view .ph-word{
+  transform: scaleY(.96) scale(1) translateY(0);
+}
+
+.Political-hero--tamil .ph-word--serif{
+  color: var(--clr-gold);
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* ─────────────────────────────
+   Subtitle
+   ───────────────────────────── */
+
+.Political-hero--tamil .ph-subtitle{
+  max-width: 700px;
+
+  margin-top: .5rem;
+
+  font-size: .92rem;
+  font-weight: 300;
+
+  line-height: 2;
+
+  letter-spacing: .01em;
+
+  color: rgba(255,248,230,.72);
+}
+
+/* ─────────────────────────────
+   Stats
+   ───────────────────────────── */
+
+.Political-hero--tamil .ph-stats{
+  max-width: 760px;
+  margin-top: .3rem;
+}
+
+.Political-hero--tamil .ph-stat{
+  padding: 0 .5rem;
+}
+
+.Political-hero--tamil .ph-stat__num{
+  font-size: clamp(1.5rem,2.3vw,1.9rem);
+  font-weight: 600;
+}
+
+.Political-hero--tamil .ph-stat__label{
+  font-size: .62rem;
+  line-height: 1.6;
+
+  letter-spacing: .04em;
+
+  white-space: normal;
+  text-align: center;
+
+  max-width: 140px;
+}
+
+.Political-hero--tamil .ph-stat-divider{
+  height: 40px;
+}
+
+/* ─────────────────────────────
+   1024px
+   ───────────────────────────── */
+
+@media (max-width:1024px){
+
+  .Political-hero--tamil .ph-content{
+    max-width: 900px;
+  }
+
+  .Political-hero--tamil .ph-word{
+    font-size: clamp(1.45rem,3.5vw,2.4rem);
+    line-height: 1.4;
+  }
+
+  .Political-hero--tamil .ph-subtitle{
+    max-width: 620px;
+    font-size: .9rem;
+  }
+}
+
+/* ─────────────────────────────
+   768px
+   ───────────────────────────── */
+
+@media (max-width:768px){
+
+  .Political-hero--tamil .ph-content{
+    padding: 6rem 1.5rem 7rem;
+    gap: 1.1rem;
+  }
+
+  .Political-hero--tamil .ph-title{
+    gap: .15em;
+  }
+
+  .Political-hero--tamil .ph-title__row{
+    gap: .15em;
+  }
+
+  .Political-hero--tamil .ph-word{
+    font-size: clamp(1.35rem,4.5vw,2rem);
+    line-height: 1.38;
+  }
+
+  .Political-hero--tamil .ph-subtitle{
+    max-width: 95%;
+    font-size: .88rem;
+    line-height: 1.9;
+  }
+
+  .Political-hero--tamil .ph-stat__label{
+    font-size: .56rem;
+  }
+}
+
+/* ─────────────────────────────
+   425px
+   ───────────────────────────── */
+
+@media (max-width:425px){
+
+  .Political-hero--tamil .ph-content{
+    padding: 5rem 1rem;
+    gap: .9rem;
+  }
+
+  .Political-hero--tamil .ph-eyebrow__text{
+    font-size: .55rem;
+  }
+
+  .Political-hero--tamil .ph-title{
+    gap: .1em;
+  }
+
+  .Political-hero--tamil .ph-title__row{
+    gap: .08em;
+  }
+
+  .Political-hero--tamil .ph-word{
+    font-size: clamp(1.1rem,6vw,1.6rem);
+    line-height: 1.35;
+  }
+
+  .Political-hero--tamil .ph-subtitle{
+    font-size: .8rem;
+    line-height: 1.8;
+  }
+
+  .Political-hero--tamil .ph-stats{
+    max-width: 240px;
+  }
+
+  .Political-hero--tamil .ph-stat__num{
+    font-size: 1.2rem;
+  }
+
+  .Political-hero--tamil .ph-stat__label{
+    font-size: .48rem;
+    letter-spacing: .02em;
+  }
+}
+
+/* ─────────────────────────────
+   Ultra Wide
+   ───────────────────────────── */
+
+@media (min-width:1400px){
+
+  .Political-hero--tamil .ph-content{
+    max-width: 1250px;
+  }
+
+  .Political-hero--tamil .ph-word{
+    font-size: 3.2rem;
+  }
+
+  .Political-hero--tamil .ph-subtitle{
+    max-width: 760px;
+  }
+}

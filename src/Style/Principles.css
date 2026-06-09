@@ -6,7 +6,7 @@
 /* ── Section Wrapper ───────────────────────────────────────── */
 .principles-section {
   position: relative;
-  padding: 7rem 2rem 6rem;
+  padding: 3rem 2rem 3rem;
   background: linear-gradient(
     160deg,
     var(--clr-ivory) 0%,
@@ -508,5 +508,84 @@
   .principles-footer-ornament {
     font-size: 0.5rem;
     letter-spacing: 0.35em;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Principles.css — Tamil Language Overrides
+   ═══════════════════════════════════════════════════════════ */
+
+.principles-section--tamil .principles-eyebrow {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.principles-section--tamil .principles-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(2rem, 4.2vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+.principles-section--tamil .principles-title em {
+  font-style: normal;
+  font-weight: 800;
+  color: var(--clr-crimson);
+}
+
+.principles-section--tamil .principles-tagline {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.9rem;
+  line-height: 2;
+  letter-spacing: 0.01em;
+  font-weight: 400;
+}
+
+/* ── Shape text ── */
+.principles-section--tamil .shape-label {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.principles-section--tamil .shape-sub {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.68rem;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  font-weight: 400;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .principles-section--tamil .principles-title {
+    font-size: clamp(1.9rem, 3.8vw, 2.8rem);
+  }
+  .principles-section--tamil .shape-label {
+    font-size: 0.88rem;
+  }
+  .principles-section--tamil .shape-sub {
+    font-size: 0.64rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .principles-section--tamil .principles-title {
+    font-size: 1.9rem;
+    line-height: 1.35;
+  }
+  .principles-section--tamil .principles-tagline {
+    font-size: 0.84rem;
+    line-height: 1.95;
+  }
+  .principles-section--tamil .shape-label {
+    font-size: 0.85rem;
+    line-height: 1.45;
   }
 }

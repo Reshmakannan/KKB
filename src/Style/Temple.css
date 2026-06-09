@@ -471,3 +471,139 @@
     padding: 4rem 1rem 3rem;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   Temple.css — Tamil Language Overrides
+   ═══════════════════════════════════════════════════════════ */
+
+.temple-section--tamil .temple-eyebrow {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  font-weight: 700;
+  -webkit-text-fill-color: transparent;
+}
+
+.temple-section--tamil .temple-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(1.75rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.temple-section--tamil .temple-subtitle {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.92rem;
+  line-height: 2.05;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Temple cards ── */
+.temple-section--tamil .temple-card__tag {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.temple-section--tamil .temple-card__name {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(0.9rem, 1.4vw, 1.15rem);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+.temple-section--tamil .temple-card__desc {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.76rem;
+  line-height: 2;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Trust container ── */
+.temple-section--tamil .trust-eyebrow {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.temple-section--tamil .trust-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(1.2rem, 2.2vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.temple-section--tamil .trust-card__title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+.temple-section--tamil .trust-card__detail {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.78rem;
+  line-height: 2;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .temple-section--tamil .temple-title {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    line-height: 1.4;
+  }
+  .temple-section--tamil .trust-title {
+    font-size: 1.3rem;
+  }
+  .temple-section--tamil .trust-card__title {
+    font-size: 0.9rem;
+  }
+  .temple-section--tamil .trust-card__detail {
+    font-size: 0.75rem;
+    line-height: 1.95;
+  }
+}
+
+@media (max-width: 600px) {
+  .temple-section--tamil .temple-title {
+    font-size: 1.55rem;
+    line-height: 1.45;
+  }
+  .temple-section--tamil .temple-subtitle {
+    font-size: 0.84rem;
+    line-height: 2;
+  }
+  .temple-section--tamil .temple-card__name {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .temple-section--tamil .temple-card__desc {
+    font-size: 0.73rem;
+    line-height: 1.95;
+  }
+  .temple-section--tamil .trust-title {
+    font-size: 1.15rem;
+    line-height: 1.45;
+  }
+  .temple-section--tamil .trust-card__title {
+    font-size: 0.86rem;
+    line-height: 1.5;
+  }
+  .temple-section--tamil .trust-card__detail {
+    font-size: 0.72rem;
+    line-height: 1.9;
+  }
+}

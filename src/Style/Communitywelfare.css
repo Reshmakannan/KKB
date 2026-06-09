@@ -704,3 +704,120 @@
     padding: 1rem 1.2rem;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   Tamil Language Overrides — Premium & Elegant
+   ═══════════════════════════════════════════════════════════ */
+
+.cw-section--tamil .cw-eyebrow {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;        /* Tamil glyphs need tighter tracking */
+  font-weight: 700;
+}
+
+.cw-section--tamil .cw-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.25;             /* Tamil ascenders need more breathing room */
+}
+
+.cw-section--tamil .cw-title em {
+  font-style: normal;            /* Italic doesn't render well in Tamil */
+  font-weight: 800;
+  color: var(--clr-crimson);
+}
+
+.cw-section--tamil .cw-lead {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.92rem;
+  line-height: 2;                /* Tamil line-height must be generous */
+  letter-spacing: 0.01em;
+  font-weight: 400;
+}
+
+/* ── Card overrides ── */
+.cw-section--tamil .cw-card-tag {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.cw-section--tamil .cw-card-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: 1.18rem;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.cw-section--tamil .cw-card-headline {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-style: normal;            /* No italic for Tamil */
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--accent);
+}
+
+.cw-section--tamil .cw-card-text {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.82rem;
+  line-height: 2.1;              /* Critical — Tamil needs tall line-height */
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Stats labels ── */
+.cw-section--tamil .cw-stat-label {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.58rem;
+  letter-spacing: 0.04em;
+  text-transform: none;          /* Tamil has no uppercase concept */
+  line-height: 1.5;
+}
+
+/* ── Closing quote ── */
+.cw-section--tamil .cw-closing-quote {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-style: normal;
+  font-size: 1rem;
+  line-height: 1.9;
+  letter-spacing: 0.01em;
+}
+
+.cw-section--tamil .cw-closing-quote cite {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-size: 0.65rem;
+}
+
+/* ── Responsive: Tamil mobile ── */
+@media (max-width: 768px) {
+  .cw-section--tamil .cw-title {
+    font-size: 1.85rem;
+    line-height: 1.3;
+  }
+  .cw-section--tamil .cw-card-text {
+    font-size: 0.8rem;
+    line-height: 2;
+  }
+}
+
+@media (max-width: 425px) {
+  .cw-section--tamil .cw-title {
+    font-size: 1.55rem;
+  }
+  .cw-section--tamil .cw-card-title {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  .cw-section--tamil .cw-card-text {
+    font-size: 0.76rem;
+    line-height: 1.95;
+  }
+}

@@ -3,7 +3,7 @@ import "../Style/Footer.css";
 import { useLanguage } from "../Context/Languagecontext";
 
 const Footer = () => {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const footerCopy = t.footer || {};
 
   const navLinks = [
@@ -76,7 +76,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="footer">
+    <footer className={`footer${lang === 'ta' ? ' footer--tamil' : ''}`}>
       {/* Decorative top border */}
       <div className="footer__top-border" aria-hidden="true">
         <span className="footer__top-border-line" />

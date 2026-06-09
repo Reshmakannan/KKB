@@ -67,10 +67,12 @@ export default function BusinessHighlight() {
 
   return (
     <section
-      ref={sectionRef}
-      className={`business-highlight${visible ? " business-highlight--visible" : ""}`}
-      id="business-highlight"
-    >
+  ref={sectionRef}
+  className={`business-highlight ${
+    visible ? "business-highlight--visible" : ""
+  } ${t.lang === "ta" ? "business-highlight--ta" : ""}`}
+  id="business-highlight"
+>
       <div className="business-highlight__container">
 
         <div className="business-highlight__content">

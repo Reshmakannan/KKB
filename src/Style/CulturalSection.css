@@ -929,3 +929,210 @@
     font-size: 0.7rem;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   CulturalSection.css — Tamil Language Overrides
+   ═══════════════════════════════════════════════════════════ */
+
+.cs-section--tamil .cs-eyebrow {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.cs-section--tamil .cs-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.cs-section--tamil .cs-title em {
+  font-style: normal;
+  font-weight: 800;
+  color: var(--clr-gold);
+}
+
+.cs-section--tamil .cs-subtitle {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.86rem;
+  line-height: 2.05;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Banner ── */
+.cs-section--tamil .cs-banner-tag {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.58rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.cs-section--tamil .cs-banner-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(1.2rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.cs-section--tamil .cs-banner-desc {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.84rem;
+  line-height: 2;
+  font-weight: 400;
+}
+
+/* ── Cards ── */
+.cs-section--tamil .cs-card-tag {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.56rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.cs-section--tamil .cs-card-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(0.95rem, 1.6vw, 1.28rem);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+.cs-section--tamil .cs-card-body {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.82rem;
+  line-height: 2.05;
+  font-weight: 400;
+}
+
+.cs-section--tamil .cs-card-list li {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.81rem;
+  line-height: 1.9;
+  font-weight: 400;
+}
+
+/* ── Chips ── */
+.cs-section--tamil .cs-chip-name {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.cs-section--tamil .cs-chip-desc {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.67rem;
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+/* ── Badge ── */
+.cs-section--tamil .cs-badge-label {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+/* ── Canada card ── */
+.cs-section--tamil .cs-canada-label {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  line-height: 1.6;
+  text-align: right;
+}
+
+/* ── Strip ── */
+.cs-section--tamil .cs-strip-eyebrow {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.cs-section--tamil .cs-strip-heading {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+
+.cs-section--tamil .cs-strip-unit {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .cs-section--tamil .cs-title {
+    font-size: clamp(2rem, 3.8vw, 3rem);
+    line-height: 1.38;
+  }
+  .cs-section--tamil .cs-card-title {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cs-section--tamil .cs-title {
+    font-size: 2rem;
+    line-height: 1.4;
+  }
+  .cs-section--tamil .cs-subtitle {
+    font-size: 0.82rem;
+    line-height: 2;
+  }
+  .cs-section--tamil .cs-banner-title {
+    font-size: 1.2rem;
+    line-height: 1.45;
+  }
+  .cs-section--tamil .cs-card-body,
+  .cs-section--tamil .cs-card-list li {
+    font-size: 0.79rem;
+    line-height: 1.95;
+  }
+}
+
+@media (max-width: 425px) {
+  .cs-section--tamil .cs-title {
+    font-size: 1.65rem;
+    line-height: 1.45;
+  }
+  .cs-section--tamil .cs-card-title {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  .cs-section--tamil .cs-card-body,
+  .cs-section--tamil .cs-card-list li {
+    font-size: 0.75rem;
+    line-height: 1.9;
+  }
+  .cs-section--tamil .cs-banner-title {
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+  .cs-section--tamil .cs-banner-desc {
+    font-size: 0.78rem;
+    line-height: 1.95;
+  }
+  .cs-section--tamil .cs-strip-heading {
+    font-size: 0.9rem;
+  }
+  .cs-section--tamil .cs-canada-label {
+    font-size: 0.65rem;
+  }
+}

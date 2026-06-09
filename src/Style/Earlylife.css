@@ -123,7 +123,10 @@
   min-width: 100%;
   display: grid;
   grid-template-columns: 45% 1fr;
-  min-height: 500px;
+  /* KEY FIX: Let the row height be driven by content (text panel),
+     image panel will stretch to match via align-items: stretch */
+  min-height: 520px;
+  align-items: stretch;       /* ← both panels grow to same height */
   position: relative;
   padding-left: 2rem;
   box-sizing: border-box;
@@ -132,21 +135,33 @@
 /* ── Image Panel ── */
 .earlyyy-image-panel {
   position: relative;
+  /* KEY FIX: no fixed height — stretches to match sibling text panel */
+  width: 100%;
+  height: 100%;               /* fills the grid row */
+  min-height: 480px;          /* floor so it never collapses */
   overflow: hidden;
-  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(54,4,5,0.6);
 }
+
 .earlyyy-image-panel img,
 .earlyyy-image-panel .earlyyy-img-placeholder {
   position: absolute;
   inset: 0;
-  width: 100%; height: 100%;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: center top;
-  transform: scale(1.06);
-  transition: transform 1.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: block;
+  transform: scale(1.04);
+  transition: transform 0.9s ease;
 }
 .earlyyy-slide.active .earlyyy-image-panel img,
-.earlyyy-slide.active .earlyyy-image-panel .earlyyy-img-placeholder { transform: scale(1); }
+.earlyyy-slide.active .earlyyy-image-panel .earlyyy-img-placeholder {
+  transform: scale(1);
+}
 
 .earlyyy-img-placeholder {
   display: flex; align-items: center; justify-content: center;
@@ -166,7 +181,7 @@
 
 .earlyyy-image-overlay {
   position: absolute; inset: 0;
-  /* background: linear-gradient(to right, transparent 55%, rgba(54,4,5,0.55) 100%); */
+  background: linear-gradient(to right, transparent 55%, rgba(54,4,5,0.45) 100%);
   z-index: 1; pointer-events: none;
 }
 
@@ -204,11 +219,16 @@
 /* ── Text Panel ── */
 .earlyyy-text-panel {
   position: relative;
-  padding: 3rem 3rem 4rem 3rem;
-  display: flex; flex-direction: column;
+  /* KEY FIX: padding drives the height; image panel stretches to match */
+  padding: 3rem 3rem 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
   justify-content: center;
   overflow: hidden;
+  /* Subtle right-side background accent */
+  background: linear-gradient(135deg, rgba(244,199,100,0.025) 0%, transparent 60%);
 }
+
 .earlyyy-panel-corner {
   position: absolute;
   top: 0; right: 0;
@@ -336,6 +356,7 @@
   padding: 0.62rem 1.3rem;
   cursor: pointer; border-radius: 2px;
   align-self: flex-start;
+  margin-top: auto;           /* pushes to bottom of flex column */
   opacity: 0; transform: translateY(10px);
   transition: opacity 0.6s ease 0.6s, transform 0.6s ease 0.6s;
 }
@@ -523,11 +544,14 @@
 @media (max-width: 1024px) {
   .earlyyy-header { padding: 4.5rem 2rem 1.8rem; }
   .earlyyy-title { font-size: clamp(1.8rem, 4vw, 2.7rem); }
-  .earlyyy-slide { grid-template-columns: 35% 65%; min-height: 440px; }
-  .earlyyy-image-panel { min-height: 440px; }
+  .earlyyy-slide {
+    grid-template-columns: 38% 62%;
+    min-height: 460px;
+  }
+  .earlyyy-image-panel { min-height: 420px; }
   .earlyyy-img-badge-num { font-size: 4.5rem; }
   .earlyyy-img-year, .earlyyy-img-cat { font-size: 0.55rem; }
-  .earlyyy-text-panel { padding: 2.3rem 2.3rem 2.3rem 2rem; }
+  .earlyyy-text-panel { padding: 2.5rem 2.3rem 2.5rem 2rem; }
   .earlyyy-text-panel::before { font-size: 8rem; right: 1rem; bottom: -1rem; }
   .earlyyy-slide-title { font-size: 1.7rem; }
   .earlyyy-slide-tagline { font-size: 0.82rem; }
@@ -549,23 +573,37 @@
 }
 
 /* ═══════════════════════════════════════
-   768px
+   768px  —  stacked layout
 ═══════════════════════════════════════ */
 @media (max-width: 768px) {
   .earlyyy-header { padding: 4rem 1.5rem 1.5rem; }
   .earlyyy-title { font-size: 2.2rem; line-height: 1.1; }
   .earlyyy-subtitle { font-size: 0.75rem; }
-  .earlyyy-slide { display: flex; flex-direction: column; min-height: auto; padding: 0; }
-  .earlyyy-image-panel { width: 100%; height: 420px; min-height: unset; overflow: hidden; }
-  .earlyyy-image-panel img, .earlyyy-image-panel .earlyyy-img-placeholder {
-    position: absolute; inset: 0; width: 100%; height: 100%;
+
+  /* Stack panels vertically; image is fixed-height, text grows naturally */
+  .earlyyy-slide {
+    display: flex;
+    flex-direction: column;
+    min-height: auto;
+    padding: 0;
+    align-items: stretch;
+  }
+  .earlyyy-image-panel {
+    width: 100%;
+    height: 340px;      /* fixed height for stacked image */
+    min-height: unset;
+    flex-shrink: 0;
+  }
+  .earlyyy-image-panel img,
+  .earlyyy-image-panel .earlyyy-img-placeholder {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
     object-fit: cover; object-position: center top;
   }
   .earlyyy-img-badge { top: 1.2rem; left: 1.2rem; }
   .earlyyy-img-badge-num { font-size: 4rem; }
-  .earlyyy-img-year { left: 1.2rem; bottom: 1.2rem; font-size: 0.55rem; }
   .earlyyy-img-cat { right: 1.2rem; bottom: 1.2rem; font-size: 0.52rem; }
-  .earlyyy-text-panel { padding: 2.5rem 2rem; }
+  .earlyyy-text-panel { padding: 2.5rem 2rem; background: none; }
   .earlyyy-text-panel::before { font-size: 7rem; right: 1rem; bottom: -1rem; }
   .earlyyy-chapter-label { font-size: 0.55rem; letter-spacing: 0.25em; }
   .earlyyy-slide-title { font-size: 1.8rem; line-height: 1.2; }
@@ -574,7 +612,10 @@
   .earlyyy-trait { font-size: 0.75rem; }
   .earlyyy-quote { margin-bottom: 1.2rem; }
   .earlyyy-quote p { font-size: 0.82rem; }
-  .earlyyy-viewmore-btn { width: fit-content; font-size: 0.65rem; padding: 0.7rem 1.25rem; }
+  .earlyyy-viewmore-btn {
+    width: fit-content; font-size: 0.65rem;
+    padding: 0.7rem 1.25rem; margin-top: 0;
+  }
   .earlyyy-nav { gap: 1rem; padding: 1.2rem; flex-wrap: wrap; }
   .earlyyy-nav-btn { width: 38px; height: 38px; }
   .earlyyy-nav-btn svg { width: 15px; height: 15px; }
@@ -599,16 +640,18 @@
   .earlyyy-title { font-size: 1.7rem; line-height: 1.15; margin-bottom: 0.4rem; }
   .earlyyy-subtitle { font-size: 0.68rem; line-height: 1.5; }
   .earlyyy-slide { display: flex; flex-direction: column; min-height: auto; }
-  .earlyyy-image-panel { width: 100%; height: 260px; overflow: hidden; }
-  .earlyyy-image-panel img, .earlyyy-image-panel .earlyyy-img-placeholder {
+  .earlyyy-image-panel {
+    width: 100%; height: 240px; flex-shrink: 0;
+  }
+  .earlyyy-image-panel img,
+  .earlyyy-image-panel .earlyyy-img-placeholder {
     width: 100%; height: 100%;
     object-fit: cover; object-position: center top;
   }
   .earlyyy-img-badge { top: 0.8rem; left: 0.8rem; }
   .earlyyy-img-badge-num { font-size: 2.8rem; }
-  .earlyyy-img-year { left: 0.8rem; bottom: 0.8rem; padding: 4px 10px; font-size: 0.48rem; letter-spacing: 0.12em; }
   .earlyyy-img-cat { right: 0.8rem; bottom: 0.9rem; font-size: 0.45rem; }
-  .earlyyy-text-panel { padding: 1.5rem 1.1rem; }
+  .earlyyy-text-panel { padding: 1.5rem 1.1rem; background: none; }
   .earlyyy-text-panel::before { font-size: 4.8rem; right: 0.5rem; bottom: -0.6rem; }
   .earlyyy-chapter-label { font-size: 0.46rem; gap: 0.45rem; letter-spacing: 0.22em; margin-bottom: 0.7rem; }
   .earlyyy-chapter-label::before { width: 16px; }
@@ -621,7 +664,11 @@
   .earlyyy-quote { padding: 0.75rem 0.8rem 0.75rem 1rem; margin-bottom: 1rem; }
   .earlyyy-quote-mark { font-size: 2.2rem; top: -0.4rem; }
   .earlyyy-quote p { font-size: 0.72rem; line-height: 1.6; }
-  .earlyyy-viewmore-btn { width: 100%; justify-content: center; font-size: 0.58rem; letter-spacing: 0.14em; padding: 0.8rem 1rem; }
+  .earlyyy-viewmore-btn {
+    width: 100%; justify-content: center;
+    font-size: 0.58rem; letter-spacing: 0.14em;
+    padding: 0.8rem 1rem; margin-top: 0;
+  }
   .earlyyy-nav { gap: 0.8rem; padding: 1rem; flex-wrap: wrap; }
   .earlyyy-nav-btn { width: 34px; height: 34px; }
   .earlyyy-nav-btn svg { width: 13px; height: 13px; }
@@ -641,4 +688,214 @@
   .earlyyy-modal-nav { font-size: 0.62rem; }
   .earlyyy-modal-indicator { font-size: 0.7rem; }
   .earlyyy-bg-orb--1, .earlyyy-bg-orb--2, .earlyyy-bg-line { display: none; }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Tamil Language Overrides  —  .earlyyy-section--tamil
+   Noto Sans Tamil + Noto Serif Tamil
+═══════════════════════════════════════════════════════════ */
+
+/* ── Display / Serif roles ── */
+.earlyyy-section--tamil .earlyyy-title,
+.earlyyy-section--tamil .earlyyy-slide-title,
+.earlyyy-section--tamil .earlyyy-slide-tagline,
+.earlyyy-section--tamil .earlyyy-quote p,
+.earlyyy-section--tamil .earlyyy-modal-title,
+.earlyyy-section--tamil .earlyyy-modal-indicator,
+.earlyyy-section--tamil .earlyyy-counter-current,
+.earlyyy-section--tamil .earlyyy-counter-total,
+.earlyyy-section--tamil .earlyyy-img-badge-num,
+.earlyyy-section--tamil .earlyyy-text-panel::before {
+  font-family: 'Noto Serif Tamil', serif;
+  font-style: normal;
+}
+
+/* ── Body / Sans roles ── */
+.earlyyy-section--tamil .earlyyy-eyebrow,
+.earlyyy-section--tamil .earlyyy-subtitle,
+.earlyyy-section--tamil .earlyyy-chapter-label,
+.earlyyy-section--tamil .earlyyy-slide-body,
+.earlyyy-section--tamil .earlyyy-trait,
+.earlyyy-section--tamil .earlyyy-viewmore-btn,
+.earlyyy-section--tamil .earlyyy-dot-label,
+.earlyyy-section--tamil .earlyyy-modal-cat,
+.earlyyy-section--tamil .earlyyy-modal-para,
+.earlyyy-section--tamil .earlyyy-modal-nav,
+.earlyyy-section--tamil .earlyyy-counter-sep,
+.earlyyy-section--tamil .earlyyy-img-cat,
+.earlyyy-section--tamil .earlyyy-img-year {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-style: normal;
+}
+
+/* ── Globally kill italic across the entire section ── */
+.earlyyy-section--tamil * {
+  font-style: normal !important;
+}
+
+/* ── Letter-spacing: Tamil conjuncts must not be pulled apart ── */
+.earlyyy-section--tamil .earlyyy-eyebrow,
+.earlyyy-section--tamil .earlyyy-chapter-label,
+.earlyyy-section--tamil .earlyyy-img-cat,
+.earlyyy-section--tamil .earlyyy-img-year,
+.earlyyy-section--tamil .earlyyy-modal-cat,
+.earlyyy-section--tamil .earlyyy-viewmore-btn,
+.earlyyy-section--tamil .earlyyy-modal-nav {
+  letter-spacing: 0.03em;
+}
+
+.earlyyy-section--tamil .earlyyy-subtitle,
+.earlyyy-section--tamil .earlyyy-slide-body,
+.earlyyy-section--tamil .earlyyy-modal-para,
+.earlyyy-section--tamil .earlyyy-trait,
+.earlyyy-section--tamil .earlyyy-quote p {
+  letter-spacing: 0.01em;
+}
+
+.earlyyy-section--tamil .earlyyy-title,
+.earlyyy-section--tamil .earlyyy-slide-title,
+.earlyyy-section--tamil .earlyyy-slide-tagline,
+.earlyyy-section--tamil .earlyyy-modal-title {
+  letter-spacing: -0.005em;
+}
+
+/* ── Text-transform: Tamil has no case ── */
+.earlyyy-section--tamil .earlyyy-eyebrow,
+.earlyyy-section--tamil .earlyyy-chapter-label,
+.earlyyy-section--tamil .earlyyy-img-cat,
+.earlyyy-section--tamil .earlyyy-modal-cat,
+.earlyyy-section--tamil .earlyyy-viewmore-btn,
+.earlyyy-section--tamil .earlyyy-modal-nav {
+  text-transform: none;
+}
+
+/* ── Font sizes: Tamil glyphs render optically smaller than Latin ── */
+.earlyyy-section--tamil .earlyyy-title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700;
+}
+
+.earlyyy-section--tamil .earlyyy-slide-title {
+  font-size: clamp(1.55rem, 2.4vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.earlyyy-section--tamil .earlyyy-slide-tagline {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.65;
+}
+
+.earlyyy-section--tamil .earlyyy-slide-body {
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 2.05;
+}
+
+.earlyyy-section--tamil .earlyyy-quote p {
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.9;
+}
+
+.earlyyy-section--tamil .earlyyy-trait {
+  font-size: 0.8rem;
+  line-height: 1.75;
+}
+
+.earlyyy-section--tamil .earlyyy-modal-title {
+  font-size: clamp(1.55rem, 3vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.earlyyy-section--tamil .earlyyy-modal-para {
+  font-size: 0.88rem;
+  line-height: 2.05;
+}
+
+.earlyyy-section--tamil .earlyyy-eyebrow {
+  font-size: 0.62rem;
+  font-weight: 600;
+}
+
+.earlyyy-section--tamil .earlyyy-subtitle {
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+.earlyyy-section--tamil .earlyyy-chapter-label {
+  font-size: 0.58rem;
+  font-weight: 600;
+}
+
+.earlyyy-section--tamil .earlyyy-viewmore-btn {
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.earlyyy-section--tamil .earlyyy-modal-nav {
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+/* ── Quote block: remove left-quote mark (punctuation mismatch) ── */
+.earlyyy-section--tamil .earlyyy-quote-mark {
+  display: none;
+}
+
+.earlyyy-section--tamil .earlyyy-quote {
+  padding-left: 1.2rem;
+}
+
+/* ── Image panel: cap height so Tamil's taller text panel
+      doesn't balloon the image column ── */
+.earlyyy-section--tamil .earlyyy-image-panel {
+  max-height: 580px;
+  align-self: center;     /* vertically centre within the taller grid row */
+}
+
+.earlyyy-section--tamil .earlyyy-image-panel img {
+  object-position: center center;
+}
+
+/* ── Responsive 1024px ── */
+@media (max-width: 1024px) {
+  .earlyyy-section--tamil .earlyyy-slide-title    { font-size: 1.75rem; line-height: 1.35; }
+  .earlyyy-section--tamil .earlyyy-slide-tagline  { font-size: 0.88rem; }
+  .earlyyy-section--tamil .earlyyy-slide-body     { font-size: 0.82rem; line-height: 2; }
+  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.86rem; }
+  .earlyyy-section--tamil .earlyyy-modal-title    { font-size: 1.75rem; }
+  .earlyyy-section--tamil .earlyyy-modal-para     { font-size: 0.84rem; line-height: 2; }
+}
+
+/* ── Responsive 768px ── */
+@media (max-width: 768px) {
+  .earlyyy-section--tamil .earlyyy-title          { font-size: 2.2rem; }
+  .earlyyy-section--tamil .earlyyy-slide-title    { font-size: 1.85rem; line-height: 1.38; }
+  .earlyyy-section--tamil .earlyyy-slide-tagline  { font-size: 0.86rem; line-height: 1.7; }
+  .earlyyy-section--tamil .earlyyy-slide-body     { font-size: 0.83rem; line-height: 2; }
+  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.85rem; line-height: 1.9; }
+  .earlyyy-section--tamil .earlyyy-modal-title    { font-size: 1.55rem; }
+  .earlyyy-section--tamil .earlyyy-modal-para     { font-size: 0.83rem; line-height: 2; }
+  .earlyyy-section--tamil .earlyyy-trait          { font-size: 0.78rem; }
+}
+
+/* ── Responsive 425px ── */
+@media (max-width: 425px) {
+  .earlyyy-section--tamil .earlyyy-eyebrow        { font-size: 0.52rem; }
+  .earlyyy-section--tamil .earlyyy-title          { font-size: 1.8rem; line-height: 1.3; }
+  .earlyyy-section--tamil .earlyyy-subtitle       { font-size: 0.72rem; line-height: 1.7; }
+  .earlyyy-section--tamil .earlyyy-slide-title    { font-size: 1.42rem; line-height: 1.42; }
+  .earlyyy-section--tamil .earlyyy-slide-tagline  { font-size: 0.76rem; line-height: 1.72; }
+  .earlyyy-section--tamil .earlyyy-slide-body     { font-size: 0.75rem; line-height: 1.95; }
+  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.75rem; line-height: 1.85; }
+  .earlyyy-section--tamil .earlyyy-trait          { font-size: 0.72rem; line-height: 1.72; }
+  .earlyyy-section--tamil .earlyyy-modal-title    { font-size: 1.28rem; line-height: 1.4; }
+  .earlyyy-section--tamil .earlyyy-modal-para     { font-size: 0.75rem; line-height: 1.95; }
+  .earlyyy-section--tamil .earlyyy-chapter-label  { font-size: 0.48rem; }
+  .earlyyy-section--tamil .earlyyy-viewmore-btn   { font-size: 0.62rem; }
+  .earlyyy-section--tamil .earlyyy-modal-nav      { font-size: 0.65rem; }
+  .earlyyy-section--tamil .earlyyy-modal-cat      { font-size: 0.5rem; }
 }

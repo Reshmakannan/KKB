@@ -656,3 +656,119 @@
     opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1),
     transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
+
+/* ═══════════════════════════════════════════════════════════
+   Productindustries.css — Tamil Language Overrides
+   ═══════════════════════════════════════════════════════════ */
+
+.pi-section--tamil .pi-title {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: clamp(0.78rem, 1vw, 0.95rem);
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 500;
+}
+
+.pi-section--tamil .pi-subtitle {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: clamp(0.48rem, 0.9vw, 0.78rem);
+  line-height: 1.9;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Slide content ── */
+.pi-section--tamil .pi-section-label {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.pi-section--tamil .pi-heading {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+.pi-section--tamil .pi-heading em {
+  font-style: normal;
+  font-weight: 800;
+  color: var(--clr-gold);
+}
+
+.pi-section--tamil .pi-tagline {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.pi-section--tamil .pi-body {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: clamp(0.78rem, 1.1vw, 0.9rem);
+  line-height: 2.05;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .pi-section--tamil .pi-heading {
+    font-size: 2.8rem;
+    line-height: 1.35;
+  }
+  .pi-section--tamil .pi-body {
+    font-size: 0.82rem;
+    line-height: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .pi-section--tamil .pi-heading {
+    font-size: 2.1rem;
+    line-height: 1.4;
+  }
+  .pi-section--tamil .pi-tagline {
+    font-size: 0.68rem;
+    line-height: 1.65;
+  }
+  .pi-section--tamil .pi-body {
+    font-size: 0.77rem;
+    line-height: 1.95;
+  }
+  .pi-section--tamil .pi-subtitle {
+    font-size: 0.7rem;
+    line-height: 1.85;
+  }
+}
+
+@media (max-width: 425px) {
+  .pi-section--tamil .pi-title {
+    font-size: 0.68rem;
+  }
+  .pi-section--tamil .pi-subtitle {
+    font-size: 0.65rem;
+    line-height: 1.8;
+  }
+  .pi-section--tamil .pi-heading {
+    font-size: 1.65rem;
+    line-height: 1.45;
+  }
+  .pi-section--tamil .pi-tagline {
+    font-size: 0.62rem;
+    line-height: 1.6;
+  }
+  .pi-section--tamil .pi-body {
+    font-size: 0.7rem;
+    line-height: 1.9;
+  }
+  .pi-section--tamil .pi-section-label {
+    font-size: 0.55rem;
+  }
+}

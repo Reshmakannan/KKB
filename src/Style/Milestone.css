@@ -247,7 +247,7 @@
 
 /* ─── Right content panel ── */
 .ci-content {
-  padding:1.25rem 1.7rem 1.25rem;
+  padding:1rem 0.5rem 1.25rem;
   display:flex; flex-direction:column;
   position:relative; background:var(--clr-white);
   overflow:hidden;
@@ -882,4 +882,198 @@
   }
 }
 
+/* ═══════════════════════════════════════════════════════════
+   Tamil Language Overrides  —  .milestones-section--tamil
+   Noto Sans Tamil + Noto Serif Tamil
+═══════════════════════════════════════════════════════════ */
 
+/* ── Globally kill italic ── */
+.milestones-section--tamil * {
+  font-style: normal !important;
+}
+
+/* ── Display / Serif roles ── */
+.milestones-section--tamil .milestones-title,
+.milestones-section--tamil .ci-visual-title,
+.milestones-section--tamil .ci-title,
+.milestones-section--tamil .ci-num,
+.milestones-section--tamil .ci-stat-val,
+.milestones-section--tamil .nav-counter {
+  font-family: 'Noto Serif Tamil', serif;
+}
+
+/* ── Body / Sans roles ── */
+.milestones-section--tamil .milestones-eyebrow,
+.milestones-section--tamil .milestones-subtitle,
+.milestones-section--tamil .ci-category,
+.milestones-section--tamil .ci-tag,
+.milestones-section--tamil .ci-idx,
+.milestones-section--tamil .ci-body,
+.milestones-section--tamil .ci-stat-lbl,
+.milestones-section--tamil .content-point,
+.milestones-section--tamil .presenter-line,
+.milestones-section--tamil .award-badge,
+.milestones-section--tamil .nav-btn {
+  font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+/* ── Text-transform: Tamil has no case ── */
+.milestones-section--tamil .milestones-eyebrow,
+.milestones-section--tamil .ci-category,
+.milestones-section--tamil .ci-tag,
+.milestones-section--tamil .ci-stat-lbl,
+.milestones-section--tamil .nav-btn,
+.milestones-section--tamil .award-badge {
+  text-transform: none;
+}
+
+/* ── Letter-spacing: Tamil conjuncts must not be pulled apart ── */
+.milestones-section--tamil .milestones-eyebrow,
+.milestones-section--tamil .ci-category,
+.milestones-section--tamil .ci-tag,
+.milestones-section--tamil .ci-stat-lbl,
+.milestones-section--tamil .nav-btn,
+.milestones-section--tamil .award-badge {
+  letter-spacing: 0.03em;
+}
+
+.milestones-section--tamil .milestones-subtitle,
+.milestones-section--tamil .ci-body,
+.milestones-section--tamil .content-point,
+.milestones-section--tamil .presenter-line {
+  letter-spacing: 0.01em;
+}
+
+.milestones-section--tamil .milestones-title,
+.milestones-section--tamil .ci-visual-title,
+.milestones-section--tamil .ci-title {
+  letter-spacing: -0.005em;
+}
+
+/* ── Font sizes ── */
+.milestones-section--tamil .milestones-title {
+  font-size: clamp(2.3rem, 4.2vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.milestones-section--tamil .milestones-subtitle {
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+.milestones-section--tamil .milestones-eyebrow {
+  font-size: 0.66rem;
+  font-weight: 600;
+}
+
+.milestones-section--tamil .ci-visual-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.milestones-section--tamil .ci-title {
+  font-size: 1.22rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.milestones-section--tamil .ci-body {
+  font-size: 0.5rem;
+  font-weight: 150;
+  line-height: 2.05;
+}
+
+.milestones-section--tamil .ci-category {
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+
+.milestones-section--tamil .ci-tag {
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+
+.milestones-section--tamil .ci-stat-val {
+  font-size: 1.28rem;
+  font-weight: 700;
+}
+
+.milestones-section--tamil .ci-stat-lbl {
+  font-size: 0.58rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.milestones-section--tamil .content-point {
+  font-size: 0.77rem;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+.milestones-section--tamil .presenter-line {
+  font-size: 0.67rem;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+.milestones-section--tamil .award-badge {
+  font-size: 0.64rem;
+  font-weight: 500;
+}
+
+.milestones-section--tamil .nav-btn {
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.milestones-section--tamil .nav-counter {
+  font-size: 0.88rem;
+}
+
+/* ── Underline on title em — remove since no italic contrast ── */
+.milestones-section--tamil .milestones-title em::after {
+  display: none;
+}
+
+/* ── Responsive 1024px ── */
+@media (max-width: 1024px) {
+  .milestones-section--tamil .milestones-title    { font-size: 2.7rem; }
+  .milestones-section--tamil .ci-visual-title     { font-size: 1.42rem; line-height: 1.38; }
+  .milestones-section--tamil .ci-title            { font-size: 1.1rem;  line-height: 1.42; }
+  .milestones-section--tamil .ci-body             { font-size: 0.77rem; line-height: 2; }
+  .milestones-section--tamil .content-point       { font-size: 0.74rem; line-height: 1.82; }
+  .milestones-section--tamil .ci-stat-val         { font-size: 1.14rem; }
+}
+
+/* ── Responsive 768px ── */
+@media (max-width: 768px) {
+  .milestones-section--tamil .milestones-title    { font-size: 2.1rem;  line-height: 1.3; }
+  .milestones-section--tamil .milestones-subtitle { font-size: 0.88rem; line-height: 1.88; }
+  .milestones-section--tamil .ci-visual-title     { font-size: 1.55rem; line-height: 1.4; }
+  .milestones-section--tamil .ci-title            { font-size: 1.28rem; line-height: 1.42; }
+  .milestones-section--tamil .ci-body             { font-size: 0.84rem; line-height: 2.05; }
+  .milestones-section--tamil .content-point       { font-size: 0.8rem;  line-height: 1.88; }
+  .milestones-section--tamil .presenter-line      { font-size: 0.66rem; line-height: 1.78; }
+  .milestones-section--tamil .nav-btn             { font-size: 0.66rem; }
+}
+
+/* ── Responsive 425px ── */
+@media (max-width: 425px) {
+  .milestones-section--tamil .milestones-title    { font-size: 1.78rem; line-height: 1.35; }
+  .milestones-section--tamil .milestones-subtitle { font-size: 0.78rem; line-height: 1.88; }
+  .milestones-section--tamil .milestones-eyebrow  { font-size: 0.54rem; }
+  .milestones-section--tamil .ci-visual-title     { font-size: 1.2rem;  line-height: 1.42; }
+  .milestones-section--tamil .ci-title            { font-size: 1.04rem; line-height: 1.45; }
+  .milestones-section--tamil .ci-body             { font-size: 0.76rem; line-height: 2; }
+  .milestones-section--tamil .content-point       { font-size: 0.74rem; line-height: 1.9; }
+  .milestones-section--tamil .ci-category         { font-size: 0.54rem; }
+  .milestones-section--tamil .ci-tag              { font-size: 0.54rem; }
+  .milestones-section--tamil .ci-stat-val         { font-size: 1.04rem; }
+  .milestones-section--tamil .ci-stat-lbl         { font-size: 0.52rem; }
+  .milestones-section--tamil .award-badge         { font-size: 0.57rem; }
+  .milestones-section--tamil .presenter-line      { font-size: 0.6rem;  line-height: 1.72; }
+  .milestones-section--tamil .nav-btn             { font-size: 0.62rem; }
+}

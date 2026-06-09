@@ -467,3 +467,102 @@
     flex-wrap: nowrap;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   Awards.css — Tamil Language Overrides
+   ═══════════════════════════════════════════════════════════ */
+
+.awards-section--tamil .awards-eyebrow {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.awards-section--tamil .awards-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(1.9rem, 4.2vw, 3rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.awards-section--tamil .awards-subtitle {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.88rem;
+  line-height: 2.05;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Card text ── */
+.awards-section--tamil .award-card__category {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.58rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.awards-section--tamil .award-card__title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+
+.awards-section--tamil .award-card__subtitle {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.awards-section--tamil .award-card__desc {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.75rem;
+  line-height: 2;
+  font-weight: 400;
+}
+
+/* ── Legend pills ── */
+.awards-section--tamil .legend-pill {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-weight: 500;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .awards-section--tamil .awards-title {
+    font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+    line-height: 1.4;
+  }
+  .awards-section--tamil .award-card__title {
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+  .awards-section--tamil .award-card__subtitle {
+    font-size: 0.64rem;
+  }
+  .awards-section--tamil .award-card__desc {
+    font-size: 0.72rem;
+    line-height: 1.95;
+  }
+}
+
+@media (max-width: 480px) {
+  .awards-section--tamil .award-card__title {
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+  .awards-section--tamil .award-card__category {
+    font-size: 0.55rem;
+  }
+}

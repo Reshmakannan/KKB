@@ -693,3 +693,215 @@
     transform: none;
   }
 }
+
+/* ═══════════════════════════════════════════════
+   SERVICE SECTION - TAMIL TYPOGRAPHY OVERRIDES
+   Add at END of Service.css
+═══════════════════════════════════════════════ */
+
+.service-section--tamil {
+  font-family: "Noto Sans Tamil", "Latha", sans-serif;
+}
+
+/* HEADER LAYOUT */
+
+.service-section--tamil .service-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.service-section--tamil .service-header__left {
+  width: 100%;
+}
+
+.service-section--tamil .service-header__eyebrow {
+  font-size: 0.85rem;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.service-section--tamil .service-header__title {
+  font-family: "Noto Serif Tamil", serif;
+  font-size: clamp(3rem, 5vw, 4.6rem);
+  line-height: 1.35;
+  font-weight: 700;
+  max-width: 900px;
+}
+
+.service-section--tamil .service-header__title em {
+  font-style: normal;
+  color: var(--clr-gold);
+}
+
+.service-section--tamil .service-header__desc {
+  width: 100%;
+  max-width: 850px;
+
+  margin-top: 0.5rem;
+
+  font-size: 1rem;
+  line-height: 2.1;
+
+  text-align: left;
+
+  color: rgba(255, 248, 230, 0.78);
+}
+
+/* TAGS */
+
+.service-section--tamil .sv-card__tag {
+  font-size: 0.72rem;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.6;
+}
+
+/* FEATURE CARD */
+
+.service-section--tamil .sv-card--1 .sv-card__headline {
+  font-family: "Noto Serif Tamil", serif;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 1.5;
+}
+
+.service-section--tamil .sv-card__headline em {
+  font-style: normal;
+}
+
+/* OTHER CARDS */
+
+.service-section--tamil .sv-card--2 .sv-card__headline,
+.service-section--tamil .sv-card--3 .sv-card__headline,
+.service-section--tamil .sv-card--5 .sv-card__headline {
+  font-family: "Noto Serif Tamil", serif;
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
+/* CARD TEXT */
+
+.service-section--tamil .sv-card__sub {
+  font-size: 0.82rem;
+  line-height: 1.95;
+  margin-top: 0.75rem;
+  color: rgba(255,248,230,0.82);
+}
+
+/* QUOTE CARD */
+
+.service-section--tamil .sv-card--quote {
+  padding: 2rem;
+}
+
+.service-section--tamil .sv-card--quote .sv-quote__mark {
+  font-size: 4rem;
+}
+
+.service-section--tamil .sv-card--quote .sv-quote__text {
+  font-family: "Noto Serif Tamil", serif;
+  font-size: 0.95rem;
+  line-height: 2;
+  font-style: normal;
+}
+
+.service-section--tamil .sv-card--quote .sv-quote__attr {
+  font-size: 0.72rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* CARD HEIGHTS FOR LONGER TAMIL TEXT */
+
+.service-section--tamil .sv-card--2,
+.service-section--tamil .sv-card--3,
+.service-section--tamil .sv-card--5 {
+  min-height: 360px;
+}
+
+.service-section--tamil .sv-card--4 {
+  min-height: 320px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+
+  .service-section--tamil .service-header {
+    gap: 1rem;
+  }
+
+  .service-section--tamil .service-header__title {
+    font-size: 2.5rem;
+    line-height: 1.4;
+  }
+
+  .service-section--tamil .service-header__desc {
+    max-width: 100%;
+    font-size: 0.92rem;
+    line-height: 2;
+  }
+
+  .service-section--tamil .sv-card--1 .sv-card__headline {
+    font-size: 2rem;
+  }
+
+  .service-section--tamil .sv-card--2 .sv-card__headline,
+  .service-section--tamil .sv-card--3 .sv-card__headline,
+  .service-section--tamil .sv-card--5 .sv-card__headline {
+    font-size: 1.1rem;
+  }
+
+  .service-section--tamil .sv-card__sub {
+    font-size: 0.8rem;
+    line-height: 1.85;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 425px) {
+
+  .service-section--tamil .service-header__eyebrow {
+    font-size: 0.7rem;
+  }
+
+  .service-section--tamil .service-header__title {
+    font-size: 2rem;
+    line-height: 1.45;
+  }
+
+  .service-section--tamil .service-header__desc {
+    font-size: 0.85rem;
+    line-height: 1.9;
+  }
+
+  .service-section--tamil .sv-card--1 .sv-card__headline {
+    font-size: 1.7rem;
+    line-height: 1.5;
+  }
+
+  .service-section--tamil .sv-card--2 .sv-card__headline,
+  .service-section--tamil .sv-card--3 .sv-card__headline,
+  .service-section--tamil .sv-card--5 .sv-card__headline {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .service-section--tamil .sv-card__sub {
+    font-size: 0.78rem;
+    line-height: 1.8;
+  }
+
+  .service-section--tamil .sv-card--quote .sv-quote__text {
+    font-size: 0.85rem;
+    line-height: 1.85;
+  }
+}

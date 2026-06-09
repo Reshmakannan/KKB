@@ -694,108 +694,120 @@
 }
 
 /* ═══════════════════════════════════════════════════════════
-   TAMIL LANGUAGE OVERRIDES
+   TAMIL HERO FINAL OVERRIDE
    ═══════════════════════════════════════════════════════════ */
 
-/* ─── Add to <head> in index.html ───────────────────────────
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600;700&family=Noto+Sans+Tamil:wght@300;400;500;600&display=swap" rel="stylesheet" />
-─────────────────────────────────────────────────────────── */
-
-.hero--tamil .hero__honorific {
-  font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: clamp(0.64rem, 1.2vw, 0.76rem);
-  font-weight: 500;
-  letter-spacing: 0;
-  line-height: 1.6;
-  text-transform: none;
+.hero--ta .hero__content{
+  max-width: 850px !important;
+  padding-bottom: 1rem !important;
 }
 
-.hero--tamil .hero__title {
-  font-family: 'Noto Serif Tamil', serif;
-  font-weight: 700;
-  font-size: clamp(1.75rem, 4.2vw, 3.8rem);
-  line-height: 1.2;
-  letter-spacing: 0;
-  white-space: normal !important;   /* override all breakpoint nowrap */
+.hero--ta .hero__honorific{
+  font-family: "Noto Serif Tamil","Latha",serif !important;
+  font-size: 0.8rem !important;
+  letter-spacing: 0.05em !important;
+  text-transform: none !important;
 }
 
-.hero--tamil .hero__title em {
-  font-style: normal;
-  font-weight: 700;
+.hero--ta .hero__title{
+  font-family: "Noto Serif Tamil","Latha",serif !important;
+  font-size: clamp(1.8rem,3.8vw,3.2rem) !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  font-weight: 700 !important;
+  max-width: 900px !important;
+  margin: 0 auto 0.8rem !important;
 }
 
-.hero--tamil .hero__role {
-  font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: clamp(0.68rem, 1.3vw, 0.82rem);
-  font-weight: 500;
-  letter-spacing: 0;
-  line-height: 1.5;
-  text-transform: none;
+.hero--ta .hero__title em{
+  font-style: normal !important;
 }
 
-.hero--tamil .hero__description {
-  font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: clamp(0.84rem, 1.5vw, 0.96rem);
-  font-weight: 400;
-  line-height: 2;
-  letter-spacing: 0;
-  max-width: 520px;
-  -webkit-line-clamp: 3;
+.hero--ta .hero__roles{
+  gap: 0.35rem 0.7rem !important;
+  margin-bottom: 0.9rem !important;
 }
 
-.hero--tamil .hero__cta span {
-  font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0;
-  text-transform: none;
+.hero--ta .hero__role{
+  font-family: "Noto Sans Tamil","Latha",sans-serif !important;
+  font-size: 0.82rem !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
 }
 
-.hero--tamil .hero__side-text {
-  font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: 0.58rem;
-  font-weight: 500;
-  letter-spacing: 0;
-  line-height: 1.8;
-  text-transform: none;
+.hero--ta .hero__role-sep{
+  font-size: 0.75rem !important;
 }
 
-.hero--tamil .hero__scroll-label {
-  font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: 0.5rem;
-  letter-spacing: 0;
+.hero--ta .hero__divider{
+  margin-bottom: 0.9rem !important;
 }
 
-/* ── Tamil 768px ── */
-@media (max-width: 768px) {
-  .hero--tamil .hero__title {
-    font-size: clamp(1.9rem, 6vw, 2.8rem);
-    white-space: normal !important;
+.hero--ta .hero__description{
+  font-family: "Noto Sans Tamil","Latha",sans-serif !important;
+  max-width: 580px !important;
+  font-size: 0.92rem !important;
+  line-height: 1.9 !important;
+  color: rgba(255,248,230,0.8) !important;
+
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 3 !important;
+  overflow: hidden !important;
+}
+
+.hero--ta .hero__cta-wrap{
+  opacity: 1 !important;
+}
+
+.hero--ta .hero__cta{
+  font-family: "Noto Sans Tamil","Latha",sans-serif !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.04em !important;
+  text-transform: none !important;
+}
+
+/* TABLET */
+
+@media (max-width:768px){
+
+  .hero--ta .hero__title{
+    font-size: 2rem !important;
   }
 
-  .hero--tamil .hero__description {
-    font-size: 0.82rem;
-    max-width: 420px;
+  .hero--ta .hero__description{
+    font-size: 0.84rem !important;
+    max-width: 440px !important;
+  }
+
+  .hero--ta .hero__cta{
+    font-size: 0.68rem !important;
   }
 }
 
-/* ── Tamil 425px ── */
-@media (max-width: 425px) {
-  .hero--tamil .hero__title {
-    font-size: clamp(1.65rem, 7.5vw, 2.1rem);
-    white-space: normal !important;
-    line-height: 1.2;
+/* MOBILE */
+
+@media (max-width:425px){
+
+  .hero--ta .hero__title{
+    font-size: 1.45rem !important;
+    line-height: 1.25 !important;
   }
 
-  .hero--tamil .hero__description {
-    font-size: 0.76rem;
-    max-width: 340px;
-    -webkit-line-clamp: 3;
+  .hero--ta .hero__honorific{
+    font-size: 0.6rem !important;
   }
 
-  .hero--tamil .hero__role {
-    font-size: 0.58rem;
+  .hero--ta .hero__role{
+    font-size: 0.62rem !important;
+  }
+
+  .hero--ta .hero__description{
+    font-size: 0.78rem !important;
+    max-width: 320px !important;
+  }
+
+  .hero--ta .hero__cta{
+    font-size: 0.62rem !important;
   }
 }

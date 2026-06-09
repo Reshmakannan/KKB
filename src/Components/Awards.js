@@ -18,18 +18,18 @@ import templeImg       from '../Assets/Service7.jpg';
 
 // Core Structural Map Array (Maintains functional logic, asset maps and theme accents)
 const AWARDS_STRUCTURAL_BLUEPRINT = [
-  { id: 1, key: 'feeConcession',      catKey: 'educational',       icon: '🎓', accent: '#F4C764', image: eduAward1Img },
-  { id: 2, key: 'teacherGratuity',    catKey: 'educational',       icon: '🎓', accent: '#C9942A', image: eduAward2Img },
-  { id: 3, key: 'aruseva',            catKey: 'community',         icon: '🤝', accent: '#8B1A1A', image: communityImg },
-  { id: 4, key: 'dialysisUnit',       catKey: 'community',         icon: '🤝', accent: '#F4C764', image: bizLeadImg },
-  { id: 5, key: 'bniBeacon',          catKey: 'business',          icon: '🏆', accent: '#C9942A', image: pubRecogImg },
-  { id: 6, key: 'balusamyCo',         catKey: 'business',          icon: '🏆', accent: '#F4C764', image: honoraryImg },
-  { id: 7, key: 'limcaBook',          catKey: 'worldRecord',       icon: '🌍', accent: '#8B1A1A', image: limcaImg },
-  { id: 8, key: 'asianBook',          catKey: 'worldRecord',       icon: '🌍', accent: '#C9942A', image: asianImg },
-  { id: 9, key: 'roleModel',          catKey: 'honorary',          icon: '✦',  accent: '#F4C764', image: tamilanImg },
-  { id: 10, key: 'rajagopuram',       catKey: 'honorary',          icon: '✦',  accent: '#8B1A1A', image: bniBadgeImg },
-  { id: 11, key: 'canadaGrant',       catKey: 'tamilContribution', icon: '📖',  accent: '#C9942A', image: dialysisImg },
-  { id: 12, key: 'politicalEminence', catKey: 'communityLead',     icon: '🌟',  accent: '#F4C764', image: templeImg }
+  { id: 1,  key: 'feeConcession',      catKey: 'educational',       icon: '🎓', accent: '#F4C764', image: eduAward1Img },
+  { id: 2,  key: 'teacherGratuity',    catKey: 'educational',       icon: '🎓', accent: '#C9942A', image: eduAward2Img },
+  { id: 3,  key: 'aruseva',            catKey: 'community',         icon: '🤝', accent: '#8B1A1A', image: communityImg },
+  { id: 4,  key: 'dialysisUnit',       catKey: 'community',         icon: '🤝', accent: '#F4C764', image: bizLeadImg },
+  { id: 5,  key: 'bniBeacon',          catKey: 'business',          icon: '🏆', accent: '#C9942A', image: pubRecogImg },
+  { id: 6,  key: 'balusamyCo',         catKey: 'business',          icon: '🏆', accent: '#F4C764', image: honoraryImg },
+  { id: 7,  key: 'limcaBook',          catKey: 'worldRecord',       icon: '🌍', accent: '#8B1A1A', image: limcaImg },
+  { id: 8,  key: 'asianBook',          catKey: 'worldRecord',       icon: '🌍', accent: '#C9942A', image: asianImg },
+  { id: 9,  key: 'roleModel',          catKey: 'honorary',          icon: '✦',  accent: '#F4C764', image: tamilanImg },
+  { id: 10, key: 'rajagopuram',        catKey: 'honorary',          icon: '✦',  accent: '#8B1A1A', image: bniBadgeImg },
+  { id: 11, key: 'canadaGrant',        catKey: 'tamilContribution', icon: '📖', accent: '#C9942A', image: dialysisImg },
+  { id: 12, key: 'politicalEminence',  catKey: 'communityLead',     icon: '🌟', accent: '#F4C764', image: templeImg },
 ];
 
 // Configuration for Bottom Filter Footer (Static Category Mapping keys)
@@ -37,7 +37,7 @@ const LEGEND_FILTER_KEYS = ['educational', 'community', 'business', 'worldRecord
 
 export default function Awards() {
   const trackRef = useRef(null);
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const awardsCopy = t.awardsSection;
 
   const [isPaused, setIsPaused] = useState(false);
@@ -46,28 +46,28 @@ export default function Awards() {
   /* ── Structural Assembly combining Translation Assets ── */
   const localizedAwards = useMemo(() => {
     const itemsCopy = awardsCopy?.items || {};
-    const catsCopy = awardsCopy?.categories || {};
+    const catsCopy  = awardsCopy?.categories || {};
 
     return AWARDS_STRUCTURAL_BLUEPRINT.map((struct) => {
       const copy = itemsCopy[struct.key] || {};
       return {
-        id: struct.id,
-        category: catsCopy[struct.catKey] || '',
+        id:          struct.id,
+        category:    catsCopy[struct.catKey] || '',
         categoryIcon: struct.icon,
-        accent: struct.accent,
-        image: struct.image,
-        title: copy.title || '',
-        subtitle: copy.subtitle || '',
+        accent:      struct.accent,
+        image:       struct.image,
+        title:       copy.title       || '',
+        subtitle:    copy.subtitle    || '',
         description: copy.description || '',
-        year: copy.year || ''
+        year:        copy.year        || '',
       };
     });
   }, [awardsCopy]);
 
   // Duplicate structured list for seamless infinite marquee execution loops
-  const marqueeBufferCollection = useMemo(() => {
-    return [...localizedAwards, ...localizedAwards];
-  }, [localizedAwards]);
+  const marqueeBufferCollection = useMemo(() => (
+    [...localizedAwards, ...localizedAwards]
+  ), [localizedAwards]);
 
   // Pause marquee ticker animations on desktop interactive hooks
   const handleMouseEnter = (compositeId) => {
@@ -94,9 +94,12 @@ export default function Awards() {
   };
 
   return (
-    <section className="awards-section" id="awards">
+    <section
+      className={`awards-section ${lang === 'ta' ? 'awards-section--tamil' : ''}`}
+      id="awards"
+    >
       {/* ── Background atmosphere ── */}
-      <div className="awards-bg-glow awards-glow-left" aria-hidden="true" />
+      <div className="awards-bg-glow awards-glow-left"  aria-hidden="true" />
       <div className="awards-bg-glow awards-glow-right" aria-hidden="true" />
 
       {/* ── Header ── */}
@@ -116,7 +119,7 @@ export default function Awards() {
       {/* ── Slider Viewport ── */}
       <div className="awards-slider-viewport">
         {/* Mirror masking overlays */}
-        <div className="awards-fade awards-fade-left" aria-hidden="true" />
+        <div className="awards-fade awards-fade-left"  aria-hidden="true" />
         <div className="awards-fade awards-fade-right" aria-hidden="true" />
 
         <div
@@ -151,7 +154,6 @@ export default function Awards() {
                       <div className="placeholder-grid" />
                     </div>
                   )}
-                  {/* gradient overlay */}
                   <div className="award-card__overlay" aria-hidden="true" />
                 </div>
 

@@ -624,3 +624,159 @@
   }
 }
 
+/* ═══════════════════════════════════════════════
+   BUSINESS HIGHLIGHT — TAMIL TYPOGRAPHY FIX
+   ═══════════════════════════════════════════════ */
+
+.business-highlight--ta {
+  font-family: "Noto Sans Tamil", "Latha", sans-serif;
+}
+
+/* Eyebrow */
+.business-highlight--ta .business-highlight__eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  line-height: 1.6;
+}
+
+/* Main title */
+.business-highlight--ta .business-highlight__title {
+  font-family: "Noto Serif Tamil", "Latha", serif;
+  font-size: clamp(2rem, 3.8vw, 3.3rem);
+  line-height: 1.35;
+  letter-spacing: 0;
+  max-width: 700px;
+  margin-bottom: 1.5rem;
+}
+
+/* Label */
+.business-highlight--ta .business-highlight__label {
+  font-size: 0.82rem;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.5;
+}
+
+/* Headline */
+.business-highlight--ta .business-highlight__headline {
+  font-family: "Noto Serif Tamil", "Latha", serif;
+  font-size: clamp(1.35rem, 2vw, 1.9rem);
+  line-height: 1.45;
+  margin-bottom: 1rem;
+}
+
+/* Description */
+.business-highlight--ta .business-highlight__description {
+  font-size: 0.95rem;
+  line-height: 2;
+  max-width: 580px;
+  letter-spacing: 0;
+}
+
+/* Stat box */
+.business-highlight--ta .business-highlight__stat strong {
+  font-size: 1.8rem;
+}
+
+.business-highlight--ta .business-highlight__stat span {
+  font-size: 0.78rem;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.5;
+}
+
+/* Card title */
+.business-highlight--ta .business-highlight__card-body h4 {
+  font-family: "Noto Serif Tamil", "Latha", serif;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
+}
+
+/* Card description */
+.business-highlight--ta .business-highlight__card-body p {
+  font-size: 0.85rem;
+  line-height: 1.9;
+  letter-spacing: 0;
+}
+
+/* Card footer */
+.business-highlight--ta .business-highlight__card-footer span {
+  font-size: 0.7rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Bigger card for Tamil text */
+.business-highlight--ta .business-highlight__card {
+  min-height: 430px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+
+  .business-highlight--ta .business-highlight__title {
+    font-size: 2.3rem;
+    line-height: 1.4;
+  }
+
+  .business-highlight--ta .business-highlight__headline {
+    font-size: 1.25rem;
+  }
+
+  .business-highlight--ta .business-highlight__description {
+    font-size: 0.88rem;
+    line-height: 1.9;
+  }
+
+  .business-highlight--ta .business-highlight__card {
+    min-height: 420px;
+  }
+
+  .business-highlight--ta .business-highlight__card-body p {
+    font-size: 0.8rem;
+    line-height: 1.8;
+  }
+}
+
+/* Mobile */
+@media (max-width: 425px) {
+
+  .business-highlight--ta .business-highlight__title {
+    font-size: 1.8rem;
+    line-height: 1.4;
+  }
+
+  .business-highlight--ta .business-highlight__eyebrow {
+    font-size: 0.7rem;
+  }
+
+  .business-highlight--ta .business-highlight__headline {
+    font-size: 1.15rem;
+    line-height: 1.45;
+  }
+
+  .business-highlight--ta .business-highlight__description {
+    font-size: 0.82rem;
+    line-height: 1.85;
+  }
+
+  .business-highlight--ta .business-highlight__card {
+    min-height: auto;
+  }
+
+  .business-highlight--ta .business-highlight__card-body h4 {
+    font-size: 1.05rem;
+  }
+
+  .business-highlight--ta .business-highlight__card-body p {
+    font-size: 0.78rem;
+    line-height: 1.8;
+  }
+
+  .business-highlight--ta .business-highlight__card-footer span {
+    font-size: 0.65rem;
+  }
+}

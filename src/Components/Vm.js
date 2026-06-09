@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef } from "react";
 import "../Style/Vm.css";
 import { useLanguage } from "../Context/Languagecontext";
 
@@ -10,16 +10,16 @@ export default function Vm() {
 
   const CARDS = [
     {
-      id: 'vision',
-      mod: 'vm-card--vision',
-      icon: '👁',
+      id: "vision",
+      mod: "vm-card--vision",
+      icon: "👁",
       label: vm.cards.vision.label,
       text: vm.cards.vision.text,
     },
     {
-      id: 'mission',
-      mod: 'vm-card--mission',
-      icon: '◎',
+      id: "mission",
+      mod: "vm-card--mission",
+      icon: "◎",
       label: vm.cards.mission.label,
       text: vm.cards.mission.text,
     },
@@ -29,24 +29,24 @@ export default function Vm() {
     const section = sectionRef.current;
     if (!section) return;
 
-    const cards = section.querySelectorAll('.vm-card');
-    const circles = section.querySelectorAll('.vm-circle');
-    const arcs = section.querySelectorAll('.vm-arc');
+    const cards = section.querySelectorAll(".vm-card");
+    const circles = section.querySelectorAll(".vm-circle");
+    const arcs = section.querySelectorAll(".vm-arc");
     const headers = section.querySelectorAll(
-      '.vm-header__eyebrow, .vm-header__title, .vm-header__rule'
+      ".vm-header__eyebrow, .vm-header__title, .vm-header__rule",
     );
 
     const reset = () => {
       [...cards, ...circles, ...arcs, ...headers].forEach((el) => {
-        el.style.animationName = 'none';
-        el.style.opacity = '';
+        el.style.animationName = "none";
+        el.style.opacity = "";
       });
     };
 
     const trigger = () => {
       [...cards, ...circles, ...arcs, ...headers].forEach((el) => {
         void el.offsetWidth;
-        el.style.animationName = '';
+        el.style.animationName = "";
       });
     };
 
@@ -57,7 +57,7 @@ export default function Vm() {
           requestAnimationFrame(() => requestAnimationFrame(trigger));
         }
       },
-      { threshold: 0.15 }
+      { threshold: 0.15 },
     );
 
     observer.observe(section);
@@ -65,8 +65,11 @@ export default function Vm() {
   }, []);
 
   return (
-    <section className="vm-section" ref={sectionRef} aria-label="Vision and Mission">
-
+    <section
+      className={`vm-section ${t.lang === "ta" ? "vm-section--tamil" : ""}`}
+      ref={sectionRef}
+      aria-label="Vision and Mission"
+    >
       <div className="vm-bg-ornament" aria-hidden="true" />
 
       <header className="vm-header">

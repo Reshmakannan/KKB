@@ -967,3 +967,171 @@
     display: none;
   }
 }
+
+/* ==========================================================
+   TAMIL VERSION
+========================================================== */
+
+.ach-section--tamil {
+  --ta-heading: "Noto Serif Tamil", serif;
+  --ta-body: "Noto Sans Tamil", sans-serif;
+}
+
+/* Header */
+
+.ach-section--tamil .ach-eyebrow {
+  font-family: var(--ta-body);
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ach-section--tamil .ach-title {
+  font-family: var(--ta-heading);
+  font-size: clamp(2.5rem, 4vw, 4.2rem);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+
+.ach-section--tamil .ach-title span {
+  font-style: normal;
+}
+
+.ach-section--tamil .ach-subtitle {
+  font-family: var(--ta-body);
+  font-size: 1rem;
+  line-height: 2.1;
+  max-width: 750px;
+  color: rgba(255,248,230,0.72);
+}
+
+/* Trophy Name */
+
+.ach-section--tamil .ach-namecard-name {
+  font-family: var(--ta-heading);
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.ach-section--tamil .ach-namecard-role {
+  font-family: var(--ta-body);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+/* Cards */
+
+.ach-section--tamil .ach-card-category {
+  font-family: var(--ta-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+}
+
+.ach-section--tamil .ach-card-highlight {
+  font-family: var(--ta-body);
+  font-size: 0.68rem;
+}
+
+.ach-section--tamil .ach-card-title {
+  font-family: var(--ta-heading);
+  font-size: 1.15rem;
+  line-height: 1.8;
+  margin-bottom: 0.35rem;
+}
+
+.ach-section--tamil .ach-card-tagline {
+  font-family: var(--ta-body);
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  line-height: 1.7;
+}
+
+.ach-section--tamil .ach-card-desc {
+  font-family: var(--ta-body);
+  font-size: 0.92rem;
+  line-height: 2.05;
+  color: rgba(255,248,230,0.78);
+}
+
+/* Orbit Labels */
+
+.ach-section--tamil .ach-orbit-icon::after {
+  font-family: var(--ta-body);
+  font-size: 0.72rem;
+  letter-spacing: 0;
+  text-transform: none;
+  padding: 5px 10px;
+}
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 768px) {
+
+  .ach-section--tamil .ach-title {
+    font-size: 2.6rem;
+    line-height: 1.4;
+  }
+
+  .ach-section--tamil .ach-subtitle {
+    font-size: 0.95rem;
+    line-height: 2;
+  }
+
+  .ach-section--tamil .ach-card-title {
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+
+  .ach-section--tamil .ach-card-desc {
+    font-size: 0.88rem;
+    line-height: 1.95;
+  }
+
+  .ach-section--tamil .ach-namecard-name {
+    font-size: 1.05rem;
+  }
+}
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 425px) {
+
+  .ach-section--tamil .ach-title {
+    font-size: 2rem;
+    line-height: 1.45;
+  }
+
+  .ach-section--tamil .ach-subtitle {
+    font-size: 0.9rem;
+    line-height: 1.95;
+  }
+
+  .ach-section--tamil .ach-card-title {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .ach-section--tamil .ach-card-tagline {
+    font-size: 0.72rem;
+  }
+
+  .ach-section--tamil .ach-card-desc {
+    font-size: 0.84rem;
+    line-height: 1.9;
+  }
+
+  .ach-section--tamil .ach-namecard-name {
+    font-size: 0.95rem;
+  }
+
+  .ach-section--tamil .ach-namecard-role {
+    font-size: 0.72rem;
+  }
+}

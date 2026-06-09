@@ -20,7 +20,10 @@ const Hero = () => {
   }, [lang]); // re-run when lang changes
 
   return (
-    <section className="hero hero--loaded" ref={heroRef}>
+    <section
+  className={`hero hero--loaded ${lang === "ta" ? "hero--ta" : ""}`}
+  ref={heroRef}
+>
       {/* ── Background Image Layer ── */}
       <div className="hero__bg-wrap">
         <div

@@ -1,0 +1,144 @@
+/* ═══════════════════════════════════════════════════════════
+   HERO.TAMIL.CSS — Premium Tamil Typography Override
+   Import AFTER Hero.css in Hero.jsx
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Tamil Web Font Import ──────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@400;500;600;700&family=Catamaran:wght@300;400;500;600&display=swap');
+
+/*
+  Font roles:
+  - Baloo Thambi 2  → display / title  (mirrors Cormorant Garamond's presence)
+  - Catamaran       → body / UI labels (mirrors Jost's clean geometry)
+*/
+
+/* ─── Tamil Root Tokens ──────────────────────────────────── */
+:root[lang="ta"],
+[lang="ta"] {
+  --font-tamil-display: 'Baloo Thambi 2', 'Latha', serif;
+  --font-tamil-body:    'Catamaran', 'Arial Unicode MS', sans-serif;
+}
+
+/* ─── Scope: apply only when lang="ta" is on a parent ───── */
+[lang="ta"] .hero__honorific,
+[lang="ta"] .hero__side-text,
+[lang="ta"] .hero__role,
+[lang="ta"] .hero__scroll-label,
+[lang="ta"] .hero__cta span,
+[lang="ta"] .hero__description {
+  font-family: var(--font-tamil-body, 'Catamaran', sans-serif);
+}
+
+[lang="ta"] .hero__title {
+  font-family: var(--font-tamil-display, 'Baloo Thambi 2', serif);
+}
+
+/* ─── Honorific ──────────────────────────────────────────── */
+[lang="ta"] .hero__honorific {
+  font-size: clamp(0.65rem, 1.2vw, 0.78rem);
+  font-weight: 500;
+  letter-spacing: 0.12em;        /* Tamil glyphs are wider — tighten tracking */
+  text-transform: none;          /* Never uppercase Tamil — breaks glyph forms */
+  line-height: 1.5;
+}
+
+/* ─── Main Title ─────────────────────────────────────────── */
+[lang="ta"] .hero__title {
+  font-size: clamp(1.8rem, 5.6vw, 4.4rem);
+  font-weight: 700;
+  line-height: 1.15;             /* Tamil descenders need more breathing room */
+  letter-spacing: 0.02em;
+  word-break: keep-all;
+}
+
+[lang="ta"] .hero__title em {
+  font-style: normal;            /* Italic has no meaning in Tamil script */
+  font-weight: 700;
+}
+
+/* ─── Role Labels ────────────────────────────────────────── */
+[lang="ta"] .hero__role {
+  font-size: clamp(0.68rem, 1.3vw, 0.82rem);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  line-height: 1.4;
+}
+
+/* ─── Description ────────────────────────────────────────── */
+[lang="ta"] .hero__description {
+  font-size: clamp(0.82rem, 1.5vw, 0.94rem);
+  font-weight: 400;
+  line-height: 1.9;              /* Tamil script needs generous line-height */
+  letter-spacing: 0.01em;
+  word-spacing: 0.05em;
+}
+
+/* ─── Side Text ──────────────────────────────────────────── */
+[lang="ta"] .hero__side-text {
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: none;
+  line-height: 1.6;
+}
+
+/* ─── Scroll Label ───────────────────────────────────────── */
+[lang="ta"] .hero__scroll-label {
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  text-transform: none;
+}
+
+/* ─── CTA Button Text ────────────────────────────────────── */
+[lang="ta"] .hero__cta span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: none;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   1024px
+   ═══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  [lang="ta"] .hero__title {
+    font-size: clamp(2.6rem, 5.2vw, 3.9rem);
+    line-height: 1.18;
+  }
+  [lang="ta"] .hero__role       { font-size: 0.72rem; }
+  [lang="ta"] .hero__description { font-size: 0.84rem; line-height: 1.85; }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   768px
+   ═══════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  [lang="ta"] .hero__title {
+    font-size: clamp(2.1rem, 7.5vw, 3.1rem);
+    line-height: 1.2;
+  }
+  [lang="ta"] .hero__honorific  { font-size: 0.6rem; letter-spacing: 0.08em; }
+  [lang="ta"] .hero__role       { font-size: 0.66rem; letter-spacing: 0.04em; }
+  [lang="ta"] .hero__description { font-size: 0.8rem; line-height: 1.82; }
+  [lang="ta"] .hero__cta span   { font-size: 0.66rem; }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   425px
+   ═══════════════════════════════════════════════════════════ */
+@media (max-width: 425px) {
+  [lang="ta"] .hero__title {
+    font-size: clamp(1.65rem, 7.5vw, 2.1rem);
+    line-height: 1.22;
+  }
+  [lang="ta"] .hero__honorific  { font-size: 0.52rem; letter-spacing: 0.06em; }
+  [lang="ta"] .hero__role       { font-size: 0.58rem; letter-spacing: 0.02em; }
+  [lang="ta"] .hero__description {
+    font-size: 0.75rem;
+    line-height: 1.78;
+    max-width: 300px;
+  }
+  [lang="ta"] .hero__cta span   { font-size: 0.62rem; letter-spacing: 0.06em; }
+  [lang="ta"] .hero__scroll-label { font-size: 0.5rem; }
+}

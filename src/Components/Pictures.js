@@ -219,7 +219,7 @@ function Lightbox({ images, index, onClose, onPrev, onNext }) {
 
 /* ─── Main Component ─────────────────────────────────────── */
 export default function Pictures() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage(); 
   const [activeTab, setActiveTab] = useState("all");
   const [page, setPage] = useState(0);
   const [animating, setAnimating] = useState(false);
@@ -273,7 +273,7 @@ export default function Pictures() {
   const gridClass = `picture-grid${animating ? ` picture-grid--exit-${slideDir}` : ""}`;
 
   return (
-    <section className="picture-section">
+     <section className={`picture-section${lang === 'ta' ? ' picture-section--tamil' : ''}`}>
       {/* ── Decorative top rule ── */}
       <div className="picture-rule" aria-hidden="true">
         <span className="picture-rule__line" />

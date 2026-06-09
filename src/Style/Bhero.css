@@ -526,3 +526,234 @@
     height: 50px;
   }
 }
+
+/* ═══════════════════════════════════════════════
+   TAMIL PREMIUM BUSINESS HERO
+   ═══════════════════════════════════════════════ */
+
+.Business-hero--tamil .bh-content{
+  max-width: 1250px;
+  gap: 1.4rem;
+}
+
+/* ─────────────────────────────
+   Eyebrow
+   ───────────────────────────── */
+
+.Business-hero--tamil .bh-eyebrow{
+  gap: .8rem;
+}
+
+.Business-hero--tamil .bh-eyebrow__text{
+  font-size: .8rem;
+  letter-spacing: .08em;
+  font-weight: 500;
+}
+
+.Business-hero--tamil .bh-eyebrow__line{
+  max-width: 60px;
+}
+
+/* ─────────────────────────────
+   Title
+   ───────────────────────────── */
+
+.Business-hero--tamil .bh-title{
+  gap: .30em;
+  margin-bottom: .4rem;
+}
+
+.Business-hero--tamil .bh-title__row{
+  gap: .40em;
+}
+
+.Business-hero--tamil .bh-word{
+  font-family: var(--font-display);
+
+  font-size: clamp(2rem, 4vw, 4rem);
+
+  font-weight: 500;
+
+  line-height: 1.32;
+
+  letter-spacing: -.03em;
+
+  text-rendering: geometricPrecision;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  transform-origin: center;
+}
+
+.Business-hero--tamil.in-view .bh-word{
+  transform: scaleY(.94) scale(1) translateY(0);
+}
+
+.Business-hero--tamil .bh-word--serif{
+  color: var(--clr-gold);
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* ─────────────────────────────
+   Subtitle
+   ───────────────────────────── */
+
+.Business-hero--tamil .bh-subtitle{
+  max-width: 700px;
+
+  margin-top: .8rem;
+
+  font-size: .95rem;
+  font-weight: 300;
+
+  line-height: 2.05;
+
+  letter-spacing: .01em;
+
+  color: rgba(255,248,230,.72);
+}
+
+/* ─────────────────────────────
+   Stats
+   ───────────────────────────── */
+
+.Business-hero--tamil .bh-stats{
+  max-width: 760px;
+  margin-top: .5rem;
+}
+
+.Business-hero--tamil .bh-stat{
+  padding: 0 .5rem;
+}
+
+.Business-hero--tamil .bh-stat__num{
+  font-size: clamp(1.6rem,2.5vw,2rem);
+  font-weight: 600;
+}
+
+.Business-hero--tamil .bh-stat__label{
+  font-size: .66rem;
+  line-height: 1.6;
+
+  letter-spacing: .05em;
+
+  white-space: normal;
+  text-align: center;
+
+  max-width: 140px;
+}
+
+/* ─────────────────────────────
+   1024px
+   ───────────────────────────── */
+
+@media (max-width:1024px){
+
+  .Business-hero--tamil .bh-content{
+    max-width: 900px;
+  }
+
+  .Business-hero--tamil .bh-word{
+    font-size: clamp(1.9rem,4.8vw,3.6rem);
+    line-height: 1.3;
+  }
+
+  .Business-hero--tamil .bh-subtitle{
+    max-width: 650px;
+  }
+}
+
+/* ─────────────────────────────
+   768px
+   ───────────────────────────── */
+
+@media (max-width:768px){
+
+  .Business-hero--tamil .bh-content{
+    padding: 6rem 1.5rem 7rem;
+    gap: 1.2rem;
+  }
+
+  .Business-hero--tamil .bh-title{
+    gap: .2em;
+  }
+
+  .Business-hero--tamil .bh-word{
+    font-size: clamp(1.8rem,6vw,3rem);
+    line-height: 1.28;
+  }
+
+  .Business-hero--tamil .bh-subtitle{
+    max-width: 95%;
+    font-size: .9rem;
+    line-height: 1.95;
+  }
+
+  .Business-hero--tamil .bh-stat__label{
+    font-size: .58rem;
+  }
+}
+
+/* ─────────────────────────────
+   425px
+   ───────────────────────────── */
+
+@media (max-width:425px){
+
+  .Business-hero--tamil .bh-content{
+    padding: 5rem 1rem;
+    gap: 1rem;
+  }
+
+  .Business-hero--tamil .bh-title{
+    gap: .15em;
+  }
+
+  .Business-hero--tamil .bh-title__row{
+    gap: .1em;
+  }
+
+  .Business-hero--tamil .bh-word{
+    font-size: clamp(1.45rem,8vw,2.2rem);
+    line-height: 1.25;
+  }
+
+  .Business-hero--tamil .bh-subtitle{
+    font-size: .82rem;
+    line-height: 1.85;
+  }
+
+  .Business-hero--tamil .bh-stats{
+    max-width: 250px;
+  }
+
+  .Business-hero--tamil .bh-stat__num{
+    font-size: 1.25rem;
+  }
+
+  .Business-hero--tamil .bh-stat__label{
+    font-size: .5rem;
+    letter-spacing: .03em;
+  }
+}
+
+/* ─────────────────────────────
+   Ultra Wide
+   ───────────────────────────── */
+
+@media (min-width:1400px){
+
+  .Business-hero--tamil .bh-content{
+    max-width: 1350px;
+  }
+
+  .Business-hero--tamil .bh-word{
+    font-size: 4.4rem;
+  }
+
+  .Business-hero--tamil .bh-subtitle{
+    max-width: 760px;
+  }
+}

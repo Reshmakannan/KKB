@@ -34,7 +34,7 @@ const Navbar = () => {
       dropdown: t.nav.dropdowns.political,
     },
     { label: t.nav.gallery, href: '/gallery' },
-    { label: t.nav.news, href: '/news' },
+    // { label: t.nav.news, href: '/news' },
   ];
 
   const isActive = (href) => {

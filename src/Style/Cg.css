@@ -911,4 +911,136 @@
   }
 }
 
-  
+  /* ═══════════════════════════════════════════════════════════
+   Cg.css — Tamil Language Overrides
+   ═══════════════════════════════════════════════════════════ */
+
+.cg--tamil .cg__kicker {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.56rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.cg--tamil .cg__title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(1.4rem, 2.6vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.cg--tamil .cg__intro {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.87rem;
+  line-height: 2.05;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* ── Card text ── */
+.cg--tamil .cg__eyebrow-label {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.54rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.cg--tamil .cg__card-title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(1.05rem, 1.9vw, 1.55rem);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+.cg--tamil .cg__desc {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.78rem;
+  line-height: 2.05;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.cg--tamil .cg__hl {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-style: normal;
+  font-size: 0.75rem;
+  line-height: 1.75;
+  font-weight: 600;
+}
+
+.cg--tamil .cg__img-badge {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.56rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-weight: 700;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .cg--tamil .cg__title {
+    font-size: clamp(1.3rem, 2.4vw, 2rem);
+    line-height: 1.4;
+  }
+  .cg--tamil .cg__card-title {
+    font-size: 1.3rem;
+    line-height: 1.45;
+  }
+  .cg--tamil .cg__desc {
+    font-size: 0.76rem;
+    line-height: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .cg--tamil .cg__title {
+    font-size: 1.75rem;
+    line-height: 1.4;
+  }
+  .cg--tamil .cg__intro {
+    font-size: 0.84rem;
+    line-height: 2;
+  }
+  .cg--tamil .cg__card-title {
+    font-size: 1.15rem;
+    line-height: 1.5;
+  }
+  .cg--tamil .cg__desc {
+    font-size: 0.75rem;
+    line-height: 1.95;
+  }
+  .cg--tamil .cg__hl {
+    font-size: 0.7rem;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 425px) {
+  .cg--tamil .cg__title {
+    font-size: 1.5rem;
+    line-height: 1.45;
+  }
+  .cg--tamil .cg__intro {
+    font-size: 0.8rem;
+    line-height: 1.95;
+  }
+  .cg--tamil .cg__eyebrow-label {
+    font-size: 0.5rem;
+  }
+  .cg--tamil .cg__card-title {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+  .cg--tamil .cg__desc {
+    font-size: 0.72rem;
+    line-height: 1.9;
+  }
+  .cg--tamil .cg__hl {
+    font-size: 0.67rem;
+    line-height: 1.7;
+  }
+}

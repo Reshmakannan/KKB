@@ -538,179 +538,158 @@
 
 
 /* ═══════════════════════════════════════════════
-   TAMIL TYPOGRAPHY & LAYOUT FIX
-═══════════════════════════════════════════════ */
+   TAMIL PREMIUM VERSION
+   ═══════════════════════════════════════════════ */
 
-.vm-header__eyebrow[data-lang="ta"] {
+.vm-section--tamil .vm-header__eyebrow{
+  font-family: "Noto Sans Tamil","Latha",sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
   text-transform: none;
-  letter-spacing: 0.05em;
+}
+
+.vm-section--tamil .vm-header__title{
+  font-family: "Noto Serif Tamil","Latha",serif;
+  font-size: clamp(2rem,3vw,3rem);
+  line-height: 1.2;
+  max-width: 700px;
+  margin-inline: auto;
+}
+
+/* Circle */
+
+.vm-section--tamil .vm-circle{
+  width: 170px;
+  height: 170px;
+  gap: 0.25rem;
+}
+
+.vm-section--tamil .vm-circle__icon{
+  font-size: 1.8rem;
+}
+
+.vm-section--tamil .vm-circle__label{
+  font-family: "Noto Sans Tamil","Latha",sans-serif;
   font-size: 0.85rem;
-}
-
-.vm-header__title[data-lang="ta"] {
-  font-size: clamp(2.4rem, 4vw, 4rem);
-  line-height: 1.25;
-  max-width: 900px;
-  margin-inline: auto;
-}
-
-.vm-circle__label[data-lang="ta"] {
-  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
   letter-spacing: 0;
-  line-height: 1.4;
-  text-align: center;
 }
 
-.vm-arc__text[data-lang="ta"] {
-  font-size: 0.95rem;
-  line-height: 2;
-  max-width: 260px;
-  margin-inline: auto;
-  text-align: center;
-  word-break: keep-all;
-}
+/* Card */
 
-/* Increase card height for Tamil */
-.vm-card .vm-arc:has(.vm-arc__text[data-lang="ta"]) {
-  min-height: 340px;
+.vm-section--tamil .vm-arc{
+  min-height: 260px;
   height: auto;
-  padding-bottom: 2.5rem;
+
+  border-radius: 30px;
+
+  padding: 2rem 1.5rem;
+
+  justify-content: center;
 }
 
-/* ─────────────────────────────
-   1024px
-───────────────────────────── */
+.vm-section--tamil .vm-arc__text{
+  font-family: "Noto Sans Tamil","Latha",sans-serif;
 
-@media (max-width: 1024px) {
+  max-width: 180px;
 
-  .vm-header__title[data-lang="ta"] {
-    font-size: 3rem;
-  }
+  margin-inline: auto;
 
-  .vm-arc__text[data-lang="ta"] {
-    font-size: 0.9rem;
-    line-height: 1.9;
-    max-width: 240px;
-  }
+  font-size: 0.78rem;
 
-  .vm-card .vm-arc:has(.vm-arc__text[data-lang="ta"]) {
-    min-height: 320px;
-  }
+  line-height: 1.7;
+
+  letter-spacing: 0;
+
+  text-align: center;
 }
 
-/* ─────────────────────────────
-   768px
-───────────────────────────── */
+/* Desktop */
 
-@media (max-width: 768px) {
+@media (max-width:1024px){
 
-  .vm-header__eyebrow[data-lang="ta"] {
+  .vm-section--tamil .vm-header__title{
+    font-size: 2.5rem;
+  }
+
+  .vm-section--tamil .vm-circle{
+    width: 160px;
+    height: 160px;
+  }
+
+  .vm-section--tamil .vm-arc{
+    min-height: 240px;
+  }
+
+  .vm-section--tamil .vm-arc__text{
+    max-width: 170px;
     font-size: 0.75rem;
   }
-
-  .vm-header__title[data-lang="ta"] {
-    font-size: 2.4rem;
-    line-height: 1.3;
-  }
-
-  .vm-circle__label[data-lang="ta"] {
-    font-size: 0.9rem;
-  }
-
-  .vm-arc__text[data-lang="ta"] {
-    font-size: 0.82rem;
-    line-height: 1.8;
-    max-width: 200px;
-  }
-
-  .vm-card .vm-arc:has(.vm-arc__text[data-lang="ta"]) {
-    min-height: 290px;
-  }
 }
 
-/* ─────────────────────────────
-   425px
-───────────────────────────── */
+/* Tablet */
 
-@media (max-width: 425px) {
+@media (max-width:768px){
 
-  .vm-header__eyebrow[data-lang="ta"] {
-    font-size: 0.65rem;
-    letter-spacing: 0.04em;
+  .vm-section--tamil .vm-header__title{
+    font-size: 2.1rem;
   }
 
-  .vm-header__title[data-lang="ta"] {
-    font-size: 2rem;
-    line-height: 1.25;
-    padding-inline: 0.5rem;
+  .vm-section--tamil .vm-circle{
+    width: 145px;
+    height: 145px;
   }
 
-  .vm-circle__label[data-lang="ta"] {
-    font-size: 0.72rem;
-    line-height: 1.3;
+  .vm-section--tamil .vm-circle__label{
+    font-size: 0.78rem;
   }
 
-  .vm-arc__text[data-lang="ta"] {
-    font-size: 0.82rem;
-    line-height: 1.85;
-    max-width: 100%;
-  }
-
-  .vm-card .vm-arc:has(.vm-arc__text[data-lang="ta"]) {
+  .vm-section--tamil .vm-arc{
     min-height: 220px;
-    padding: 1.5rem 1.2rem;
+  }
+
+  .vm-section--tamil .vm-arc__text{
+    font-size: 0.72rem;
+    max-width: 160px;
   }
 }
 
-.vm-section[data-lang="ta"] .vm-header__eyebrow {
-  font-size: 0.7rem;
-  letter-spacing: 0.04em;
-  font-weight: 500;
-}
+/* Mobile */
 
-.vm-section[data-lang="ta"] .vm-header__title {
-  font-size: clamp(2rem, 3.8vw, 3rem);
-  line-height: 1.22;
-  font-weight: 600;
-  max-width: 850px;
-  margin-inline: auto;
-}
+@media (max-width:425px){
 
-.vm-section[data-lang="ta"] .vm-circle__label {
-  font-size: 0.88rem;
-  line-height: 1.3;
-}
+  .vm-section--tamil .vm-header__eyebrow{
+    font-size: 0.6rem;
+  }
 
-.vm-section[data-lang="ta"] .vm-arc__text {
-  font-size: 0.82rem;
-  line-height: 1.65;
-  max-width: 220px;
-  margin-inline: auto;
-}
-
-/* MOBILE BALANCE */
-@media (max-width: 768px) {
-  .vm-section[data-lang="ta"] .vm-header__title {
-    font-size: 2.2rem;
+  .vm-section--tamil .vm-header__title{
+    font-size: 1.8rem;
     line-height: 1.25;
   }
 
-  .vm-section[data-lang="ta"] .vm-arc__text {
-    font-size: 0.78rem;
-    line-height: 1.6;
-    max-width: 200px;
-  }
-}
-
-@media (max-width: 425px) {
-  .vm-section[data-lang="ta"] .vm-header__title {
-    font-size: 1.9rem;
-    line-height: 1.25;
+  .vm-section--tamil .vm-circle{
+    width: 95px;
+    height: 95px;
   }
 
-  .vm-section[data-lang="ta"] .vm-arc__text {
-    font-size: 0.78rem;
-    line-height: 1.6;
+  .vm-section--tamil .vm-circle__icon{
+    font-size: 1.2rem;
+  }
+
+  .vm-section--tamil .vm-circle__label{
+    font-size: 0.62rem;
+  }
+
+  .vm-section--tamil .vm-arc{
+    min-height: 180px;
+    padding: 1.4rem 1rem;
+    border-radius: 22px;
+  }
+
+  .vm-section--tamil .vm-arc__text{
     max-width: 100%;
+    font-size: 0.76rem;
+    line-height: 1.7;
   }
 }
