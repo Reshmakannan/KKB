@@ -899,3 +899,32 @@
   font-size: 0.66rem;
 }
 
+@media (max-width: 1024px) {
+  .about--visible .about__image-shell {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+
+  .about:hover .about__image-shell {
+    transform: translate3d(0, -4px, 0) rotate(0deg) scale(1.01);
+  }
+}
+
+@media (max-width: 768px) {
+  .about--visible .about__image-shell {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+
+  .about:hover .about__image-shell {
+    transform: translate3d(0, -4px, 0) rotate(0deg) scale(1.01);
+  }
+}
+
+@media (max-width: 425px) {
+  .about--visible .about__image-shell {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+
+  .about:hover .about__image-shell {
+    transform: none;
+  }
+}

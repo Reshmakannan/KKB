@@ -4,10 +4,19 @@ import translations from '../Data/translations.json';
 const LanguageContext = createContext();
 
 export const LanguageProvider = ({ children }) => {
-  const [lang, setLang] = useState('en');
+  const [lang, setLang] = useState(() => localStorage.getItem('kkb-lang') || 'en');
 
-  const toggleLanguage = () => setLang((prev) => (prev === 'en' ? 'ta' : 'en'));
-  const setLanguage = (l) => setLang(l);
+  const toggleLanguage = () =>
+    setLang((prev) => {
+      const next = prev === 'en' ? 'ta' : 'en';
+      localStorage.setItem('kkb-lang', next);
+      return next;
+    });
+
+  const setLanguage = (l) => {
+    localStorage.setItem('kkb-lang', l);
+    setLang(l);
+  };
 
   const t = translations[lang];
 

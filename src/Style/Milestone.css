@@ -247,7 +247,7 @@
 
 /* ─── Right content panel ── */
 .ci-content {
-  padding:1rem 0.5rem 1.25rem;
+  padding:0.1rem 0.5rem 1.25rem;
   display:flex; flex-direction:column;
   position:relative; background:var(--clr-white);
   overflow:hidden;
@@ -884,7 +884,8 @@
 
 /* ═══════════════════════════════════════════════════════════
    Tamil Language Overrides  —  .milestones-section--tamil
-   Noto Sans Tamil + Noto Serif Tamil
+   Replace everything from this comment to end of file
+   in Milestone.css
 ═══════════════════════════════════════════════════════════ */
 
 /* ── Globally kill italic ── */
@@ -927,7 +928,7 @@
   text-transform: none;
 }
 
-/* ── Letter-spacing: Tamil conjuncts must not be pulled apart ── */
+/* ── Letter-spacing ── */
 .milestones-section--tamil .milestones-eyebrow,
 .milestones-section--tamil .ci-category,
 .milestones-section--tamil .ci-tag,
@@ -936,144 +937,300 @@
 .milestones-section--tamil .award-badge {
   letter-spacing: 0.03em;
 }
-
 .milestones-section--tamil .milestones-subtitle,
 .milestones-section--tamil .ci-body,
 .milestones-section--tamil .content-point,
 .milestones-section--tamil .presenter-line {
   letter-spacing: 0.01em;
 }
-
 .milestones-section--tamil .milestones-title,
 .milestones-section--tamil .ci-visual-title,
 .milestones-section--tamil .ci-title {
   letter-spacing: -0.005em;
 }
 
-/* ── Font sizes ── */
-.milestones-section--tamil .milestones-title {
-  font-size: clamp(2.3rem, 4.2vw, 3.4rem);
-  font-weight: 700;
-  line-height: 1.25;
-}
-
-.milestones-section--tamil .milestones-subtitle {
-  font-size: 0.95rem;
-  font-weight: 400;
-  line-height: 1.85;
-}
-
-.milestones-section--tamil .milestones-eyebrow {
-  font-size: 0.66rem;
-  font-weight: 600;
-}
-
-.milestones-section--tamil .ci-visual-title {
-  font-size: 1.6rem;
-  font-weight: 700;
-  line-height: 1.35;
-}
-
-.milestones-section--tamil .ci-title {
-  font-size: 1.22rem;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
-.milestones-section--tamil .ci-body {
-  font-size: 0.5rem;
-  font-weight: 150;
-  line-height: 2.05;
-}
-
-.milestones-section--tamil .ci-category {
-  font-size: 0.6rem;
-  font-weight: 600;
-}
-
-.milestones-section--tamil .ci-tag {
-  font-size: 0.6rem;
-  font-weight: 600;
-}
-
-.milestones-section--tamil .ci-stat-val {
-  font-size: 1.28rem;
-  font-weight: 700;
-}
-
-.milestones-section--tamil .ci-stat-lbl {
-  font-size: 0.58rem;
-  font-weight: 400;
-  line-height: 1.6;
-}
-
-.milestones-section--tamil .content-point {
-  font-size: 0.77rem;
-  font-weight: 400;
-  line-height: 1.85;
-}
-
-.milestones-section--tamil .presenter-line {
-  font-size: 0.67rem;
-  font-weight: 400;
-  line-height: 1.75;
-}
-
-.milestones-section--tamil .award-badge {
-  font-size: 0.64rem;
-  font-weight: 500;
-}
-
-.milestones-section--tamil .nav-btn {
-  font-size: 0.7rem;
-  font-weight: 600;
-}
-
-.milestones-section--tamil .nav-counter {
-  font-size: 0.88rem;
-}
-
-/* ── Underline on title em — remove since no italic contrast ── */
+/* ── Remove underline on title em ── */
 .milestones-section--tamil .milestones-title em::after {
   display: none;
 }
 
-/* ── Responsive 1024px ── */
+/* ═══════════════════════════════════════════════════════════
+   DESKTOP BASE — Tamil font sizes
+   Card is 800×460px. Tighten slightly to prevent overflow.
+═══════════════════════════════════════════════════════════ */
+.milestones-section--tamil .milestones-title {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.milestones-section--tamil .milestones-subtitle {
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.85;
+}
+.milestones-section--tamil .milestones-eyebrow {
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+.milestones-section--tamil .ci-visual-title {
+  font-size: 1.32rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.milestones-section--tamil .ci-category {
+  font-size: 0.56rem;
+  font-weight: 600;
+}
+.milestones-section--tamil .ci-stat-val {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.milestones-section--tamil .ci-stat-lbl {
+  font-size: 0.54rem;
+  font-weight: 400;
+  line-height: 1.65;
+}
+.milestones-section--tamil .ci-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.45;
+  margin-bottom: 0.45rem;
+}
+.milestones-section--tamil .ci-body {
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.95;
+}
+.milestones-section--tamil .ci-tag {
+  font-size: 0.56rem;
+  font-weight: 600;
+}
+.milestones-section--tamil .content-point {
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.82;
+}
+.milestones-section--tamil .presenter-line {
+  font-size: 0.62rem;
+  font-weight: 400;
+  line-height: 1.72;
+}
+.milestones-section--tamil .award-badge {
+  font-size: 0.6rem;
+  font-weight: 500;
+}
+.milestones-section--tamil .nav-btn {
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+.milestones-section--tamil .nav-counter {
+  font-size: 0.85rem;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   1024px — Side-by-side grid still active.
+   Expand card to 560px tall to hold Tamil line-heights.
+   NO overflow-y: auto — use visible to prevent clip feel.
+═══════════════════════════════════════════════════════════ */
 @media (max-width: 1024px) {
-  .milestones-section--tamil .milestones-title    { font-size: 2.7rem; }
-  .milestones-section--tamil .ci-visual-title     { font-size: 1.42rem; line-height: 1.38; }
-  .milestones-section--tamil .ci-title            { font-size: 1.1rem;  line-height: 1.42; }
-  .milestones-section--tamil .ci-body             { font-size: 0.77rem; line-height: 2; }
-  .milestones-section--tamil .content-point       { font-size: 0.74rem; line-height: 1.82; }
-  .milestones-section--tamil .ci-stat-val         { font-size: 1.14rem; }
+
+  /* Header */
+  .milestones-section--tamil .milestones-title    { font-size: 2.5rem; line-height: 1.25; }
+  .milestones-section--tamil .milestones-subtitle { font-size: 0.86rem; line-height: 1.82; }
+  .milestones-section--tamil .milestones-eyebrow  { font-size: 0.6rem; }
+
+  /* Card — taller + slightly wider than English 720×420 */
+  .milestones-section--tamil .carousel-stage {
+    height: 560px;
+  }
+  .milestones-section--tamil .carousel-item {
+    width: 760px;
+    height: 560px;
+    left: -380px;
+  }
+
+  /* Grid — narrower left panel gives text panel more space */
+  .milestones-section--tamil .ci-inner {
+    grid-template-columns: 210px 1fr;
+  }
+
+  /* Left panel */
+  .milestones-section--tamil .ci-visual          { padding: 1.3rem 1.2rem; }
+  .milestones-section--tamil .ci-num             { font-size: 4rem; }
+  .milestones-section--tamil .ci-visual-title    { font-size: 1.15rem; line-height: 1.42; }
+  .milestones-section--tamil .ci-category        { font-size: 0.5rem; }
+  .milestones-section--tamil .ci-stat-val        { font-size: 1.02rem; }
+  .milestones-section--tamil .ci-stat-lbl        { font-size: 0.5rem; line-height: 1.6; }
+
+  /* Right panel — visible overflow, no scroll */
+  .milestones-section--tamil .ci-content {
+    padding: 1.1rem 1.3rem 1.2rem 1.4rem;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+  }
+  .milestones-section--tamil .ci-meta            { margin-bottom: 0.4rem; }
+  .milestones-section--tamil .ci-title           { font-size: 0.98rem; line-height: 1.45; margin-bottom: 0.38rem; }
+  .milestones-section--tamil .ci-body            { font-size: 0.76rem; line-height: 1.88; flex: 1; }
+  .milestones-section--tamil .ci-tag             { font-size: 0.5rem; }
+  .milestones-section--tamil .content-point      { font-size: 0.68rem; line-height: 1.78; }
+  .milestones-section--tamil .award-badge        { font-size: 0.52rem; padding: 0.18rem 0.48rem; margin-bottom: 0.3rem; }
+  .milestones-section--tamil .presenter-line     { font-size: 0.56rem; line-height: 1.65; margin-top: 0.3rem; padding-top: 0.3rem; }
+
+  /* Nav */
+  .milestones-section--tamil .nav-btn            { font-size: 0.64rem; }
+  .milestones-section--tamil .nav-counter        { font-size: 0.8rem; }
 }
 
-/* ── Responsive 768px ── */
+/* ═══════════════════════════════════════
+   768px — stacked layout
+   Reset all 1024px carousel sizing first,
+   then apply stacked styles.
+═══════════════════════════════════════ */
 @media (max-width: 768px) {
-  .milestones-section--tamil .milestones-title    { font-size: 2.1rem;  line-height: 1.3; }
-  .milestones-section--tamil .milestones-subtitle { font-size: 0.88rem; line-height: 1.88; }
-  .milestones-section--tamil .ci-visual-title     { font-size: 1.55rem; line-height: 1.4; }
-  .milestones-section--tamil .ci-title            { font-size: 1.28rem; line-height: 1.42; }
-  .milestones-section--tamil .ci-body             { font-size: 0.84rem; line-height: 2.05; }
-  .milestones-section--tamil .content-point       { font-size: 0.8rem;  line-height: 1.88; }
-  .milestones-section--tamil .presenter-line      { font-size: 0.66rem; line-height: 1.78; }
-  .milestones-section--tamil .nav-btn             { font-size: 0.66rem; }
+
+  /* Header */
+  .milestones-section--tamil .milestones-title    { font-size: 2rem;   line-height: 1.3; }
+  .milestones-section--tamil .milestones-subtitle { font-size: 0.85rem; line-height: 1.85; }
+  .milestones-section--tamil .milestones-eyebrow  { font-size: 0.58rem; }
+
+  /* ── Kill ALL 3D transforms on wheel + every child ── */
+  .milestones-section--tamil .carousel-wheel,
+  .milestones-section--tamil .carousel-wheel * {
+    transform: none !important;
+    opacity: 1 !important;
+    transform-style: flat !important;
+  }
+
+  /* ── Stage ── */
+  .milestones-section--tamil .carousel-stage {
+    height: auto !important;
+    min-height: unset !important;
+    perspective: none !important;
+    perspective-origin: unset !important;
+    overflow: visible !important;
+  }
+
+  /* ── Wheel ── */
+  .milestones-section--tamil .carousel-wheel {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+    transform-style: flat !important;
+  }
+
+  /* ── All items reset ── */
+  .milestones-section--tamil .carousel-item {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 680px !important;
+    height: auto !important;
+    min-height: auto !important;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    opacity: 1 !important;
+    margin: 0 auto !important;
+    pointer-events: all !important;
+    overflow: visible !important;
+    z-index: auto !important;
+  }
+
+  /* ── Hide non-active items ── */
+  .milestones-section--tamil .carousel-item:not(.carousel-item--active) {
+    display: none !important;
+  }
+
+  /* ── Card inner: single column, auto height ── */
+  .milestones-section--tamil .ci-inner {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+    min-height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* ── Left panel ── */
+  .milestones-section--tamil .ci-visual {
+    min-height: 280px;
+    padding: 1.75rem;
+  }
+  .milestones-section--tamil .ci-num          { font-size: 4rem; }
+  .milestones-section--tamil .ci-visual-title { font-size: 1.45rem; line-height: 1.42; }
+  .milestones-section--tamil .ci-category     { font-size: 0.56rem; }
+  .milestones-section--tamil .ci-stat-val     { font-size: 1.12rem; }
+  .milestones-section--tamil .ci-stat-lbl     { font-size: 0.54rem; line-height: 1.6; }
+
+  /* ── Right panel ── */
+  .milestones-section--tamil .ci-content {
+    padding: 1.6rem !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .milestones-section--tamil .ci-content::before  { display: none; }
+  .milestones-section--tamil .ci-meta             { flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; }
+  .milestones-section--tamil .ci-title            { font-size: 1.2rem;  line-height: 1.4; }
+  .milestones-section--tamil .ci-body             { font-size: 0.82rem; line-height: 2.05; overflow: visible !important; }
+  .milestones-section--tamil .content-point       { font-size: 0.78rem; line-height: 1.88; }
+  .milestones-section--tamil .ci-tag              { font-size: 0.56rem; }
+  .milestones-section--tamil .award-badge         { font-size: 0.6rem; }
+  .milestones-section--tamil .presenter-line      { font-size: 0.63rem; line-height: 1.75; }
+
+  /* ── Progress dots ── */
+  .milestones-section--tamil .milestones-progress {
+    margin-top: 1.5rem;
+    gap: 0.8rem;
+    position: relative;
+    z-index: 5;
+  }
+  .milestones-section--tamil .progress-dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  /* ── Navigation ── */
+  .milestones-section--tamil .milestones-nav {
+    margin-top: 1.25rem;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .milestones-section--tamil .nav-btn     { font-size: 0.65rem; }
+  .milestones-section--tamil .nav-counter {
+    font-size: 0.8rem;
+    order: -1;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
 }
 
-/* ── Responsive 425px ── */
+/* ═══════════════════════════════════════
+   425px — LOCKED
+═══════════════════════════════════════ */
 @media (max-width: 425px) {
-  .milestones-section--tamil .milestones-title    { font-size: 1.78rem; line-height: 1.35; }
-  .milestones-section--tamil .milestones-subtitle { font-size: 0.78rem; line-height: 1.88; }
-  .milestones-section--tamil .milestones-eyebrow  { font-size: 0.54rem; }
-  .milestones-section--tamil .ci-visual-title     { font-size: 1.2rem;  line-height: 1.42; }
-  .milestones-section--tamil .ci-title            { font-size: 1.04rem; line-height: 1.45; }
-  .milestones-section--tamil .ci-body             { font-size: 0.76rem; line-height: 2; }
-  .milestones-section--tamil .content-point       { font-size: 0.74rem; line-height: 1.9; }
-  .milestones-section--tamil .ci-category         { font-size: 0.54rem; }
-  .milestones-section--tamil .ci-tag              { font-size: 0.54rem; }
-  .milestones-section--tamil .ci-stat-val         { font-size: 1.04rem; }
-  .milestones-section--tamil .ci-stat-lbl         { font-size: 0.52rem; }
-  .milestones-section--tamil .award-badge         { font-size: 0.57rem; }
-  .milestones-section--tamil .presenter-line      { font-size: 0.6rem;  line-height: 1.72; }
-  .milestones-section--tamil .nav-btn             { font-size: 0.62rem; }
+  .milestones-section--tamil .milestones-title    { font-size: 1.7rem;  line-height: 1.3; }
+  .milestones-section--tamil .milestones-subtitle { font-size: 0.78rem; line-height: 1.7; }
+  .milestones-section--tamil .milestones-eyebrow  { font-size: 0.52rem; }
+
+  /* Left panel */
+  .milestones-section--tamil .ci-visual           { min-height: 230px; padding: 1.25rem; }
+  .milestones-section--tamil .ci-visual-title     { font-size: 1.12rem; line-height: 1.38; }
+  .milestones-section--tamil .ci-category         { font-size: 0.5rem; }
+  .milestones-section--tamil .ci-stat-val         { font-size: 1rem; }
+  .milestones-section--tamil .ci-stat-lbl         { font-size: 0.5rem; line-height: 1.55; }
+
+  /* Right panel */
+  .milestones-section--tamil .ci-content          { padding: 1.2rem; overflow: visible !important; }
+  .milestones-section--tamil .ci-title            { font-size: 1rem;   line-height: 1.42; }
+  .milestones-section--tamil .ci-body             { font-size: 0.74rem; line-height: 2; overflow: visible !important; }
+  .milestones-section--tamil .content-point       { font-size: 0.72rem; line-height: 1.75; }
+  .milestones-section--tamil .ci-tag              { font-size: 0.52rem; }
+  .milestones-section--tamil .ci-idx              { font-size: 0.6rem; }
+  .milestones-section--tamil .award-badge         { font-size: 0.55rem; padding: 0.25rem 0.55rem; }
+  .milestones-section--tamil .presenter-line      { font-size: 0.58rem; line-height: 1.65; }
+  .milestones-section--tamil .nav-btn             { font-size: 0.6rem; letter-spacing: 0.1em; }
+  .milestones-section--tamil .nav-counter         { display: none; }
 }

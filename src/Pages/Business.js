@@ -15,15 +15,15 @@ const Gallerypage = () => {
         <BusinessHero />
       </section>
 
-      <section id="BStory ">
+      <section id="BStory">
         <BStory />
       </section>
 
-      <section id="BPortfolio ">
+      <section id="BPortfolio">
         <BPortfolio />
       </section>
 
-      <section id="ManufacturingExcellence ">
+      <section id="ManufacturingExcellence">
         <ManufacturingExcellence />
       </section>
 

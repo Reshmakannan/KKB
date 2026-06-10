@@ -862,39 +862,88 @@
 
 /* ── Responsive 1024px ── */
 @media (max-width: 1024px) {
+  /* Still a side-by-side grid at 1024 — just cap image height */
+  .earlyyy-section--tamil .earlyyy-image-panel {
+    max-height: 480px;
+    align-self: center;
+  }
+  .earlyyy-section--tamil .earlyyy-image-panel img {
+    object-fit: contain;
+    object-position: center center;
+  }
   .earlyyy-section--tamil .earlyyy-slide-title    { font-size: 1.75rem; line-height: 1.35; }
-  .earlyyy-section--tamil .earlyyy-slide-tagline  { font-size: 0.88rem; }
+  .earlyyy-section--tamil .earlyyy-slide-tagline  { font-size: 0.88rem; line-height: 1.62; }
   .earlyyy-section--tamil .earlyyy-slide-body     { font-size: 0.82rem; line-height: 2; }
-  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.86rem; }
+  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.86rem; line-height: 1.88; }
   .earlyyy-section--tamil .earlyyy-modal-title    { font-size: 1.75rem; }
   .earlyyy-section--tamil .earlyyy-modal-para     { font-size: 0.84rem; line-height: 2; }
 }
 
-/* ── Responsive 768px ── */
+/* ── Responsive 768px — stacked layout ── */
 @media (max-width: 768px) {
-  .earlyyy-section--tamil .earlyyy-title          { font-size: 2.2rem; }
-  .earlyyy-section--tamil .earlyyy-slide-title    { font-size: 1.85rem; line-height: 1.38; }
+  /* Image panel: compact fixed height, full image visible via contain */
+  .earlyyy-section--tamil .earlyyy-image-panel {
+    height: 260px !important;       /* override base 340px — Tamil image shouldn't dominate */
+    max-height: 260px;
+    min-height: unset;
+    align-self: unset;
+    background: rgba(36, 3, 4, 0.96);   /* dark fill for letterbox gaps */
+    flex-shrink: 0;
+  }
+  .earlyyy-section--tamil .earlyyy-image-panel img {
+    object-fit: contain;            /* show full image, no crop */
+    object-position: center center;
+  }
+  /* Slim down the gold overlay — less needed with contain */
+  .earlyyy-section--tamil .earlyyy-image-overlay {
+    background: linear-gradient(to bottom, transparent 70%, rgba(36,3,4,0.5) 100%);
+  }
+  /* Text panel: comfortable padding, no extra height waste */
+  .earlyyy-section--tamil .earlyyy-text-panel {
+    padding: 2rem 1.8rem 2.2rem;
+  }
+  /* Typography */
+  .earlyyy-section--tamil .earlyyy-title          { font-size: 2rem; line-height: 1.2; }
+  .earlyyy-section--tamil .earlyyy-slide-title    { font-size: 1.65rem; line-height: 1.38; }
   .earlyyy-section--tamil .earlyyy-slide-tagline  { font-size: 0.86rem; line-height: 1.7; }
-  .earlyyy-section--tamil .earlyyy-slide-body     { font-size: 0.83rem; line-height: 2; }
-  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.85rem; line-height: 1.9; }
+  .earlyyy-section--tamil .earlyyy-slide-body     { font-size: 0.82rem; line-height: 1.95; }
+  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.84rem; line-height: 1.88; }
+  .earlyyy-section--tamil .earlyyy-trait          { font-size: 0.78rem; line-height: 1.7; }
   .earlyyy-section--tamil .earlyyy-modal-title    { font-size: 1.55rem; }
   .earlyyy-section--tamil .earlyyy-modal-para     { font-size: 0.83rem; line-height: 2; }
-  .earlyyy-section--tamil .earlyyy-trait          { font-size: 0.78rem; }
 }
 
 /* ── Responsive 425px ── */
 @media (max-width: 425px) {
+  /* Image panel: even more compact on small phones */
+  .earlyyy-section--tamil .earlyyy-image-panel {
+    height: 210px !important;
+    max-height: 210px;
+    background: rgba(36, 3, 4, 0.96);
+  }
+  .earlyyy-section--tamil .earlyyy-image-panel img {
+    object-fit: contain;
+    object-position: center center;
+  }
+  .earlyyy-section--tamil .earlyyy-image-overlay {
+    background: linear-gradient(to bottom, transparent 65%, rgba(36,3,4,0.55) 100%);
+  }
+  /* Badge number — reduce so it doesn't sit on the contained image */
+  .earlyyy-section--tamil .earlyyy-img-badge-num  { font-size: 2.4rem; opacity: 0.08; }
+  /* Text panel */
+  .earlyyy-section--tamil .earlyyy-text-panel     { padding: 1.4rem 1.1rem 1.6rem; }
+  /* Typography */
   .earlyyy-section--tamil .earlyyy-eyebrow        { font-size: 0.52rem; }
-  .earlyyy-section--tamil .earlyyy-title          { font-size: 1.8rem; line-height: 1.3; }
-  .earlyyy-section--tamil .earlyyy-subtitle       { font-size: 0.72rem; line-height: 1.7; }
-  .earlyyy-section--tamil .earlyyy-slide-title    { font-size: 1.42rem; line-height: 1.42; }
-  .earlyyy-section--tamil .earlyyy-slide-tagline  { font-size: 0.76rem; line-height: 1.72; }
-  .earlyyy-section--tamil .earlyyy-slide-body     { font-size: 0.75rem; line-height: 1.95; }
-  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.75rem; line-height: 1.85; }
-  .earlyyy-section--tamil .earlyyy-trait          { font-size: 0.72rem; line-height: 1.72; }
-  .earlyyy-section--tamil .earlyyy-modal-title    { font-size: 1.28rem; line-height: 1.4; }
-  .earlyyy-section--tamil .earlyyy-modal-para     { font-size: 0.75rem; line-height: 1.95; }
+  .earlyyy-section--tamil .earlyyy-title          { font-size: 1.75rem; line-height: 1.28; }
+  .earlyyy-section--tamil .earlyyy-subtitle       { font-size: 0.72rem; line-height: 1.68; }
   .earlyyy-section--tamil .earlyyy-chapter-label  { font-size: 0.48rem; }
+  .earlyyy-section--tamil .earlyyy-slide-title    { font-size: 1.32rem; line-height: 1.42; }
+  .earlyyy-section--tamil .earlyyy-slide-tagline  { font-size: 0.75rem; line-height: 1.7; }
+  .earlyyy-section--tamil .earlyyy-slide-body     { font-size: 0.74rem; line-height: 1.92; }
+  .earlyyy-section--tamil .earlyyy-quote p        { font-size: 0.74rem; line-height: 1.85; }
+  .earlyyy-section--tamil .earlyyy-trait          { font-size: 0.71rem; line-height: 1.7; }
+  .earlyyy-section--tamil .earlyyy-modal-title    { font-size: 1.25rem; line-height: 1.4; }
+  .earlyyy-section--tamil .earlyyy-modal-para     { font-size: 0.74rem; line-height: 1.95; }
   .earlyyy-section--tamil .earlyyy-viewmore-btn   { font-size: 0.62rem; }
   .earlyyy-section--tamil .earlyyy-modal-nav      { font-size: 0.65rem; }
   .earlyyy-section--tamil .earlyyy-modal-cat      { font-size: 0.5rem; }

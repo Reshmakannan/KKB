@@ -209,7 +209,7 @@ const Footer = () => {
             </a>
           </div>
           <p className="footer__credit">
-            {footerCopy.credit || "Crafted with purpose by"} <span>Mpeoples</span>
+            {footerCopy.credit || "Crafted with purpose by"} <span>MPeoples Business Solutions Pvt.Ltd.</span>
           </p>
         </div>
       </div>
