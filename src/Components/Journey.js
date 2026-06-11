@@ -3,13 +3,13 @@ import '../Style/Journey.css';
 import { useLanguage } from "../Context/Languagecontext";
 
 // ── Image imports ──
-import img1979 from '../Assets/arun-kumar.jpg';
-import img1997 from '../Assets/arun-kumar.jpg';
-import img1999 from '../Assets/arun-kumar.jpg';
-import img2000 from '../Assets/arun-kumar.jpg';
-import img2005 from '../Assets/arun-kumar.jpg';
-import img2010 from '../Assets/arun-kumar.jpg';
-import img2015 from '../Assets/arun-kumar.jpg';
+import img1979 from '../Assets/baby.png';
+import img1997 from '../Assets/school.png';
+import img1999 from '../Assets/psg.png';
+import img2000 from '../Assets/lab.png';
+import img2005 from '../Assets/lead.jpeg';
+import img2010 from '../Assets/hk33.jpg';
+import img2015 from '../Assets/arun-kumar6.jpeg';
 import img2024 from '../Assets/arun-kumar.jpg';
 
 export default function Journey() {

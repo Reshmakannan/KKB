@@ -875,30 +875,6 @@
   }
 }
 
-.about--tamil .about__title {
-  font-size: clamp(1.9rem, 3.2vw, 3rem);
-  line-height: 1.05;
-}
-
-.about--tamil .about__desc {
-  font-size: 0.92rem;
-  line-height: 1.75;
-  letter-spacing: 0.01em;
-}
-
-.about--tamil .about__eyebrow {
-  font-size: 0.72rem;
-  letter-spacing: 0.18em;
-}
-
-.about--tamil .about__stat h3 {
-  font-size: 1.55rem;
-}
-
-.about--tamil .about__stat p {
-  font-size: 0.66rem;
-}
-
 @media (max-width: 1024px) {
   .about--visible .about__image-shell {
     transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
@@ -926,5 +902,138 @@
 
   .about:hover .about__image-shell {
     transform: none;
+  }
+}
+
+/* ═══════════════════════════════════════════════
+   ABOUT — TAMIL TYPOGRAPHY OVERRIDES
+   ═══════════════════════════════════════════════ */
+
+.about--tamil {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+}
+
+.about--tamil .about__eyebrow {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  line-height: 1.6;
+}
+
+.about--tamil .about__title {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: clamp(1.9rem, 3.5vw, 3rem);
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.about--tamil .about__title span {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+}
+
+.about--tamil .about__desc {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.88rem;
+  line-height: 2;
+  letter-spacing: 0;
+  max-width: 100%;
+}
+
+.about--tamil .about__stat h3 {
+  font-family: 'Noto Serif Tamil', 'Latha', serif;
+  font-size: 1.55rem;
+  letter-spacing: 0;
+}
+
+.about--tamil .about__stat p {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  line-height: 1.6;
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+
+  .about--tamil .about__eyebrow {
+    font-size: 0.68rem;
+  }
+
+  .about--tamil .about__title {
+    font-size: clamp(1.75rem, 3.2vw, 2.6rem);
+    line-height: 1.42;
+  }
+
+  .about--tamil .about__desc {
+    font-size: 0.85rem;
+    line-height: 1.95;
+  }
+
+  .about--tamil .about__stat h3 {
+    font-size: 1.35rem;
+  }
+
+  .about--tamil .about__stat p {
+    font-size: 0.6rem;
+    line-height: 1.58;
+  }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+
+  .about--tamil .about__eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.03em;
+  }
+
+  .about--tamil .about__title {
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    line-height: 1.45;
+  }
+
+  .about--tamil .about__desc {
+    font-size: 0.82rem;
+    line-height: 1.95;
+  }
+
+  .about--tamil .about__stat h3 {
+    font-size: 1.25rem;
+  }
+
+  .about--tamil .about__stat p {
+    font-size: 0.58rem;
+    line-height: 1.6;
+  }
+}
+
+/* ── 425px ── */
+@media (max-width: 425px) {
+
+  .about--tamil .about__eyebrow {
+    font-size: 0.6rem;
+    letter-spacing: 0.02em;
+  }
+
+  .about--tamil .about__title {
+    font-size: clamp(1.45rem, 5.5vw, 1.8rem);
+    line-height: 1.5;
+  }
+
+  .about--tamil .about__desc {
+    font-size: 0.78rem;
+    line-height: 1.9;
+  }
+
+  .about--tamil .about__stat h3 {
+    font-size: 1.3rem;
+  }
+
+  .about--tamil .about__stat p {
+    font-size: 0.58rem;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
   }
 }

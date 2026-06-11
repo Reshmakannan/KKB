@@ -12,8 +12,6 @@ const Footer = () => {
     { label: footerCopy.navigation?.business || "Business", href: "/business" },
     { label: footerCopy.navigation?.political || "Political", href: "/political" },
     { label: footerCopy.navigation?.gallery || "Gallery", href: "/gallery" },
-    { label: footerCopy.navigation?.news || "News", href: "/news" },
-    { label: footerCopy.navigation?.contact || "Contact", href: "/contact" },
   ];
 
   const socialLinks = [

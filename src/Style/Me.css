@@ -673,7 +673,6 @@
 /* ═══════════════════════════════════════════════════════════
    TAMIL LANGUAGE OVERRIDES — .mfg-section--tamil
    ═══════════════════════════════════════════════════════════ */
-
 .mfg-section--tamil .mfg-eyebrow {
   font-family: 'Noto Sans Tamil', sans-serif;
   letter-spacing: 0.06em;
@@ -706,23 +705,23 @@
 
 .mfg-section--tamil .mfg-pillar-heading {
   font-family: 'Noto Serif Tamil', serif;
-  font-size: 1.05rem;
-  line-height: 1.5;
+  font-size: 0.88rem;
+  line-height: 1.4;
   letter-spacing: 0;
 }
 
 .mfg-section--tamil .mfg-pillar-tagline {
   font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: 0.64rem;
+  font-size: 0.62rem;
   text-transform: none;
   letter-spacing: 0.02em;
-  line-height: 1.65;
+  line-height: 1.55;
 }
 
 .mfg-section--tamil .mfg-pillar-body {
   font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: 0.76rem;
-  line-height: 1.95;
+  font-size: 0.72rem;
+  line-height: 1.9;
   letter-spacing: 0;
 }
 
@@ -732,6 +731,15 @@
   letter-spacing: 0.02em;
 }
 
+/* Flatten arc — override translateY offsets for Tamil */
+.mfg-section--tamil .mfg-pillars {
+  align-items: flex-start !important;
+}
+
+.mfg-section--tamil .mfg-pillar {
+  transform: none !important;
+  transition: none !important;
+}
 /* ── Tamil: 1024px ── */
 @media (max-width: 1024px) {
   .mfg-section--tamil .mfg-title {
