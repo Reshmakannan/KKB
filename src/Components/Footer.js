@@ -10,7 +10,10 @@ const Footer = () => {
     { label: footerCopy.navigation?.home || "Home", href: "/" },
     { label: footerCopy.navigation?.about || "About", href: "/about" },
     { label: footerCopy.navigation?.business || "Business", href: "/business" },
-    { label: footerCopy.navigation?.political || "Political", href: "/political" },
+    {
+      label: footerCopy.navigation?.political || "Political",
+      href: "/political",
+    },
     { label: footerCopy.navigation?.gallery || "Gallery", href: "/gallery" },
   ];
 
@@ -56,25 +59,36 @@ const Footer = () => {
   const ventures = [
     {
       name: "KKB Lungi",
-      description: footerCopy.ventures?.kkb || "Woven with tradition, worn with pride",
+      description:
+        footerCopy.ventures?.kkb || "Woven with tradition, worn with pride",
       href: "#",
     },
     {
       name: "Hindu Ara Katalai School",
-      description: footerCopy.ventures?.hinduSchool || "Nurturing minds, shaping futures",
+      description:
+        footerCopy.ventures?.hinduSchool || "Nurturing minds, shaping futures",
       href: "https://hinduglobalschool.com/",
     },
   ];
 
   const legacyStats = [
-    { value: "25+", label: footerCopy.stats?.leadership || "Years of Leadership" },
+    {
+      value: "25+",
+      label: footerCopy.stats?.leadership || "Years of Leadership",
+    },
     { value: "1L+", label: footerCopy.stats?.lives || "Lives Touched" },
-    { value: "50+", label: footerCopy.stats?.initiatives || "Community Initiatives" },
-    { value: "10+", label: footerCopy.stats?.institutions || "Institutions Built" },
+    {
+      value: "50+",
+      label: footerCopy.stats?.initiatives || "Community Initiatives",
+    },
+    {
+      value: "10+",
+      label: footerCopy.stats?.institutions || "Institutions Built",
+    },
   ];
 
   return (
-    <footer className={`footer${lang === 'ta' ? ' footer--tamil' : ''}`}>
+    <footer className={`footer${lang === "ta" ? " footer--tamil" : ""}`}>
       {/* Decorative top border */}
       <div className="footer__top-border" aria-hidden="true">
         <span className="footer__top-border-line" />
@@ -87,12 +101,15 @@ const Footer = () => {
         <div className="footer__quote-block">
           <span className="footer__quote-ornament">❝</span>
           <blockquote className="footer__quote">
-            {footerCopy.quote || "Greatness endures not in monuments of stone, but in the lives transformed by a single act of service."}
+            {footerCopy.quote ||
+              "Greatness endures not in monuments of stone, but in the lives transformed by a single act of service."}
           </blockquote>
           <span className="footer__quote-ornament footer__quote-ornament--right">
             ❞
           </span>
-          <p className="footer__quote-attr">— {footerCopy.quoteAuthor || "Arun Kumar Balusamy"}</p>
+          <p className="footer__quote-attr">
+            — {footerCopy.quoteAuthor || "Arun Kumar Balusamy"}
+          </p>
         </div>
 
         <div className="footer__divider" />
@@ -103,10 +120,13 @@ const Footer = () => {
           <div className="footer__col footer__col--identity">
             <div className="footer__brand">
               <span className="footer__brand-pre">KKB</span>
-              <span className="footer__brand-main">{footerCopy.brandMain || "Tradition & Legacy"}</span>
+              <span className="footer__brand-main">
+                {footerCopy.brandMain || "Tradition & Legacy"}
+              </span>
             </div>
             <p className="footer__tagline">
-              {footerCopy.tagline || "A life dedicated to community, commerce, and the timeless pursuit of excellence."}
+              {footerCopy.tagline ||
+                "A life dedicated to community, commerce, and the timeless pursuit of excellence."}
             </p>
             <div className="footer__socials">
               {socialLinks.map((s) => (
@@ -126,7 +146,9 @@ const Footer = () => {
 
           {/* Navigation Column */}
           <div className="footer__col">
-            <h4 className="footer__col-heading">{footerCopy.headings?.navigate || "Navigate"}</h4>
+            <h4 className="footer__col-heading">
+              {footerCopy.headings?.navigate || "Navigate"}
+            </h4>
             <ul className="footer__nav-list">
               {navLinks.map((link) => (
                 <li key={link.label}>
@@ -141,7 +163,9 @@ const Footer = () => {
 
           {/* Ventures Column */}
           <div className="footer__col">
-            <h4 className="footer__col-heading">{footerCopy.headings?.ventures || "Ventures"}</h4>
+            <h4 className="footer__col-heading">
+              {footerCopy.headings?.ventures || "Ventures"}
+            </h4>
             <div className="footer__ventures">
               {ventures.map((v) => (
                 <a
@@ -184,9 +208,13 @@ const Footer = () => {
         {/* ── Closing Statement ── */}
         <div className="footer__closing">
           <p className="footer__closing-text">
-            {footerCopy.closing?.line1 || "Legacy is not what we leave behind —"}
+            {footerCopy.closing?.line1 ||
+              "Legacy is not what we leave behind —"}
             <br />
-            <em>{footerCopy.closing?.line2 || "it is what continues because we lived."}</em>
+            <em>
+              {footerCopy.closing?.line2 ||
+                "it is what continues because we lived."}
+            </em>
           </p>
         </div>
       </div>
@@ -195,7 +223,8 @@ const Footer = () => {
       <div className="footer__bottom">
         <div className="footer__bottom-inner">
           <p className="footer__copyright">
-            {footerCopy.copyright || "© 2026 Arun Kumar Balusamy. All Rights Reserved."}
+            {footerCopy.copyright ||
+              "© 2026 Arun Kumar Balusamy. All Rights Reserved."}
           </p>
           <div className="footer__bottom-links">
             <a href="/privacy" className="footer__bottom-link">
@@ -207,7 +236,15 @@ const Footer = () => {
             </a>
           </div>
           <p className="footer__credit">
-            {footerCopy.credit || "Crafted with purpose by"} <span>MPeoples Business Solutions Pvt.Ltd.</span>
+            {footerCopy.credit || "Crafted with purpose by"}{" "}
+            <a
+              href="https://mpeoples.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer__credit-link"
+            >
+              <span>MPeoples Business Solutions Pvt.Ltd.</span>
+            </a>
           </p>
         </div>
       </div>

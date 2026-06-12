@@ -21,11 +21,62 @@ const IMAGES = {
     { id: 11, src: require("../Assets/arun-kumar5.jpg"), alt: "Moment 11" },
     { id: 12, src: require("../Assets/hk33.jpg"), alt: "Moment 12" },
     { id: 13, src: require("../Assets/pk9.png"), alt: "Moment 13" },
-    { id: 14, src: require("../Assets/pl15.png"), alt: "Moment 14" },
+    { id: 14, src: require("../Assets/pk17.png"), alt: "Moment 14" },
     { id: 15, src: require("../Assets/arun-kumar9.JPG"), alt: "Moment 15" },
     { id: 16, src: require("../Assets/hk32.jpg"), alt: "Moment 16" },
     { id: 17, src: require("../Assets/a12.JPG"), alt: "Moment 17" },
-    { id: 18, src: require("../Assets/arun.jpeg"), alt: "Moment 18" },
+    { id: 18, src: require("../Assets/pk51.jpg"), alt: "Moment 18" },
+    { id: 19, src: require("../Assets/arun.jpeg"), alt: "Moment 19" },
+    { id: 20, src: require("../Assets/s1 (1).jpeg"), alt: "Moment 20" },
+    { id: 21, src: require("../Assets/p9.jpg"), alt: "Moment 21" },
+    { id: 22, src: require("../Assets/hk1.jpg"), alt: "Moment 22" },
+    { id: 23, src: require("../Assets/p3.jpg"), alt: "Moment 23" },
+    { id: 24, src: require("../Assets/pk42.jpg"), alt: "Moment 24" },
+    { id: 25, src: require("../Assets/Service6.jpg"), alt: "Moment 25" },
+    { id: 26, src: require("../Assets/Service2.jpg"), alt: "Moment 26" },
+    { id: 27, src: require("../Assets/pl3.jpg"), alt: "Moment 27" },
+    { id: 28, src: require("../Assets/all.jpg"), alt: "Moment 28" },
+    { id: 29, src: require("../Assets/all1.jpg"), alt: "Moment 29" },
+    { id: 30, src: require("../Assets/all2.jpg"), alt: "Moment 30" },
+    { id: 31, src: require("../Assets/all3.jpg"), alt: "Moment 31" },
+    { id: 32, src: require("../Assets/all4.jpg"), alt: "Moment 32" },
+    { id: 33, src: require("../Assets/all5.jpg"), alt: "Moment 33" },
+    { id: 34, src: require("../Assets/all6.jpg"), alt: "Moment 34" },
+    { id: 35, src: require("../Assets/all7.jpg"), alt: "Moment 35" },
+    { id: 36, src: require("../Assets/all8.jpg"), alt: "Moment 36" },
+    { id: 37, src: require("../Assets/all9.jpg"), alt: "Moment 37" },
+    { id: 38, src: require("../Assets/all10.jpg"), alt: "Moment 38" },
+    { id: 39, src: require("../Assets/all11.jpg"), alt: "Moment 39" },
+    { id: 40, src: require("../Assets/all12.jpg"), alt: "Moment 40" },
+    { id: 41, src: require("../Assets/all13.jpg"), alt: "Moment 41" },
+    { id: 42, src: require("../Assets/all14.jpg"), alt: "Moment 42" },
+    { id: 43, src: require("../Assets/all15.jpg"), alt: "Moment 43" },
+    { id: 44, src: require("../Assets/all16.jpg"), alt: "Moment 44" },
+    { id: 45, src: require("../Assets/all17.jpg"), alt: "Moment 45" },
+    { id: 46, src: require("../Assets/Service4.jpg"), alt: "Moment 46" },
+    { id: 47, src: require("../Assets/pk18.png"), alt: "Moment 47" },
+    { id: 48, src: require("../Assets/p13.jpeg"), alt: "Moment 48" },
+    { id: 49, src: require("../Assets/all19.jpg"), alt: "Moment 49" },
+    { id: 50, src: require("../Assets/all18.JPG"), alt: "Moment 50" },
+    { id: 51, src: require("../Assets/s1 (7).jpeg"), alt: "Moment 51" },
+    { id: 52, src: require("../Assets/all20.jpg"), alt: "Moment 52" },
+    { id: 53, src: require("../Assets/hk34.jpg"), alt: "Moment 53" },
+    { id: 54, src: require("../Assets/pk20.png"), alt: "Moment 54" },
+    { id: 55, src: require("../Assets/hk36.jpg"), alt: "Moment 55" },
+    { id: 56, src: require("../Assets/a5.png"), alt: "Moment 56" },
+    { id: 57, src: require("../Assets/all21.jpg"), alt: "Moment 57" },
+    { id: 58, src: require("../Assets/s1 (2).jpeg"), alt: "Moment 58" },
+    { id: 59, src: require("../Assets/pk61.jpg"), alt: "Moment 59" },
+    { id: 60, src: require("../Assets/pk49.jpg"), alt: "Moment 60" },
+    { id: 61, src: require("../Assets/all24.jpg"), alt: "Moment 61" },
+    { id: 62, src: require("../Assets/p5.jpg"), alt: "Moment 62" },
+    { id: 63, src: require("../Assets/champ.jpg"), alt: "Moment 63" },
+    { id: 64, src: require("../Assets/pk10.png"), alt: "Moment 64" },
+    { id: 65, src: require("../Assets/all25.webp"), alt: "Moment 65" },
+    { id: 66, src: require("../Assets/Service3.jpg"), alt: "Moment 66" },
+
+    
+    
   ],
   business: [
     { id: 1, src: require("../Assets/b1.JPG"), alt: "Business 1" },
@@ -219,7 +270,7 @@ function Lightbox({ images, index, onClose, onPrev, onNext }) {
 
 /* ─── Main Component ─────────────────────────────────────── */
 export default function Pictures() {
-  const { t, lang } = useLanguage(); 
+  const { t, lang } = useLanguage();
   const [activeTab, setActiveTab] = useState("all");
   const [page, setPage] = useState(0);
   const [animating, setAnimating] = useState(false);
@@ -228,9 +279,12 @@ export default function Pictures() {
 
   const localCopy = t.pictures || {};
   const tabSchema = localCopy.tabs || {};
-  
+
   // Resolve runtime attributes for the selected node block
-  const currentTabContent = tabSchema[activeTab] || { title: "", description: "" };
+  const currentTabContent = tabSchema[activeTab] || {
+    title: "",
+    description: "",
+  };
 
   const images = IMAGES[activeTab] || [];
   const totalPages = Math.ceil(images.length / CARDS_PER_PAGE);
@@ -273,7 +327,9 @@ export default function Pictures() {
   const gridClass = `picture-grid${animating ? ` picture-grid--exit-${slideDir}` : ""}`;
 
   return (
-     <section className={`picture-section${lang === 'ta' ? ' picture-section--tamil' : ''}`}>
+    <section
+      className={`picture-section${lang === "ta" ? " picture-section--tamil" : ""}`}
+    >
       {/* ── Decorative top rule ── */}
       <div className="picture-rule" aria-hidden="true">
         <span className="picture-rule__line" />

@@ -5,7 +5,7 @@ import { useLanguage } from '../Context/Languagecontext';
 // ── Asset Blueprint Matrix ───────────────────────────────────
 import eduAward1Img    from '../Assets/arun-kumar10.jpeg';
 import eduAward2Img    from '../Assets/hk20.jpg';
-import communityImg    from '../Assets/p9.jpg';
+import communityImg    from '../Assets/s1 (1).jpeg';
 import bizLeadImg      from '../Assets/Service5.jpg';
 import pubRecogImg     from '../Assets/a14.JPG';
 import honoraryImg     from '../Assets/kkb.webp';

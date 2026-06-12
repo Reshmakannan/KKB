@@ -24,7 +24,7 @@ import slide4Sm2  from "../Assets/Service1.jpg";
 import slide4Sm3  from "../Assets/Service1.jpg";
 
 import slide5Main from "../Assets/pl5.jpg";
-import slide5Sm1  from "../Assets/pl15.png";
+import slide5Sm1  from "../Assets/pl.png";
 import slide5Sm2  from "../Assets/Service1.jpg";
 import slide5Sm3  from "../Assets/Service1.jpg";
 

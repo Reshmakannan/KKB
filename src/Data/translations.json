@@ -33,15 +33,13 @@
       }
     },
     "hero": {
-      "established": "EST. 2024",
-      "groupName": "KKB GROUP",
       "honorific": "A Visionary Profile",
       "namePrefix": "Mr. Arun Kumar",
       "nameSurname": "Balusamy",
       "role1": "Managing Leader",
       "role2": "KKB Kungi Brand",
       "role3": "Philanthropist",
-      "description": "A luminary of enterprise and compassion, Arun Kumar Balusamy has shaped the KKB Kungi Brand into a hallmark of trust and excellence — dedicating himself to enriching the communities that inspire him.",
+      "description": "Arun Kumar Balusamy has elevated KKB Lungi into a symbol of trust and quality while remaining deeply committed to social development & upliftment.",
       "cta": "Discover His Journey",
       "tagline": "Tradition & Legacy",
       "subheading": "Managing Director, KKB Group",
@@ -357,11 +355,11 @@
           "category": "Social Service",
           "title": "Serving the Community",
           "tagline": "A Guardian to the Elderly, A Strength to the Needy",
-          "body": "As Managing Trustee of Aru Seva Sangam, he provides free daily meals to patients and their attendants at Erode Government Hospital. He donated ₹6 Lakhs in equipment to Erode Aatma (Electric Crematorium) and serves as its Trustee — extending dignity even in life's final moments.",
+          "body": "As Managing Trustee of Aruseva Foundation, he provides free daily meals to patients and their attendants at Erode Government Hospital. He donated ₹6 Lakhs in equipment to Erode Aatma (Electric Crematorium) and serves as its Trustee — extending dignity even in life's final moments.",
           "quote": "A sweetheart to the youth, a guardian to the elderly — he serves where it matters most.",
           "expandTitle": "Compassion in Action",
           "expandContent": [
-            "Aru Seva Sangam, under his leadership as Managing Trustee, has been consistently providing free lunches to patients undergoing treatment at the Erode Government Hospital, as well as to their family attendants — a quiet act of extraordinary compassion.",
+            "Aruseva Foundation, under his leadership as Managing Trustee, has been consistently providing free lunches to patients undergoing treatment at the Erode Government Hospital, as well as to their family attendants — a quiet act of extraordinary compassion.",
             "His ₹6 Lakh contribution of equipment to Erode Aatma (Electric Crematorium), where he also serves as Trustee, ensures dignified last rites for families across the community regardless of means.",
             "These acts of service reflect a man who sees leadership not as authority, but as responsibility — choosing to show up where need is greatest and visibility is least."
           ]
@@ -438,18 +436,18 @@
           "visualTitlePost": "",
           "contentTitle": "Golden Jubilee — Half a Century of Business Excellence",
           "highlights": [
-            { "val": "1974", "lbl": "Est. Year" },
             { "val": "50th", "lbl": "Anniversary" },
-            { "val": "3 Gen", "lbl": "Leadership" }
+            { "val": "2 Gen", "lbl": "Leadership" }
           ],
           "paragraphs": [
-            "The grand Golden Jubilee of KKB & Co. — a cornerstone establishment near Hanumantharayan Temple, Erode South Agraharam Street — was celebrated at Erode Hindu Educational Institution with remarkable splendour, marking five uninterrupted decades of textile trade excellence."
+            "The grand Golden Jubilee celebration of K.K. Balusamy & Co.—which successfully operates on South Hanumantharayan Temple Street in Erode—was celebrated at the Erode Hindu Educational Institution with great distinction."
           ],
           "points": [
-            "A commemorative Golden Jubilee Souvenir was released by Kalaiselvan, Secretary of Surya Engineering College, and received by Chairman Rajamanikkam of Shanmuga Salt Company.",
-            "Founded by the visionary K.K. Balusamy and steered forward with distinction by son K.K.B. Arunkumar as Managing Director.",
-            "A spectacular musical performance by Surya Engineering College marked the celebration, attended by a massive gathering of public and industry luminaries.",
-            "Meticulous arrangements by Principal Manimohan, VP Gandhi, and PRO Velumani ensured a flawless evening."
+            "A special Golden Jubilee commemorative souvenir magazine was released by Kalaichelvan, the Secretary and Correspondent of Surya Engineering College, and was received by Chairman Rajamanickam of Shanmuga Salt Company.",
+            "The enterprise is led by the visionary Chairman K.K. Balusamy and is actively managed by his son, K.K.B. Arun Kumar, serving as the Managing Director.",
+            "The event was graced by numerous dignitaries and attendees, including Vijaya Balusamy, K.N. Murugesan, and General Manager Govardhanan, who delivered the welcome address.",
+            "Meticulous arrangements by Hindu Educational Institution's Principal Gandhimathi, Vice Principal Mani, and Public Relations Officer Konguvel ensured the event ran flawlessly.",
+            "The grand event took place at Hindu Kalvi Nilayam, organized jointly by the dedicated staffs and 500 ex-employees of KKB & Co."
           ]
         },
         {
@@ -816,49 +814,49 @@
         }
       }
     },
-  "statsSection": {
-    "eyebrow": "By The Numbers",
-    "title": "Impact in Numbers",
-    "subtitle": "A legacy measured not in words, but in lives changed, institutions strengthened, and communities uplifted — across every field of service.",
-    "metrics": {
-      "educationalSupport": {
-        "value": "₹23",
-        "unit": "Cr",
-        "label": "Educational\nSupport",
-        "sublabel": "Fee concessions to students"
-      },
-      "teacherWelfare": {
-        "value": "₹3",
-        "unit": "Cr",
-        "label": "Teacher\nWelfare",
-        "sublabel": "Retirement gratuity disbursed"
-      },
-      "dialysisTreatments": {
-        "value": "1L+",
-        "unit": "",
-        "label": "Dialysis\nTreatments",
-        "sublabel": "Lives supported at Govt Hospital"
-      },
-      "businessReferrals": {
-        "value": "2000+",
-        "unit": "",
-        "label": "Business\nReferrals",
-        "sublabel": "Given through BNI Beacon Chapter"
-      },
-      "businessGenerated": {
-        "value": "₹120",
-        "unit": "Cr",
-        "label": "Business\nGenerated",
-        "sublabel": "Local trade via BNI network"
-      },
-      "studentsImpacted": {
-        "value": "10K+",
-        "unit": "",
-        "label": "Students\nImpacted",
-        "sublabel": "Across institutions & scholarships"
+    "statsSection": {
+      "eyebrow": "By The Numbers",
+      "title": "Impact in Numbers",
+      "subtitle": "A legacy measured not in words, but in lives changed, institutions strengthened, and communities uplifted — across every field of service.",
+      "metrics": {
+        "educationalSupport": {
+          "value": "₹23",
+          "unit": "Cr",
+          "label": "Educational\nSupport",
+          "sublabel": "Fee concessions to students"
+        },
+        "teacherWelfare": {
+          "value": "₹3",
+          "unit": "Cr",
+          "label": "Teacher\nWelfare",
+          "sublabel": "Retirement gratuity disbursed"
+        },
+        "dialysisTreatments": {
+          "value": "1L+",
+          "unit": "",
+          "label": "Dialysis\nTreatments",
+          "sublabel": "Lives supported at Govt Hospital"
+        },
+        "businessReferrals": {
+          "value": "2000+",
+          "unit": "",
+          "label": "Business\nReferrals",
+          "sublabel": "Given through BNI Beacon Chapter"
+        },
+        "businessGenerated": {
+          "value": "₹120",
+          "unit": "Cr",
+          "label": "Business\nGenerated",
+          "sublabel": "Local trade via BNI network"
+        },
+        "studentsImpacted": {
+          "value": "10K+",
+          "unit": "",
+          "label": "Students\nImpacted",
+          "sublabel": "Across institutions & scholarships"
+        }
       }
-    }
-  },
+    },
     "educationalLegacy": {
       "eyebrow": "His Greatest Contribution",
       "titleNormal": "Educational ",
@@ -1168,137 +1166,137 @@
         "transformed": "Lives Transformed"
       }
     },
-  "statisticalRecords": {
-    "eyebrow": "By The Numbers",
-    "title": "Impact in Numbers",
-    "subtitle": "A legacy measured not in words, but in lives changed, institutions strengthened, and communities uplifted — across every field of service.",
-    "metrics": {
-      "educationalSupport": {
-        "value": "₹23",
-        "unit": "Cr",
-        "label": "Educational\nSupport",
-        "sublabel": "Fee concessions to students"
-      },
-      "teacherWelfare": {
-        "value": "₹3",
-        "unit": "Cr",
-        "label": "Teacher\nWelfare",
-        "sublabel": "Retirement gratuity disbursed"
-      },
-      "dialysisTreatments": {
-        "value": "1L+",
-        "unit": "",
-        "label": "Dialysis\nTreatments",
-        "sublabel": "Lives supported at Govt Hospital"
-      },
-      "businessReferrals": {
-        "value": "2000+",
-        "unit": "",
-        "label": "Business\nReferrals",
-        "sublabel": "Given through BNI Beacon Chapter"
-      },
-      "businessGenerated": {
-        "value": "₹120",
-        "unit": "Cr",
-        "label": "Business\nGenerated",
-        "sublabel": "Local trade via BNI network"
-      },
-      "studentsImpacted": {
-        "value": "10K+",
-        "unit": "",
-        "label": "Students\nImpacted",
-        "sublabel": "Across institutions & scholarships"
+    "statisticalRecords": {
+      "eyebrow": "By The Numbers",
+      "title": "Impact in Numbers",
+      "subtitle": "A legacy measured not in words, but in lives changed, institutions strengthened, and communities uplifted — across every field of service.",
+      "metrics": {
+        "educationalSupport": {
+          "value": "₹23",
+          "unit": "Cr",
+          "label": "Educational\nSupport",
+          "sublabel": "Fee concessions to students"
+        },
+        "teacherWelfare": {
+          "value": "₹3",
+          "unit": "Cr",
+          "label": "Teacher\nWelfare",
+          "sublabel": "Retirement gratuity disbursed"
+        },
+        "dialysisTreatments": {
+          "value": "1L+",
+          "unit": "",
+          "label": "Dialysis\nTreatments",
+          "sublabel": "Lives supported at Govt Hospital"
+        },
+        "businessReferrals": {
+          "value": "2000+",
+          "unit": "",
+          "label": "Business\nReferrals",
+          "sublabel": "Given through BNI Beacon Chapter"
+        },
+        "businessGenerated": {
+          "value": "₹120",
+          "unit": "Cr",
+          "label": "Business\nGenerated",
+          "sublabel": "Local trade via BNI network"
+        },
+        "studentsImpacted": {
+          "value": "10K+",
+          "unit": "",
+          "label": "Students\nImpacted",
+          "sublabel": "Across institutions & scholarships"
+        }
       }
-    }
-  },
-  "awardsSection": {
-    "eyebrow": "Honours & Recognition",
-    "title": "Awards & Recognition",
-    "subtitle": "Decades of selfless service, visionary leadership, and cultural stewardship — acknowledged by institutions, governments, and communities across Tamil Nadu and beyond.",
-    "categories": {
-      "educational": "Educational Award",
-      "community": "Community Service",
-      "business": "Business Leadership",
-      "worldRecord": "World Record",
-      "honorary": "Honorary Felicitation",
-      "tamilContribution": "Tamil Contribution",
-      "communityLead": "Community Leadership"
     },
-    "items": {
-      "feeConcession": {
-        "title": "₹23 Crore Fee Concession",
-        "subtitle": "Erode Hindu Kalvi Nilayam",
-        "description": "Provided ₹23 crores in tuition fee concessions to students, ensuring quality education reaches every deserving child regardless of financial background.",
-        "year": "2008 – Present"
+    "awardsSection": {
+      "eyebrow": "Honours & Recognition",
+      "title": "Awards & Recognition",
+      "subtitle": "Decades of selfless service, visionary leadership, and cultural stewardship — acknowledged by institutions, governments, and communities across Tamil Nadu and beyond.",
+      "categories": {
+        "educational": "Educational Award",
+        "community": "Community Service",
+        "business": "Business Leadership",
+        "worldRecord": "World Record",
+        "honorary": "Honorary Felicitation",
+        "tamilContribution": "Tamil Contribution",
+        "communityLead": "Community Leadership"
       },
-      "teacherGratuity": {
-        "title": "₹3 Crore Teacher Gratuity",
-        "subtitle": "Faculty Welfare Initiative",
-        "description": "Disbursed ₹3 crores as retirement gratuity and benefits to dedicated teachers, recognising lifelong contributions to education.",
-        "year": "2008 – Present"
-      },
-      "aruseva": {
-        "title": "Aruseva Sangam",
-        "subtitle": "Managing Trustee",
-        "description": "Founded and leads a trust providing free daily midday meals to patients at the Erode Government Hospital and their attendants — a daily act of compassion.",
-        "year": "2010 – Present"
-      },
-      "dialysisUnit": {
-        "title": "Dialysis Unit Felicitation",
-        "subtitle": "Olirum Erode Foundation",
-        "description": "Honoured at the landmark celebration of 1 lakh dialysis treatments served to 1,503 patients at Erode Government Hospital's charity dialysis unit.",
-        "year": "2024"
-      },
-      "bniBeacon": {
-        "title": "BNI Beacon Chapter Award",
-        "subtitle": "Regional Organisational Award",
-        "description": "Led 85-member BNI Beacon Chapter to generate ₹120 crores in local business contributions. Received the prestigious BNI regional organisational award on July 25.",
-        "year": "July 25"
-      },
-      "balusamyCo": {
-        "title": "K.K. Balusamy & Co. Golden Jubilee",
-        "subtitle": "50 Years of Excellence",
-        "description": "Celebrated the Golden Jubilee of the family textile legacy — K.K. Balusamy & Co. — under his stewardship as Executive Director, honoured with a special souvenir release.",
-        "year": "Golden Jubilee"
-      },
-      "limcaBook": {
-        "title": "Limca Book of World Records",
-        "subtitle": "36 Record Categories — 2013",
-        "description": "Organised world-record competitions across 36 categories at Erode Hindu Kalvi Nilayam and Hindu International School, earning an entry in the Limca Book of World Records.",
-        "year": "2013"
-      },
-      "asianBook": {
-        "title": "Asian & Tamilan Book of Records",
-        "subtitle": "Student Achievement Drive",
-        "description": "The same 2013 inter-school world-record drive also earned recognition in the Asian Book of World Records and the Tamilan Book of World Records.",
-        "year": "2013"
-      },
-      "roleModel": {
-        "title": "State Role-Model Citation",
-        "subtitle": "Dialysis Centre — Government of Tamil Nadu",
-        "description": "The dialysis unit co-managed by him was publicly cited by Erode District Collector C. Kathiravan as \"a role model for the entire state\" of Tamil Nadu.",
-        "year": "2024"
-      },
-      "rajagopuram": {
-        "title": "Rajagopuram Consecration",
-        "subtitle": "Kasturi Ranganathar Temple",
-        "description": "Constructed and consecrated the grand Rajagopuram of Erode Town Kasturi Ranganathar Temple at ₹1.25 crore — felicitated by religious and civic leaders of Erode.",
-        "year": "2008"
-      },
-      "canadaGrant": {
-        "title": "Tamil Association of Canada Grant",
-        "subtitle": "C.K.K. Trust — Global Outreach",
-        "description": "Contributed ₹7 lakhs to the Tamil Association of Canada through the C.K.K. Trust, extending Erode's cultural and linguistic heritage to the global diaspora.",
-        "year": "2022"
-      },
-      "politicalEminence": {
-        "title": "Cross-Party Political Eminence",
-        "subtitle": "Sought by CM & Cabinet Ministers",
-        "description": "A testament to his community stature — former Chief Minister Edappadi K. Palaniswami and Minister K.A. Sengottaiyan personally sought his support, crossing party lines.",
-        "year": "2024–2026"
+      "items": {
+        "feeConcession": {
+          "title": "₹23 Crore Fee Concession",
+          "subtitle": "Erode Hindu Kalvi Nilayam",
+          "description": "Provided ₹23 crores in tuition fee concessions to students, ensuring quality education reaches every deserving child regardless of financial background.",
+          "year": "2008 – Present"
+        },
+        "teacherGratuity": {
+          "title": "₹3 Crore Teacher Gratuity",
+          "subtitle": "Faculty Welfare Initiative",
+          "description": "Disbursed ₹3 crores as retirement gratuity and benefits to dedicated teachers, recognising lifelong contributions to education.",
+          "year": "2008 – Present"
+        },
+        "aruseva": {
+          "title": "Aruseva Foundation",
+          "subtitle": "Managing Trustee",
+          "description": "Founded and leads a trust providing free daily midday meals to patients at the Erode Government Hospital and their attendants — a daily act of compassion.",
+          "year": "2010 – Present"
+        },
+        "dialysisUnit": {
+          "title": "Dialysis Unit Felicitation",
+          "subtitle": "Olirum Erode Foundation",
+          "description": "Honoured at the landmark celebration of 1 lakh dialysis treatments served to 1,503 patients at Erode Government Hospital's charity dialysis unit.",
+          "year": "2024"
+        },
+        "bniBeacon": {
+          "title": "BNI Beacon Chapter Award",
+          "subtitle": "Regional Organisational Award",
+          "description": "Led 85-member BNI Beacon Chapter to generate ₹120 crores in local business contributions. Received the prestigious BNI regional organisational award on July 25.",
+          "year": "July 25"
+        },
+        "balusamyCo": {
+          "title": "K.K. Balusamy & Co. Golden Jubilee",
+          "subtitle": "50 Years of Excellence",
+          "description": "Celebrated the Golden Jubilee of the family textile legacy — K.K. Balusamy & Co. — under his stewardship as Executive Director, honoured with a special souvenir release.",
+          "year": "Golden Jubilee"
+        },
+        "limcaBook": {
+          "title": "Limca Book of World Records",
+          "subtitle": "36 Record Categories — 2013",
+          "description": "Organised world-record competitions across 36 categories at Erode Hindu Kalvi Nilayam and Hindu International School, earning an entry in the Limca Book of World Records.",
+          "year": "2013"
+        },
+        "asianBook": {
+          "title": "Asian & Tamilan Book of Records",
+          "subtitle": "Student Achievement Drive",
+          "description": "The same 2013 inter-school world-record drive also earned recognition in the Asian Book of World Records and the Tamilan Book of World Records.",
+          "year": "2013"
+        },
+        "roleModel": {
+          "title": "State Role-Model Citation",
+          "subtitle": "Dialysis Centre — Government of Tamil Nadu",
+          "description": "The dialysis unit co-managed by him was publicly cited by Erode District Collector C. Kathiravan as \"a role model for the entire state\" of Tamil Nadu.",
+          "year": "2024"
+        },
+        "rajagopuram": {
+          "title": "Rajagopuram Consecration",
+          "subtitle": "Kasturi Ranganathar Temple",
+          "description": "Constructed and consecrated the grand Rajagopuram of Erode Town Kasturi Ranganathar Temple at ₹1.25 crore — felicitated by religious and civic leaders of Erode.",
+          "year": "2008"
+        },
+        "canadaGrant": {
+          "title": "Tamil Association of Canada Grant",
+          "subtitle": "C.K.K. Trust — Global Outreach",
+          "description": "Contributed ₹7 lakhs to the Tamil Association of Canada through the C.K.K. Trust, extending Erode's cultural and linguistic heritage to the global diaspora.",
+          "year": "2022"
+        },
+        "politicalEminence": {
+          "title": "Cross-Party Political Eminence",
+          "subtitle": "Sought by CM & Cabinet Ministers",
+          "description": "A testament to his community stature — former Chief Minister Edappadi K. Palaniswami and Minister K.A. Sengottaiyan personally sought his support, crossing party lines.",
+          "year": "2024–2026"
+        }
       }
-    }
-  },
+    },
     "culturalSection": {
       "eyebrow": "Legacy · Language · Literature",
       "titleNormal1": "Cultural & ",
@@ -1427,70 +1425,70 @@
         }
       }
     },
-  "testimonialRecords": {
-    "eyebrow": "What People Say",
-    "title": "Voices of Impact",
-    "categories": {
-      "all": "All",
-      "student": "Student",
-      "teacher": "Teacher",
-      "communityLeader": "Community Leader",
-      "businessLeader": "Business Leader",
-      "beneficiary": "Beneficiary"
-    },
-    "items": {
-      "priyaLakshmi": {
-        "quote": "The fee concession I received changed everything. Without Mr. Arunkumar's initiative, my family could never have afforded this education. Today I am an engineer because of that one act of generosity.",
-        "name": "Priya Lakshmi",
-        "role": "Alumni, EHKN Matric School"
+    "testimonialRecords": {
+      "eyebrow": "What People Say",
+      "title": "Voices of Impact",
+      "categories": {
+        "all": "All",
+        "student": "Student",
+        "teacher": "Teacher",
+        "communityLeader": "Community Leader",
+        "businessLeader": "Business Leader",
+        "beneficiary": "Beneficiary"
       },
-      "karthikRajan": {
-        "quote": "Participating in the world record event in 2013 was the proudest day of my school life. He made us believe we could achieve something extraordinary.",
-        "name": "Karthik Rajan",
-        "role": "Student, Hindu Global School"
-      },
-      "mrsSaraswathi": {
-        "quote": "After 28 years of service, receiving my full gratuity on retirement was not something I expected. Mr. Arunkumar ensured every teacher was treated with the dignity they deserved.",
-        "name": "Mrs. Saraswathi",
-        "role": "Retired Teacher, EHKN"
-      },
-      "mrVenkadesh": {
-        "quote": "He built an institution where teachers are respected, not just employed. That culture starts from the top — from him.",
-        "name": "Mr. Venkatesh",
-        "role": "Senior Faculty, Erode Arts College"
-      },
-      "sSanthakumari": {
-        "quote": "The dialysis unit he supported has quietly saved over a thousand lives. He never sought credit — he just made sure it worked.",
-        "name": "S. Santhakumari",
-        "role": "Joint Director, Medical & Rural Health Services"
-      },
-      "cKathiravan": {
-        "quote": "In 13 years of the government-charity dialysis partnership, his team's consistency has been remarkable. Erode is fortunate to have such a son.",
-        "name": "C. Kathiravan",
-        "role": "District Collector, Erode"
-      },
-      "chandrasekar": {
-        "quote": "Leading the BNI Beacon Chapter alongside him was a masterclass in networking. ₹120 crores in business generated — and he made every member feel like family.",
-        "name": "Chandrasekar",
-        "role": "Managing Director, Escom Group"
-      },
-      "senthilKumar": {
-        "quote": "Ninety percent of textile shop owners on Bazaar Street learned the trade under his roof. That is not business — that is legacy.",
-        "name": "Senthil Kumar",
-        "role": "Director, Sakthi Masala"
-      },
-      "meenakshiDevi": {
-        "quote": "My husband needed dialysis three times a week. The free meals from Arul Seva Sangam meant I could stay by his side every single day without worrying about food.",
-        "name": "Meenakshi Devi",
-        "role": "Patient Attendant, Erode Govt Hospital"
-      },
-      "thalapathi": {
-        "quote": "He donated equipment worth ₹6 lakhs to our crematorium so families in grief would not face any hardship. That kind of service comes from the heart.",
-        "name": "Thalapathi",
-        "role": "Trustee, Erode Aatma"
+      "items": {
+        "priyaLakshmi": {
+          "quote": "The fee concession I received changed everything. Without Mr. Arunkumar's initiative, my family could never have afforded this education. Today I am an engineer because of that one act of generosity.",
+          "name": "Priya Lakshmi",
+          "role": "Alumni, EHKN Matric School"
+        },
+        "karthikRajan": {
+          "quote": "Participating in the world record event in 2013 was the proudest day of my school life. He made us believe we could achieve something extraordinary.",
+          "name": "Karthik Rajan",
+          "role": "Student, Hindu Global School"
+        },
+        "mrsSaraswathi": {
+          "quote": "After 28 years of service, receiving my full gratuity on retirement was not something I expected. Mr. Arunkumar ensured every teacher was treated with the dignity they deserved.",
+          "name": "Mrs. Saraswathi",
+          "role": "Retired Teacher, EHKN"
+        },
+        "mrVenkadesh": {
+          "quote": "He built an institution where teachers are respected, not just employed. That culture starts from the top — from him.",
+          "name": "Mr. Venkatesh",
+          "role": "Senior Faculty, Erode Arts College"
+        },
+        "sSanthakumari": {
+          "quote": "The dialysis unit he supported has quietly saved over a thousand lives. He never sought credit — he just made sure it worked.",
+          "name": "S. Santhakumari",
+          "role": "Joint Director, Medical & Rural Health Services"
+        },
+        "cKathiravan": {
+          "quote": "In 13 years of the government-charity dialysis partnership, his team's consistency has been remarkable. Erode is fortunate to have such a son.",
+          "name": "C. Kathiravan",
+          "role": "District Collector, Erode"
+        },
+        "chandrasekar": {
+          "quote": "Leading the BNI Beacon Chapter alongside him was a masterclass in networking. ₹120 crores in business generated — and he made every member feel like family.",
+          "name": "Chandrasekar",
+          "role": "Managing Director, Escom Group"
+        },
+        "senthilKumar": {
+          "quote": "Ninety percent of textile shop owners on Bazaar Street learned the trade under his roof. That is not business — that is legacy.",
+          "name": "Senthil Kumar",
+          "role": "Director, Sakthi Masala"
+        },
+        "meenakshiDevi": {
+          "quote": "My husband needed dialysis three times a week. The free meals from Aruseva Foundation meant I could stay by his side every single day without worrying about food.",
+          "name": "Meenakshi Devi",
+          "role": "Patient Attendant, Erode Govt Hospital"
+        },
+        "thalapathi": {
+          "quote": "He donated equipment worth ₹6 lakhs to our crematorium so families in grief would not face any hardship. That kind of service comes from the heart.",
+          "name": "Thalapathi",
+          "role": "Trustee, Erode Aatma"
+        }
       }
-    }
-  },
+    },
     "political": {
       "title": "Public Leadership",
       "subtitle": "Serving the people with integrity and compassion.",
@@ -1525,54 +1523,54 @@
         }
       }
     },
-  "pictures": {
-    "eyebrow": "Photo Gallery",
-    "tabs": {
-      "all": {
-        "label": "All",
-        "title": "A Life of Purpose & Legacy",
-        "description": "A curated collection of moments that define a journey shaped by service, honour, culture, and community — each image a chapter in an extraordinary story."
-      },
-      "business": {
-        "label": "Business",
-        "title": "Ventures & Visionary Leadership",
-        "description": "Milestones from boardrooms to groundbreakings — capturing the entrepreneurial spirit and strategic vision that built institutions and transformed industries."
-      },
-      "hkn": {
-        "label": "Hindu Kalvi Nilayam",
-        "title": "Hindu Kalvi Nilayam",
-        "description": "Dedicated to the pursuit of knowledge rooted in tradition — moments from the classrooms, ceremonies, and cultural events that nurture young minds with values and wisdom."
-      },
-      "awards": {
-        "label": "Awards & Recognition",
-        "title": "Honours Bestowed, Excellence Acknowledged",
-        "description": "A gallery of recognition from peers, institutions, and governments — celebrating achievements that have left an indelible mark on society and inspired generations."
-      },
-      "social": {
-        "label": "Social & Community",
-        "title": "Social & Community Activities",
-        "description": "From rural outreach to urban initiatives — documenting the relentless commitment to uplift communities, champion causes, and stand beside those who need it most."
-      },
-      "personal": {
-        "label": "Personal & Legacy",
-        "title": "Personal Moments & Enduring Legacy",
-        "description": "Intimate glimpses behind the public persona — family, reflection, celebration, and the quiet moments that shaped the character of a remarkable individual."
+    "pictures": {
+      "eyebrow": "Photo Gallery",
+      "tabs": {
+        "all": {
+          "label": "All",
+          "title": "A Life of Purpose & Legacy",
+          "description": "A curated collection of moments that define a journey shaped by service, honour, culture, and community — each image a chapter in an extraordinary story."
+        },
+        "business": {
+          "label": "Business",
+          "title": "Ventures & Visionary Leadership",
+          "description": "Milestones from boardrooms to groundbreakings — capturing the entrepreneurial spirit and strategic vision that built institutions and transformed industries."
+        },
+        "hkn": {
+          "label": "Hindu Kalvi Nilayam",
+          "title": "Hindu Kalvi Nilayam",
+          "description": "Dedicated to the pursuit of knowledge rooted in tradition — moments from the classrooms, ceremonies, and cultural events that nurture young minds with values and wisdom."
+        },
+        "awards": {
+          "label": "Awards & Recognition",
+          "title": "Honours Bestowed, Excellence Acknowledged",
+          "description": "A gallery of recognition from peers, institutions, and governments — celebrating achievements that have left an indelible mark on society and inspired generations."
+        },
+        "social": {
+          "label": "Social & Community",
+          "title": "Social & Community Activities",
+          "description": "From rural outreach to urban initiatives — documenting the relentless commitment to uplift communities, champion causes, and stand beside those who need it most."
+        },
+        "personal": {
+          "label": "Personal & Legacy",
+          "title": "Personal Moments & Enduring Legacy",
+          "description": "Intimate glimpses behind the public persona — family, reflection, celebration, and the quiet moments that shaped the character of a remarkable individual."
+        }
       }
-    }
-  },
-  "galleryHero": {
-    "eyebrow": "Frames of a Journey",
-    "title": {
-      "row1": { "word1": "Seen", "word2": "With", "word3": "Legacy." },
-      "row2": { "word4": "Filled", "word5": "With", "word6": "Moments." }
     },
-    "subtitle": "A collection of moments capturing leadership, legacy, growth, and the journey that continues to inspire generations.",
-    "stats": [
-      { "num": "3+", "label": "Decades of Excellence" },
-      { "num": "12", "label": "Industry Accolades" },
-      { "num": "50K+", "label": "Lives Transformed" }
-    ]
-  },
+    "galleryHero": {
+      "eyebrow": "Frames of a Journey",
+      "title": {
+        "row1": { "word1": "Seen", "word2": "With", "word3": "Legacy." },
+        "row2": { "word4": "Filled", "word5": "With", "word6": "Moments." }
+      },
+      "subtitle": "A collection of moments capturing leadership, legacy, growth, and the journey that continues to inspire generations.",
+      "stats": [
+        { "num": "3+", "label": "Decades of Excellence" },
+        { "num": "12", "label": "Industry Accolades" },
+        { "num": "50K+", "label": "Lives Transformed" }
+      ]
+    },
     "gallery": {
       "title": "Gallery",
       "subtitle": "Moments that define a legacy."
@@ -1593,44 +1591,44 @@
       "phone": "+91 00000 00000",
       "emailAddress": "info@kkbgroup.com"
     },
-    
-  "footer": {
-    "quote": "Greatness endures not in monuments of stone, but in the lives transformed by a single act of service.",
-    "quoteAuthor": "Arun Kumar Balusamy",
-    "brandMain": "Tradition & Legacy",
-    "tagline": "A life dedicated to community, commerce, and the timeless pursuit of excellence.",
-    "headings": {
-      "navigate": "Navigate",
-      "ventures": "Ventures"
-    },
-    "navigation": {
-      "home": "Home",
-      "about": "About",
-      "business": "Business",
-      "political": "Political",
-      "gallery": "Gallery",
-      "news": "News",
-      "contact": "Contact"
-    },
-    "ventures": {
-      "kkb": "Woven with tradition, worn with pride",
-      "hinduSchool": "Nurturing minds, shaping futures"
-    },
-    "stats": {
-      "leadership": "Years of Leadership",
-      "lives": "Lives Touched",
-      "initiatives": "Community Initiatives",
-      "institutions": "Institutions Built"
-    },
-    "closing": {
-      "line1": "Legacy is not what we leave behind —",
-      "line2": "it is what continues because we lived."
-    },
-    "copyright": "© 2026 Arun Kumar Balusamy. All Rights Reserved.",
-    "privacyPolicy": "Privacy Policy",
-    "termsOfUse": "Terms of Use",
-    "credit": "Crafted with purpose by"
-  }
+
+    "footer": {
+      "quote": "Greatness endures not in monuments of stone, but in the lives transformed by a single act of service.",
+      "quoteAuthor": "Arun Kumar Balusamy",
+      "brandMain": "Tradition & Legacy",
+      "tagline": "A life dedicated to community, commerce, and the timeless pursuit of excellence.",
+      "headings": {
+        "navigate": "Navigate",
+        "ventures": "Ventures"
+      },
+      "navigation": {
+        "home": "Home",
+        "about": "About",
+        "business": "Business",
+        "political": "Political",
+        "gallery": "Gallery",
+        "news": "News",
+        "contact": "Contact"
+      },
+      "ventures": {
+        "kkb": "Woven with tradition, worn with pride",
+        "hinduSchool": "Nurturing minds, shaping futures"
+      },
+      "stats": {
+        "leadership": "Years of Leadership",
+        "lives": "Lives Touched",
+        "initiatives": "Community Initiatives",
+        "institutions": "Institutions Built"
+      },
+      "closing": {
+        "line1": "Legacy is not what we leave behind —",
+        "line2": "it is what continues because we lived."
+      },
+      "copyright": "© 2026 Arun Kumar Balusamy. All Rights Reserved.",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfUse": "Terms of Use",
+      "credit": "Crafted with purpose by"
+    }
   },
 
   "ta": {
@@ -1654,7 +1652,7 @@
           "மைல்கல்கள் & மரபு"
         ],
         "political": [
-          "தொலைநோக்கு",
+          "கொள்கைகள்",
           "கல்வி தாக்கம்",
           "தொண்டு நோக்கு",
           "குடிமை சேவை",
@@ -1675,7 +1673,7 @@
       "role1": "நிர்வாக தலைவர்",
       "role2": "KKB லுங்கி பிராண்ட்",
       "role3": "தொண்டர்",
-      "description": "வணிகமும் அனுதாபமும் கொண்ட ஒரு ஒளிமயமான ஆளுமை, அருண்குமார் பாலுசாமி KKB லுங்கி பிராண்டை நம்பகத்தன்மை மற்றும் சிறந்த தரத்தின் அடையாளமாக உருவாக்கியுள்ளார் — தன்னை ஊக்கப்படுத்தும் சமூகங்களை வளப்படுத்துவதற்காக தன்னை அர்ப்பணித்துள்ளார்.",
+      "description": "அருண்குமார் பாலுசாமி, KKB லுங்கியை நம்பகத்தன்மை மற்றும் தரத்தின் அடையாளமாக உயர்த்தியதுடன், சமூக முன்னேற்றத்திற்கும் அர்ப்பணிப்புடன் செயல்பட்டு வருகிறார்.",
       "cta": "அவரது பயணத்தை அறிக",
       "tagline": "மரபு & பாரம்பரியம்",
       "subheading": "நிர்வாக இயக்குனர், KKB குழுமம்",
@@ -1696,148 +1694,148 @@
         }
       }
     },
-  "pictures": {
-    "eyebrow": "புகைப்படக் கூடம்",
-    "tabs": {
-      "all": {
-        "label": "அனைத்தும்",
-        "title": "நோக்கமும் பாரம்பரியமும் மிக்க வாழ்வு",
-        "description": "சேவை, கௌரவம், கலாச்சாரம் மற்றும் சமூகத்தால் வடிவமைக்கப்பட்ட ஒரு பயணத்தை வரையறுக்கும் தருணங்களின் தொகுப்பு — ஒவ்வொரு படமும் ஒரு அசாதாரண கதையின் அத்தியாயம்."
-      },
-      "business": {
-        "label": "வணிகம்",
-        "title": "வணிக முயற்சிகள் & தொலைநோக்கு தலைமை",
-        "description": "ஆலோசனைக் கூட்டங்கள் முதல் அடித்தள விழாக்கள் வரை — நிறுவனங்களை உருவாக்கி தொழில்துறைகளை மாற்றியமைத்த தொழில்முனைவோர் ஆர்வத்தையும் மூலோபாய பார்வையையும் படம்பிடித்தல்."
-      },
-      "hkn": {
-        "label": "இந்து கல்வி நிலையம்",
-        "title": "இந்து கல்வி நிலையம்",
-        "description": "பாரம்பரியத்தில் வேரூன்றிய அறிவைப் பின்தொடர்வதற்கான அர்ப்பணிப்பு — இளம் மனங்களை மதிப்புகள் மற்றும் ஞானத்துடன் வளர்க்கும் வகுப்பறைகள், விழாக்கள் மற்றும் கலாச்சார நிகழ்வுகளின் தருணங்கள்."
-      },
-      "awards": {
-        "label": "விருதுகள் & அங்கீகாரம்",
-        "title": "வழங்கப்பட்ட கௌரவங்கள், அங்கீகரிக்கப்பட்ட மேன்மை",
-        "description": "சகாக்கள், நிறுவனங்கள் மற்றும் அரசாங்கங்களின் அங்கீகாரக் கூடம் — சமூகத்தில் அழியாத முத்திரையைப் பதித்து, தலைமுறைகளுக்கு ஊக்கமளித்த சாதனைகளைக் கொண்டாடுதல்."
-      },
-      "social": {
-        "label": "சமூகம் & பொதுநலம்",
-        "title": "சமூக மற்றும் கூட்டுறவு நடவடிக்கைகள்",
-        "description": "கிராமப்புற மக்கள் தொடர்பு முதல் நகர்ப்புற முயற்சிகள் வரை — சமூகங்களை மேம்படுத்துவதற்கும், நல்வாழ்விற்காகப் போராடுவதற்கும், தேவைப்படுபவர்களின் பின்னே நிற்பதற்குமான அயராத அர்ப்பணிப்பைப் பதிவுசெய்தல்."
-      },
-      "personal": {
-        "label": "தனிப்பட்டவை & பாரம்பரியம்",
-        "title": "தனிப்பட்ட தருணங்கள் & நிலைத்திருக்கும் பாரம்பரியம்",
-        "description": "பொது வாழ்க்கைக்குப் பின்னால் இருக்கும் நெருக்கமான பார்வைகள் — குடும்பம், சிந்தனை, கொண்டாட்டம் மற்றும் ஒரு சிறந்த மனிதரின் ஆளுமையை வடிவமைத்த அமைதியான தருணங்கள்."
+    "pictures": {
+      "eyebrow": "புகைப்படக் கூடம்",
+      "tabs": {
+        "all": {
+          "label": "அனைத்தும்",
+          "title": "நோக்கமும் பாரம்பரியமும் மிக்க வாழ்வு",
+          "description": "சேவை, கௌரவம், கலாச்சாரம் மற்றும் சமூகத்தால் வடிவமைக்கப்பட்ட ஒரு பயணத்தை வரையறுக்கும் தருணங்களின் தொகுப்பு — ஒவ்வொரு படமும் ஒரு அசாதாரண கதையின் அத்தியாயம்."
+        },
+        "business": {
+          "label": "வணிகம்",
+          "title": "வணிக முயற்சிகள் & தொலைநோக்கு தலைமை",
+          "description": "ஆலோசனைக் கூட்டங்கள் முதல் அடித்தள விழாக்கள் வரை — நிறுவனங்களை உருவாக்கி தொழில்துறைகளை மாற்றியமைத்த தொழில்முனைவோர் ஆர்வத்தையும் மூலோபாய பார்வையையும் படம்பிடித்தல்."
+        },
+        "hkn": {
+          "label": "இந்து கல்வி நிலையம்",
+          "title": "இந்து கல்வி நிலையம்",
+          "description": "பாரம்பரியத்தில் வேரூன்றிய அறிவைப் பின்தொடர்வதற்கான அர்ப்பணிப்பு — இளம் மனங்களை மதிப்புகள் மற்றும் ஞானத்துடன் வளர்க்கும் வகுப்பறைகள், விழாக்கள் மற்றும் கலாச்சார நிகழ்வுகளின் தருணங்கள்."
+        },
+        "awards": {
+          "label": "விருதுகள் & அங்கீகாரம்",
+          "title": "வழங்கப்பட்ட கௌரவங்கள், அங்கீகரிக்கப்பட்ட மேன்மை",
+          "description": "சகாக்கள், நிறுவனங்கள் மற்றும் அரசாங்கங்களின் அங்கீகாரக் கூடம் — சமூகத்தில் அழியாத முத்திரையைப் பதித்து, தலைமுறைகளுக்கு ஊக்கமளித்த சாதனைகளைக் கொண்டாடுதல்."
+        },
+        "social": {
+          "label": "சமூகம் & பொதுநலம்",
+          "title": "சமூக மற்றும் கூட்டுறவு நடவடிக்கைகள்",
+          "description": "கிராமப்புற மக்கள் தொடர்பு முதல் நகர்ப்புற முயற்சிகள் வரை — சமூகங்களை மேம்படுத்துவதற்கும், நல்வாழ்விற்காகப் போராடுவதற்கும், தேவைப்படுபவர்களின் பின்னே நிற்பதற்குமான அயராத அர்ப்பணிப்பைப் பதிவுசெய்தல்."
+        },
+        "personal": {
+          "label": "தனிப்பட்டவை & பாரம்பரியம்",
+          "title": "தனிப்பட்ட தருணங்கள் & நிலைத்திருக்கும் பாரம்பரியம்",
+          "description": "பொது வாழ்க்கைக்குப் பின்னால் இருக்கும் நெருக்கமான பார்வைகள் — குடும்பம், சிந்தனை, கொண்டாட்டம் மற்றும் ஒரு சிறந்த மனிதரின் ஆளுமையை வடிவமைத்த அமைதியான தருணங்கள்."
+        }
       }
-    }
-  },
-  "testimonialRecords": {
-    "eyebrow": "மக்கள் கூறுபவை",
-    "title": "தாக்கத்தின் குரல்கள்",
-    "categories": {
-      "all": "அனைத்தும்",
-      "student": "மாணவர்",
-      "teacher": "ஆசிரியர்",
-      "communityLeader": "சமூகத் தலைவர்",
-      "businessLeader": "வணிகத் தலைவர்",
-      "beneficiary": "பயனடைந்தோர்"
     },
-    "items": {
-      "priyaLakshmi": {
-        "quote": "நான் பெற்ற கல்வி கட்டணச் சலுகை எல்லாவற்றையும் மாற்றியது. திரு. அருண்குமாரின் இந்த முயற்சி இல்லையென்றால், என் குடும்பத்தினரால் இந்த படிப்பிற்கான செலவைச் சுமந்திருக்க முடியாது. இன்று நான் ஒரு பொறியியலாளராக இருக்கிறேன் என்றால் அதற்கு அவரது அந்த ஒரு பெருந்தன்மையான செயலே காரணம்.",
-        "name": "பிரியா லட்சுமி",
-        "role": "முன்னாள் மாணவர், EHKN மெட்ரிக் பள்ளி"
+    "testimonialRecords": {
+      "eyebrow": "மக்கள் கூறுபவை",
+      "title": "தாக்கத்தின் குரல்கள்",
+      "categories": {
+        "all": "அனைத்தும்",
+        "student": "மாணவர்",
+        "teacher": "ஆசிரியர்",
+        "communityLeader": "சமூகத் தலைவர்",
+        "businessLeader": "வணிகத் தலைவர்",
+        "beneficiary": "பயனடைந்தோர்"
       },
-      "karthikRajan": {
-        "quote": "2013 ஆம் ஆண்டு நடந்த உலக சாதனை நிகழ்வில் பங்கேற்றது என் பள்ளி வாழ்க்கையின் மிக பெருமையான நாளாகும். நாம் அசாதாரணமான ஒன்றை சாதிக்க முடியும் என்று அவர் எங்களை நம்ப வைத்தார்.",
-        "name": "கார்த்திக் ராஜன்",
-        "role": "மாணவர், இந்து குளோபல் பள்ளி"
-      },
-      "mrsSaraswathi": {
-        "quote": "28 ஆண்டுகள் பணிக்குப் பிறகு, ஓய்வு பெறும்போது எனது முழு பணிக்கொடையையும் பெறுவேன் என்று நான் எதிர்பார்க்கவில்லை. ஒவ்வொரு ஆசிரியரும் தங்களுக்குரிய கண்ணியத்துடன் நடத்தப்படுவதை திரு. அருண்குமார் உறுதி செய்தார்.",
-        "name": "திருமதி. சரஸ்வதி",
-        "role": "ஓய்வு பெற்ற ஆசிரியர், EHKN"
-      },
-      "mrVenkadesh": {
-        "quote": "ஆசிரியர்கள் வெறும் பணியாளர்களாக அல்லாமல், மதிக்கப்படும் ஒரு நிறுவனத்தை அவர் உருவாக்கினார். அந்தப் பண்பாடு அவரிடமிருந்தே தொடங்குகிறது.",
-        "name": "திரு. வெங்கடேஷ்",
-        "role": "மூத்த ஆசிரியர், ஈரோடு கலைக் கல்லூரி"
-      },
-      "sSanthakumari": {
-        "quote": "அவர் ஆதரவளித்த டயாலிசிஸ் பிரிவு ஆயிரத்திற்கும் மேற்பட்ட உயிர்களை அமைதியாகக் காப்பாற்றியுள்ளது. அவர் ஒருபோதும் விளம்பரத்தை விரும்பியதில்லை — அது சரியாகச் செயல்படுவதை மட்டுமே உறுதி செய்தார்.",
-        "name": "எஸ். சாந்தகுமாரி",
-        "role": "இணை இயக்குநர், மருத்துவம் மற்றும் ஊரக சுகாதாரப் பணிகள்"
-      },
-      "cKathiravan": {
-        "quote": "அரசு-அறக்கட்டளை டயாலிசிஸ் கூட்டுறவின் 13 ஆண்டுகளில், இவரது குழுவின் அர்ப்பணிப்பு மற்றும் நிலைத்தன்மை குறிப்பிடத்தக்கது. இப்படி ஒரு மகனைப் பெற ஈரோடு கொடுத்து வைத்திருக்கிறது.",
-        "name": "சி. கதிரவன்",
-        "role": "மாவட்ட ஆட்சியர், ஈரோடு"
-      },
-      "chandrasekar": {
-        "quote": "அவருடன் இணைந்து பி.என்.ஐ பீக்கன் சாப்டரை வழிநடத்தியது வணிகத் தொடர்புகளுக்கான ஒரு சிறந்த பாடமாகும். ₹120 கோடி வணிகம் உருவாக்கப்பட்டது — மேலும் அவர் ஒவ்வொரு உறுப்பினரையும் தன் குடும்பம்போல் உணரச் செய்தார்.",
-        "name": "சந்திரசேகர்",
-        "role": "மேலாண் இயக்குநர், எஸ்காம் குரூப்"
-      },
-      "senthilKumar": {
-        "quote": "பஜார் வீதியில் உள்ள ஜவுளிக் கடை உரிமையாளர்களில் தொண்ணூறு சதவீதம் பேர் இவருடைய வழிகாட்டுதலின் கீழ் தொழிலைக் கற்றுக்கொண்டவர்கள். அது வெறும் வணிகம் அல்ல — அதுவொரு மாபெரும் பாரம்பரியம்.",
-        "name": "செந்தில் குமார்",
-        "role": "இயக்குநர், சக்தி மசாலா"
-      },
-      "meenakshiDevi": {
-        "quote": "என் கணவருக்கு வாரத்திற்கு மூன்று முறை டயாலிசிஸ் செய்ய வேண்டியிருந்தது. அருள் சேவை சங்கத்தின் இலவச உணவு வழங்கல் திட்டத்தால், உணவைப் பற்றி கவலைப்படாமல் தினமும் அவருடன் என்னால் இருக்க முடிந்தது.",
-        "name": "மீனாட்சி தேவி",
-        "role": "நோயாளி உதவியாளர், ஈரோடு அரசு மருத்துவமனை"
-      },
-      "thalapathi": {
-        "quote": "துயரத்தில் இருக்கும் குடும்பங்கள் எந்தவொரு சிரமத்தையும் எதிர்கொள்ளக் கூடாது என்பதற்காக எங்கள் சுடுகாட்டிற்கு ₹6 லட்சம் மதிப்புள்ள உபகரணங்களை நன்கொடையாக வழங்கினார். அந்த வகையான சேவை இதயத்திலிருந்து மட்டுமே வரும்.",
-        "name": "தளபதி",
-        "role": "அறங்காவலர், ஈரோடு ஆத்மா"
+      "items": {
+        "priyaLakshmi": {
+          "quote": "நான் பெற்ற கல்வி கட்டணச் சலுகை எல்லாவற்றையும் மாற்றியது. திரு. அருண்குமாரின் இந்த முயற்சி இல்லையென்றால், என் குடும்பத்தினரால் இந்த படிப்பிற்கான செலவைச் சுமந்திருக்க முடியாது. இன்று நான் ஒரு பொறியியலாளராக இருக்கிறேன் என்றால் அதற்கு அவரது அந்த ஒரு பெருந்தன்மையான செயலே காரணம்.",
+          "name": "பிரியா லட்சுமி",
+          "role": "முன்னாள் மாணவர், EHKN மெட்ரிக் பள்ளி"
+        },
+        "karthikRajan": {
+          "quote": "2013 ஆம் ஆண்டு நடந்த உலக சாதனை நிகழ்வில் பங்கேற்றது என் பள்ளி வாழ்க்கையின் மிக பெருமையான நாளாகும். நாம் அசாதாரணமான ஒன்றை சாதிக்க முடியும் என்று அவர் எங்களை நம்ப வைத்தார்.",
+          "name": "கார்த்திக் ராஜன்",
+          "role": "மாணவர், இந்து குளோபல் பள்ளி"
+        },
+        "mrsSaraswathi": {
+          "quote": "28 ஆண்டுகள் பணிக்குப் பிறகு, ஓய்வு பெறும்போது எனது முழு பணிக்கொடையையும் பெறுவேன் என்று நான் எதிர்பார்க்கவில்லை. ஒவ்வொரு ஆசிரியரும் தங்களுக்குரிய கண்ணியத்துடன் நடத்தப்படுவதை திரு. அருண்குமார் உறுதி செய்தார்.",
+          "name": "திருமதி. சரஸ்வதி",
+          "role": "ஓய்வு பெற்ற ஆசிரியர், EHKN"
+        },
+        "mrVenkadesh": {
+          "quote": "ஆசிரியர்கள் வெறும் பணியாளர்களாக அல்லாமல், மதிக்கப்படும் ஒரு நிறுவனத்தை அவர் உருவாக்கினார். அந்தப் பண்பாடு அவரிடமிருந்தே தொடங்குகிறது.",
+          "name": "திரு. வெங்கடேஷ்",
+          "role": "மூத்த ஆசிரியர், ஈரோடு கலைக் கல்லூரி"
+        },
+        "sSanthakumari": {
+          "quote": "அவர் ஆதரவளித்த டயாலிசிஸ் பிரிவு ஆயிரத்திற்கும் மேற்பட்ட உயிர்களை அமைதியாகக் காப்பாற்றியுள்ளது. அவர் ஒருபோதும் விளம்பரத்தை விரும்பியதில்லை — அது சரியாகச் செயல்படுவதை மட்டுமே உறுதி செய்தார்.",
+          "name": "எஸ். சாந்தகுமாரி",
+          "role": "இணை இயக்குநர், மருத்துவம் மற்றும் ஊரக சுகாதாரப் பணிகள்"
+        },
+        "cKathiravan": {
+          "quote": "அரசு-அறக்கட்டளை டயாலிசிஸ் கூட்டுறவின் 13 ஆண்டுகளில், இவரது குழுவின் அர்ப்பணிப்பு மற்றும் நிலைத்தன்மை குறிப்பிடத்தக்கது. இப்படி ஒரு மகனைப் பெற ஈரோடு கொடுத்து வைத்திருக்கிறது.",
+          "name": "சி. கதிரவன்",
+          "role": "மாவட்ட ஆட்சியர், ஈரோடு"
+        },
+        "chandrasekar": {
+          "quote": "அவருடன் இணைந்து பி.என்.ஐ பீக்கன் சாப்டரை வழிநடத்தியது வணிகத் தொடர்புகளுக்கான ஒரு சிறந்த பாடமாகும். ₹120 கோடி வணிகம் உருவாக்கப்பட்டது — மேலும் அவர் ஒவ்வொரு உறுப்பினரையும் தன் குடும்பம்போல் உணரச் செய்தார்.",
+          "name": "சந்திரசேகர்",
+          "role": "மேலாண் இயக்குநர், எஸ்காம் குரூப்"
+        },
+        "senthilKumar": {
+          "quote": "பஜார் வீதியில் உள்ள ஜவுளிக் கடை உரிமையாளர்களில் தொண்ணூறு சதவீதம் பேர் இவருடைய வழிகாட்டுதலின் கீழ் தொழிலைக் கற்றுக்கொண்டவர்கள். அது வெறும் வணிகம் அல்ல — அதுவொரு மாபெரும் பாரம்பரியம்.",
+          "name": "செந்தில் குமார்",
+          "role": "இயக்குநர், சக்தி மசாலா"
+        },
+        "meenakshiDevi": {
+          "quote": "என் கணவருக்கு வாரத்திற்கு மூன்று முறை டயாலிசிஸ் செய்ய வேண்டியிருந்தது. அருள் சேவை சங்கத்தின் இலவச உணவு வழங்கல் திட்டத்தால், உணவைப் பற்றி கவலைப்படாமல் தினமும் அவருடன் என்னால் இருக்க முடிந்தது.",
+          "name": "மீனாட்சி தேவி",
+          "role": "நோயாளி உதவியாளர், ஈரோடு அரசு மருத்துவமனை"
+        },
+        "thalapathi": {
+          "quote": "துயரத்தில் இருக்கும் குடும்பங்கள் எந்தவொரு சிரமத்தையும் எதிர்கொள்ளக் கூடாது என்பதற்காக எங்கள் சுடுகாட்டிற்கு ₹6 லட்சம் மதிப்புள்ள உபகரணங்களை நன்கொடையாக வழங்கினார். அந்த வகையான சேவை இதயத்திலிருந்து மட்டுமே வரும்.",
+          "name": "தளபதி",
+          "role": "அறங்காவலர், ஈரோடு ஆத்மா"
+        }
       }
-    }
-  },
-  "statisticalRecords": {
-    "eyebrow": "புள்ளிவிவரங்கள்",
-    "title": "புள்ளிவிவரங்களில் நம் தாக்கம்",
-    "subtitle": "வெறும் வார்த்தைகளால் அல்லாமல், மாற்றமடைந்த மனிதர்களின் வாழ்வாதாரம், பலப்படுத்தப்பட்ட கல்வி நிறுவனங்கள் மற்றும் மேம்படுத்தப்பட்ட சமூகங்களின் வழியே அளவிடப்படும் வாழ்நாள் சாதனைப் பயணம்.",
-    "metrics": {
-      "educationalSupport": {
-        "value": "₹23",
-        "unit": "கோடி",
-        "label": "கல்வித்\nதுறை ஆதரவு",
-        "sublabel": "மாணவர்களுக்கான கல்வி கட்டணச் சலுகைகள்"
-      },
-      "teacherWelfare": {
-        "value": "₹3",
-        "unit": "கோடி",
-        "label": "ஆசிரியர்கள்\nநலன்",
-        "sublabel": "வழங்கப்பட்ட ஓய்வூதியப் பணிக்கொடைகள்"
-      },
-      "dialysisTreatments": {
-        "value": "1லட்சம்+",
-        "unit": "",
-        "label": "டயாலிசிஸ்\nசிகிச்சைகள்",
-        "sublabel": "அரசு மருத்துவமனையில் காக்கப்பட்ட உயிர்கள்"
-      },
-      "businessReferrals": {
-        "value": "2000+",
-        "unit": "",
-        "label": "வணிகப்\nபரிந்துரைகள்",
-        "sublabel": "பி.என்.ஐ பீக்கன் அமைப்பு மூலம் வழங்கப்பட்டவை"
-      },
-      "businessGenerated": {
-        "value": "₹120",
-        "unit": "கோடி",
-        "label": "உருவாக்கப்பட்ட\nவணிகம்",
-        "sublabel": "பி.என்.ஐ நெட்வொர்க் மூலமாக உள்ளூர் வர்த்தகம்"
-      },
-      "studentsImpacted": {
-        "value": "10ஆயிரம்+",
-        "unit": "",
-        "label": "பயனடைந்த\nமாணவர்கள்",
-        "sublabel": "கல்வி நிறுவனங்கள் & கல்வி உதவித்தொகை மூலம்"
+    },
+    "statisticalRecords": {
+      "eyebrow": "புள்ளிவிவரங்கள்",
+      "title": "புள்ளிவிவரங்களில் நம் தாக்கம்",
+      "subtitle": "வெறும் வார்த்தைகளால் அல்லாமல், மாற்றமடைந்த மனிதர்களின் வாழ்வாதாரம், பலப்படுத்தப்பட்ட கல்வி நிறுவனங்கள் மற்றும் மேம்படுத்தப்பட்ட சமூகங்களின் வழியே அளவிடப்படும் வாழ்நாள் சாதனைப் பயணம்.",
+      "metrics": {
+        "educationalSupport": {
+          "value": "₹23",
+          "unit": "கோடி",
+          "label": "கல்வித்\nதுறை ஆதரவு",
+          "sublabel": "மாணவர்களுக்கான கல்வி கட்டணச் சலுகைகள்"
+        },
+        "teacherWelfare": {
+          "value": "₹3",
+          "unit": "கோடி",
+          "label": "ஆசிரியர்கள்\nநலன்",
+          "sublabel": "வழங்கப்பட்ட ஓய்வூதியப் பணிக்கொடைகள்"
+        },
+        "dialysisTreatments": {
+          "value": "1லட்சம்+",
+          "unit": "",
+          "label": "டயாலிசிஸ்\nசிகிச்சைகள்",
+          "sublabel": "அரசு மருத்துவமனையில் காக்கப்பட்ட உயிர்கள்"
+        },
+        "businessReferrals": {
+          "value": "2000+",
+          "unit": "",
+          "label": "வணிகப்\nபரிந்துரைகள்",
+          "sublabel": "பி.என்.ஐ பீக்கன் அமைப்பு மூலம் வழங்கப்பட்டவை"
+        },
+        "businessGenerated": {
+          "value": "₹120",
+          "unit": "கோடி",
+          "label": "உருவாக்கப்பட்ட\nவணிகம்",
+          "sublabel": "பி.என்.ஐ நெட்வொர்க் மூலமாக உள்ளூர் வர்த்தகம்"
+        },
+        "studentsImpacted": {
+          "value": "10ஆயிரம்+",
+          "unit": "",
+          "label": "பயனடைந்த\nமாணவர்கள்",
+          "sublabel": "கல்வி நிறுவனங்கள் & கல்வி உதவித்தொகை மூலம்"
+        }
       }
-    }
-  },
+    },
 
     "templePreservation": {
       "eyebrow": "பக்தி மற்றும் பாரம்பரியம்",
@@ -1884,7 +1882,7 @@
         }
       }
     },
-    
+
     "businessHighlight": {
       "eyebrow": "வணிக சிறப்பம்சம்",
       "title": "பிராண்டை கட்டமைத்தல்",
@@ -2044,94 +2042,94 @@
         "unit": "ஆண்டுதோறும்"
       }
     },
-  "awardsSection": {
-    "eyebrow": "விருதுகளும் அங்கீகாரங்களும்",
-    "title": "விருதுகள் & அங்கீகாரங்கள்",
-    "subtitle": "பல தசாப்தங்களாக மேற்கொண்ட பொதுநலச் சேவை, தொலைநோக்கு தலைமை மற்றும் கலாச்சாரப் பாதுகாப்புப் பணிகள் — தமிழக அளவிலும் சர்வதேச அளவிலும் உள்ள நிறுவனங்கள் மற்றும் அரசுகளால் அங்கீகரிக்கப்பட்டுள்ளன.",
-    "categories": {
-      "educational": "கல்விப் பணி விருது",
-      "community": "சமூகச் சேவை",
-      "business": "வணிகத் தலைமை",
-      "worldRecord": "உலக சாதனை",
-      "honorary": "கௌரவப் பாராட்டு",
-      "tamilContribution": "தமிழ்ப்பங்களிப்பு",
-      "communityLead": "சமூகத் தலைமை"
-    },
-    "items": {
-      "feeConcession": {
-        "title": "₹23 கோடி கல்வி கட்டணச் சலுகை",
-        "subtitle": "ஈரோடு இந்து கல்வி நிலையம்",
-        "description": "பொருளாதாரப் பின்னணியைப் பொருட்படுத்தாமல் தகுதியுள்ள அனைத்து குழந்தைகளுக்கும் தரமான கல்வி கிடைப்பதை உறுதி செய்ய, மாணவர்களுக்கு ₹23 கோடி கல்வி கட்டண சலுகைகளை வழங்கியுள்ளார்.",
-        "year": "2008 – தற்போது வரை"
+    "awardsSection": {
+      "eyebrow": "விருதுகளும் அங்கீகாரங்களும்",
+      "title": "விருதுகள் & அங்கீகாரங்கள்",
+      "subtitle": "பல தசாப்தங்களாக மேற்கொண்ட பொதுநலச் சேவை, தொலைநோக்கு தலைமை மற்றும் கலாச்சாரப் பாதுகாப்புப் பணிகள் — தமிழக அளவிலும் சர்வதேச அளவிலும் உள்ள நிறுவனங்கள் மற்றும் அரசுகளால் அங்கீகரிக்கப்பட்டுள்ளன.",
+      "categories": {
+        "educational": "கல்விப் பணி விருது",
+        "community": "சமூகச் சேவை",
+        "business": "வணிகத் தலைமை",
+        "worldRecord": "உலக சாதனை",
+        "honorary": "கௌரவப் பாராட்டு",
+        "tamilContribution": "தமிழ்ப்பங்களிப்பு",
+        "communityLead": "சமூகத் தலைமை"
       },
-      "teacherGratuity": {
-        "title": "₹3 கோடி ஆசிரியர் பணிக்கொடை",
-        "subtitle": "ஆசிரியர் நல மேம்பாட்டுத் திட்டம்",
-        "description": "கல்விப் பணிக்கு ஆயுள் முழுவதும் பங்களிப்பு வழங்கிய அர்ப்பணிப்புமிக்க ஆசிரியர்களை அங்கீகரிக்கும் வகையில், ₹3 கோடியை ஓய்வூதியப் பணிக்கொடையாகவும் இதர பலன்களாகவும் வழங்கியுள்ளார்.",
-        "year": "2008 – தற்போது வரை"
-      },
-      "aruseva": {
-        "title": "அறுசுவை சங்கம்",
-        "subtitle": "நிர்வாக அறங்காவலர்",
-        "description": "ஈரோடு அரசு மருத்துவமனை நோயாளிகளுக்கும் அவர்களது உதவியாளர்களுக்கும் தினமும் மதிய உணவு இலவசமாக வழங்கும் அறக்கட்டளையை நிறுவி, தொடர்ந்து வழிநடத்தி வருகிறார்.",
-        "year": "2010 – தற்போது வரை"
-      },
-      "dialysisUnit": {
-        "title": "டயாலிசிஸ் மையப் பாராட்டு",
-        "subtitle": "ஒளிரும் ஈரோடு பவுண்டேஷன்",
-        "description": "ஈரோடு அரசு மருத்துவமனையின் இலவச டயாலிசிஸ் பிரிவில் 1,503 நோயாளிகளுக்கு 1 லட்சம் டயாலிசிஸ் சிகிச்சைகள் வழங்கிய மைல்கல் விழாவில் கௌரவிக்கப்பட்டார்.",
-        "year": "2024"
-      },
-      "bniBeacon": {
-        "title": "பி.என்.ஐ பீக்கன் சாப்டர் விருது",
-        "subtitle": "மண்டல அளவிலான நிறுவன விருது",
-        "description": "85 உறுப்பினர்களைக் கொண்ட பி.என்.ஐ பீக்கன் அமைப்பை வழிநடத்தி, ₹120 கோடி உள்ளூர் வணிகப் பங்களிப்பை உருவாக்கினார். இதற்காக ஜூலை 25 அன்று மதிப்புமிக்க பிராந்திய விருது வழங்கப்பட்டது.",
-        "year": "ஜூலை 25"
-      },
-      "balusamyCo": {
-        "title": "கே.கே. பாலுசாமி & கோ பொன் விழா",
-        "subtitle": "50 ஆண்டுகால சாதனைப் பயணம்",
-        "description": "குடும்ப ஜவுளி பாரம்பரிய நிறுவனமான கே.கே. பாலுசாமி & கோ நிறுவனத்தின் பொன்விழா கொண்டாட்டத்தை நிர்வாக இயக்குநராக முன்னின்று நடத்தி, சிறப்பு நினைவு மலரை வெளியிட்டார்.",
-        "year": "பொன் விழா"
-      },
-      "limcaBook": {
-        "title": "லிம்கா புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ்",
-        "subtitle": "36 சாதனைப் பிரிவுகள் — 2013",
-        "description": "ஈரோடு இந்து கல்வி நிலையம் மற்றும் இந்து இன்டர்நேஷனல் பள்ளியில் 36 பிரிவுகளில் உலக சாதனைப் போட்டிகளை ஒருங்கிணைத்து லிம்கா உலக சாதனைப் புத்தகத்தில் இடம் பிடித்தார்.",
-        "year": "2013"
-      },
-      "asianBook": {
-        "title": "ஏசியன் & தமிழன் புக் ஆஃப் ரெக்கார்ட்ஸ்",
-        "subtitle": "மாணவர் சாதனை இயக்கம்",
-        "description": "2013-ல் நடத்தப்பட்ட அதே பள்ளி அளவிலான உலக சாதனை இயக்கம், ஏசியன் புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ் மற்றும் தமிழன் புக் ஆஃப் ரெக்கார்ட்ஸ் ஆகியவற்றிலும் அங்கீகாரம் பெற்றது.",
-        "year": "2013"
-      },
-      "roleModel": {
-        "title": "மாநில முன்மாதிரி பாராட்டுச் சான்றிதழ்",
-        "subtitle": "டயாலிசிஸ் மையம் — தமிழ்நாடு அரசு",
-        "description": "அவரால் கூட்டாக நிர்வகிக்கப்படும் இலவச டயாலிசிஸ் பிரிவு, ஈரோடு மாவட்ட ஆட்சியர் சி. கதிரவன் அவர்களால் \"முழு தமிழகத்திற்கே ஒரு முன்மாதிரி\" என்று பகிரங்கமாகப் பாராட்டப்பட்டது.",
-        "year": "2024"
-      },
-      "rajagopuram": {
-        "title": "ராஜகோபுர மகா கும்பாபிஷேகம்",
-        "subtitle": "கஸ்தூரி ரங்கநாதர் திருக்கோவில்",
-        "description": "ஈரோடு டவுன் கஸ்தூரி ரங்கநாதர் கோவிலின் பிரமாண்ட ராஜகோபுரத்தை ₹1.25 கோடியில் அமைத்து குடமுழுக்கு செய்ததற்காக சமய மற்றும் குடிமைத் தலைவர்களால் பாராட்டப்பட்டார்.",
-        "year": "2008"
-      },
-      "canadaGrant": {
-        "title": "கனடா தமிழ் சங்க நிதி உதவி",
-        "subtitle": "சி.கே.கே அறக்கட்டளை — சர்வதேச அவுட்ரீச்",
-        "description": "சி.கே.கே அறக்கட்டளை மூலம் கனடா தமிழ் சங்கத்திற்கு ₹7 லட்சம் நிதியுதவி வழங்கி, ஈரோட்டின் கலாச்சார மற்றும் மொழி பாரம்பரியத்தை உலகளாவிய புலம்பெயர் தமிழர்களிடம் கொண்டு சேர்த்தார்.",
-        "year": "2022"
-      },
-      "politicalEminence": {
-        "title": "கட்சி கடந்த அரசியல் நன்மதிப்பு",
-        "subtitle": "முதலமைச்சர் & அமைச்சர்களின் வருகை",
-        "description": "அவரது சமூக அந்தஸ்துக்குச் சான்றாக — முன்னாள் முதலமைச்சர் எடப்பாடி கே. பழனிசாமி மற்றும் அமைச்சர் கே.ஏ. செங்கோட்டையன் ஆகியோர் கட்சி எல்லைகளைத் தாண்டி இவரை நேரில் சந்தித்து ஆதரவு கோரினர்.",
-        "year": "2024–2026"
+      "items": {
+        "feeConcession": {
+          "title": "₹23 கோடி கல்வி கட்டணச் சலுகை",
+          "subtitle": "ஈரோடு இந்து கல்வி நிலையம்",
+          "description": "பொருளாதாரப் பின்னணியைப் பொருட்படுத்தாமல் தகுதியுள்ள அனைத்து குழந்தைகளுக்கும் தரமான கல்வி கிடைப்பதை உறுதி செய்ய, மாணவர்களுக்கு ₹23 கோடி கல்வி கட்டண சலுகைகளை வழங்கியுள்ளார்.",
+          "year": "2008 – தற்போது வரை"
+        },
+        "teacherGratuity": {
+          "title": "₹3 கோடி ஆசிரியர் பணிக்கொடை",
+          "subtitle": "ஆசிரியர் நல மேம்பாட்டுத் திட்டம்",
+          "description": "கல்விப் பணிக்கு ஆயுள் முழுவதும் பங்களிப்பு வழங்கிய அர்ப்பணிப்புமிக்க ஆசிரியர்களை அங்கீகரிக்கும் வகையில், ₹3 கோடியை ஓய்வூதியப் பணிக்கொடையாகவும் இதர பலன்களாகவும் வழங்கியுள்ளார்.",
+          "year": "2008 – தற்போது வரை"
+        },
+        "aruseva": {
+          "title": "அறுசுவை சங்கம்",
+          "subtitle": "நிர்வாக அறங்காவலர்",
+          "description": "ஈரோடு அரசு மருத்துவமனை நோயாளிகளுக்கும் அவர்களது உதவியாளர்களுக்கும் தினமும் மதிய உணவு இலவசமாக வழங்கும் அறக்கட்டளையை நிறுவி, தொடர்ந்து வழிநடத்தி வருகிறார்.",
+          "year": "2010 – தற்போது வரை"
+        },
+        "dialysisUnit": {
+          "title": "டயாலிசிஸ் மையப் பாராட்டு",
+          "subtitle": "ஒளிரும் ஈரோடு பவுண்டேஷன்",
+          "description": "ஈரோடு அரசு மருத்துவமனையின் இலவச டயாலிசிஸ் பிரிவில் 1,503 நோயாளிகளுக்கு 1 லட்சம் டயாலிசிஸ் சிகிச்சைகள் வழங்கிய மைல்கல் விழாவில் கௌரவிக்கப்பட்டார்.",
+          "year": "2024"
+        },
+        "bniBeacon": {
+          "title": "பி.என்.ஐ பீக்கன் சாப்டர் விருது",
+          "subtitle": "மண்டல அளவிலான நிறுவன விருது",
+          "description": "85 உறுப்பினர்களைக் கொண்ட பி.என்.ஐ பீக்கன் அமைப்பை வழிநடத்தி, ₹120 கோடி உள்ளூர் வணிகப் பங்களிப்பை உருவாக்கினார். இதற்காக ஜூலை 25 அன்று மதிப்புமிக்க பிராந்திய விருது வழங்கப்பட்டது.",
+          "year": "ஜூலை 25"
+        },
+        "balusamyCo": {
+          "title": "கே.கே. பாலுசாமி & கோ பொன் விழா",
+          "subtitle": "50 ஆண்டுகால சாதனைப் பயணம்",
+          "description": "குடும்ப ஜவுளி பாரம்பரிய நிறுவனமான கே.கே. பாலுசாமி & கோ நிறுவனத்தின் பொன்விழா கொண்டாட்டத்தை நிர்வாக இயக்குநராக முன்னின்று நடத்தி, சிறப்பு நினைவு மலரை வெளியிட்டார்.",
+          "year": "பொன் விழா"
+        },
+        "limcaBook": {
+          "title": "லிம்கா புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ்",
+          "subtitle": "36 சாதனைப் பிரிவுகள் — 2013",
+          "description": "ஈரோடு இந்து கல்வி நிலையம் மற்றும் இந்து இன்டர்நேஷனல் பள்ளியில் 36 பிரிவுகளில் உலக சாதனைப் போட்டிகளை ஒருங்கிணைத்து லிம்கா உலக சாதனைப் புத்தகத்தில் இடம் பிடித்தார்.",
+          "year": "2013"
+        },
+        "asianBook": {
+          "title": "ஏசியன் & தமிழன் புக் ஆஃப் ரெக்கார்ட்ஸ்",
+          "subtitle": "மாணவர் சாதனை இயக்கம்",
+          "description": "2013-ல் நடத்தப்பட்ட அதே பள்ளி அளவிலான உலக சாதனை இயக்கம், ஏசியன் புக் ஆஃப் வேர்ல்ட் ரெக்கார்ட்ஸ் மற்றும் தமிழன் புக் ஆஃப் ரெக்கார்ட்ஸ் ஆகியவற்றிலும் அங்கீகாரம் பெற்றது.",
+          "year": "2013"
+        },
+        "roleModel": {
+          "title": "மாநில முன்மாதிரி பாராட்டுச் சான்றிதழ்",
+          "subtitle": "டயாலிசிஸ் மையம் — தமிழ்நாடு அரசு",
+          "description": "அவரால் கூட்டாக நிர்வகிக்கப்படும் இலவச டயாலிசிஸ் பிரிவு, ஈரோடு மாவட்ட ஆட்சியர் சி. கதிரவன் அவர்களால் \"முழு தமிழகத்திற்கே ஒரு முன்மாதிரி\" என்று பகிரங்கமாகப் பாராட்டப்பட்டது.",
+          "year": "2024"
+        },
+        "rajagopuram": {
+          "title": "ராஜகோபுர மகா கும்பாபிஷேகம்",
+          "subtitle": "கஸ்தூரி ரங்கநாதர் திருக்கோவில்",
+          "description": "ஈரோடு டவுன் கஸ்தூரி ரங்கநாதர் கோவிலின் பிரமாண்ட ராஜகோபுரத்தை ₹1.25 கோடியில் அமைத்து குடமுழுக்கு செய்ததற்காக சமய மற்றும் குடிமைத் தலைவர்களால் பாராட்டப்பட்டார்.",
+          "year": "2008"
+        },
+        "canadaGrant": {
+          "title": "கனடா தமிழ் சங்க நிதி உதவி",
+          "subtitle": "சி.கே.கே அறக்கட்டளை — சர்வதேச அவுட்ரீச்",
+          "description": "சி.கே.கே அறக்கட்டளை மூலம் கனடா தமிழ் சங்கத்திற்கு ₹7 லட்சம் நிதியுதவி வழங்கி, ஈரோட்டின் கலாச்சார மற்றும் மொழி பாரம்பரியத்தை உலகளாவிய புலம்பெயர் தமிழர்களிடம் கொண்டு சேர்த்தார்.",
+          "year": "2022"
+        },
+        "politicalEminence": {
+          "title": "கட்சி கடந்த அரசியல் நன்மதிப்பு",
+          "subtitle": "முதலமைச்சர் & அமைச்சர்களின் வருகை",
+          "description": "அவரது சமூக அந்தஸ்துக்குச் சான்றாக — முன்னாள் முதலமைச்சர் எடப்பாடி கே. பாலுசாமி மற்றும் அமைச்சர் கே.ஏ. செங்கோட்டையன் ஆகியோர் கட்சி எல்லைகளைத் தாண்டி இவரை நேரில் சந்தித்து ஆதரவு கோரினர்.",
+          "year": "2024–2026"
+        }
       }
-    }
-  },
+    },
     "service": {
       "eyebrow": "மக்களுக்கு அதிகாரம் அளித்தல்",
       "title": "வணிகத்தைத் தாண்டிய சேவை",
@@ -2256,7 +2254,7 @@
           "category": "நிறுவன பாரம்பரியம்",
           "tagline": "50 ஆண்டுகால வணிக நேர்மை",
           "title": "பொன் விழா மைல்கல்",
-          "desc": "கே.கே.பி. பழனிசாமி & கோ நிறுவனத்தை அதன் அடுத்த அரை நூற்றாண்டு காலத்திற்குள் வழிநடத்தி, மாநில முக்கிய பிரமுகர்களுடன் இணைந்து மதிப்புமிக்க பொன்விழா நினைவு மலரை வெளியிட்டார்.",
+          "desc": "கே.கே.பி. பாலுசாமி & கோ நிறுவனத்தை அதன் அடுத்த அரை நூற்றாண்டு காலத்திற்குள் வழிநடத்தி, மாநில முக்கிய பிரமுகர்களுடன் இணைந்து மதிப்புமிக்க பொன்விழா நினைவு மலரை வெளியிட்டார்.",
           "highlight": "50-வது ஆண்டு விழா"
         },
         "card2": {
@@ -2497,7 +2495,6 @@
       ]
     },
     "productsIndustries": {
-      
       "slides": {
         "s1": {
           "heading": "பாரம்பரிய லுங்கி தயாரிப்புகள்",
@@ -2626,19 +2623,27 @@
         }
       }
     },
-  "galleryHero": {
-    "eyebrow": "ஒரு பயணத்தின் தாளங்கள்",
-    "title": {
-      "row1": { "word1": "பாரம்பரிய", "word2": "வழியில்", "word3": "பார்வை." },
-      "row2": { "word4": "நினைவுகள்", "word5": "நிறைந்த", "word6": "தருணங்கள்." }
+    "galleryHero": {
+      "eyebrow": "ஒரு பயணத்தின் தாளங்கள்",
+      "title": {
+        "row1": {
+          "word1": "பாரம்பரிய",
+          "word2": "வழியில்",
+          "word3": "பார்வை."
+        },
+        "row2": {
+          "word4": "நினைவுகள்",
+          "word5": "நிறைந்த",
+          "word6": "தருணங்கள்."
+        }
+      },
+      "subtitle": "தலைமைத்துவம், பாரம்பரியம், வளர்ச்சி மற்றும் தலைமுறைகளைத் தொடர்ந்து ஊக்கப்படுத்தும் ஒரு பயணத்தை வெளிப்படுத்தும் தருணங்களின் தொகுப்பு.",
+      "stats": [
+        { "num": "3+", "label": "சாதனைப் பதிற்றாண்டுகள்" },
+        { "num": "12", "label": "தொழில்துறை விருதுகள்" },
+        { "num": "50K+", "label": "மாற்றமடைந்த வாழ்வாதாரங்கள்" }
+      ]
     },
-    "subtitle": "தலைமைத்துவம், பாரம்பரியம், வளர்ச்சி மற்றும் தலைமுறைகளைத் தொடர்ந்து ஊக்கப்படுத்தும் ஒரு பயணத்தை வெளிப்படுத்தும் தருணங்களின் தொகுப்பு.",
-    "stats": [
-      { "num": "3+", "label": "சாதனைப் பதிற்றாண்டுகள்" },
-      { "num": "12", "label": "தொழில்துறை விருதுகள்" },
-      { "num": "50K+", "label": "மாற்றமடைந்த வாழ்வாதாரங்கள்" }
-    ]
-  },
     "careerGrowth": {
       "kicker": "தொழில் வளர்ச்சி & கார்ப்பரேட் உயர்வு",
       "title": "உயர்வு இங்கே தொடங்குகிறது",
@@ -2798,7 +2803,7 @@
             { "val": "₹120 கோடி", "lbl": "வணிக மதிப்பு" }
           ],
           "paragraphs": [
-            "ஈரோட்டைச் சேர்ந்த கேகேபி & கோ நிறுவனத்தின் நிர்வாக இயக்குநர் அருண்குமார் பழனிசாமி அவர்களுக்கு, பிசினஸ் நெட்வொர்க் இன்டர்நேஷனல் (BNI) சுற்றுச்சூழல் அமைப்பில் சிறப்பான தொழில்முறை அர்ப்பணிப்பு மற்றும் மாற்றத்தக்க வணிகத் தாக்கத்தைப் பாராட்டி, மதிப்புமிக்க பிஎன்ஐ மண்டல விருது (BNI Regional Award) வழங்கப்பட்டது."
+            "ஈரோட்டைச் சேர்ந்த கேகேபி & கோ நிறுவனத்தின் நிர்வாக இயக்குநர் அருண்குமார் பாலுசாமி அவர்களுக்கு, பிசினஸ் நெட்வொர்க் இன்டர்நேஷனல் (BNI) சுற்றுச்சூழல் அமைப்பில் சிறப்பான தொழில்முறை அர்ப்பணிப்பு மற்றும் மாற்றத்தக்க வணிகத் தாக்கத்தைப் பாராட்டி, மதிப்புமிக்க பிஎன்ஐ மண்டல விருது (BNI Regional Award) வழங்கப்பட்டது."
           ],
           "points": [
             "2,000-க்கும் மேற்பட்ட வணிகப் பரிந்துரைகளை (Referrals) உருவாக்கி, அமைப்பின் வளர்ச்சிக்கு நேரடியாக வழிவகுத்தார்.",
@@ -2810,25 +2815,25 @@
         },
         {
           "id": 2,
-          "category": "பாரம்பரியம் & நிறுவனம்",
-          "tag": "பொன் விழா",
+          "category": "பாரம்பரியம் & வணிகம்",
+          "tag": "பொன்விழா",
           "visualTitlePre": "50 ஆண்டுகால ",
           "visualTitleEm": "பாரம்பரியம்",
           "visualTitlePost": "",
-          "contentTitle": "பொன் விழா — அரை நூற்றாண்டு கால வணிகச் சிறப்பு",
+          "contentTitle": "பொன்விழா — அரை நூற்றாண்டு வணிகச் சிறப்பு",
           "highlights": [
-            { "val": "1974", "lbl": "தொடங்கப்பட்ட ஆண்டு" },
-            { "val": "50வது", "lbl": "ஆண்டு விழா" },
-            { "val": "3 தலைமுறை", "lbl": "தலைமை" }
+            { "val": "50-வது", "lbl": "ஆண்டு விழா" },
+            { "val": "2 தலைமுறை", "lbl": "தலைமை" }
           ],
           "paragraphs": [
-            "ஈரோடு தெற்கு அக்ரஹாரம் வீதியில் அனு மந்தராயன் கோவில் அருகில் அமைந்துள்ள கேகேபி பழனிசாமி & கோ நிறுவனத்தின் பிரம்மாண்டமான பொன் விழா, ஈரோடு இந்து கல்வி நிறுவனத்தில் மிகச் சிறப்புடன் கொண்டாடப்பட்டது. இது ஜவுளி வர்த்தகத்தில் ஐந்து தசாப்த கால தொடர் சாதனையை குறிக்கிறது."
+            "ஈரோடு தெற்கு அனுமந்தராயன் கோயில் வீதியில் செயல்பட்டு வரும் கே.கே.பாலுசாமி அன்கோ நிறுவனத்தின் ஐம்பதாம் ஆண்டு பொன்விழா, ஈரோடு இந்து கல்வி நிலையத்தில் மிகுந்த சிறப்புடன் கொண்டாடப்பட்டது."
           ],
           "points": [
-            "சூர்யா பொறியியல் கல்லூரிச் செயலாளர் கலைச்செல்வன் பொன் விழா நினைவு மலரை வெளியிட, சண்முகா சால்ட் நிறுவனத் தலைவர் இராஜமாணிக்கம் அதனைப் பெற்றுக் கொண்டார்.",
-            "தொலைநோக்கு பார்வை கொண்ட கே.கே.பி. பழனிசாமி அவர்களால் நிறுவப்பட்டு, அவரது மகன் கே.கே.பி.பி. அருண்குமார் அவர்களால் நிர்வாக இயக்குநராக சிறப்பாக வழிநடத்தப்படுகிறது.",
-            "சூர்யா பொறியியல் கல்லூரியின் கண்கவர் இசை நிகழ்ச்சியுடன் விழா நடைபெற்றது. இதில் பெருந்திரளான பொதுமக்களும் தொழில்துறை பிரமுகர்களும் கலந்து கொண்டனர்.",
-            "முதல்வர் மணிமோகன், துணை முதல்வர் காந்தி மற்றும் மக்கள் தொடர்பு அலுவலர் வேலுமணி ஆகியோரின் சிறப்பான ஏற்பாடுகள் விழாவைச் செப்பனிட்டன."
+            "விழாவின் சிறப்பு பொன்விழா மலரை சூர்யா பொறியியல் கல்லூரி செயலாளர் மற்றும் தாளாளர் கலைச்செல்வன் வெளியிட, அதனை சண்முகா சால்ட் நிறுவனத் தலைவர் ராஜ்மாணிக்கம் பெற்றுக் கொண்டார்.",
+            "இந்நிறுவனத்தை அதன் தலைவர் கே.கே.பாலுசாமி மற்றும் அவரது மகன் கே.கே.பி.அருண் (நிர்வாக இயக்குனர்) ஆகியோர் சிறப்பாக நடத்தி வருகின்றனர்.",
+            "இவ்விழாவில் விஜயா பாலுசாமி, கே.என்.முருகேசன் உட்பட ஏராளமானோர் கலந்து கொண்டனர்; பொதுமேலாளர் கோவர்த்தனன் வரவேற்புரை ஆற்றினார், முடிவில் ஜெகதா நன்றி கூறினார்.",
+            "இந்து கல்வி நிலைய முதல்வர் காந்திமதி, துணை முதல்வர் மணி மற்றும் மக்கள் தொடர்பு அலுவலர் கொங்குவேல் ஆகியோர் விழா ஏற்பாடுகளை மிகச்சிறப்பாக செய்திருந்தனர்.",
+            "இந்து கல்வி நிலையத்தில் நடைபெற்ற இவ்விழா, கே.கே.பி அன்கோ நிறுவனத்தின் ஊழியர்கள் மற்றும் 500 முன்னாள் ஊழியர்கள் (Ex-employees) ஆகியோரால் இணைந்து ஒருங்கிணைக்கப்பட்டு நடத்தப்பட்டது."
           ]
         },
         {
@@ -2846,7 +2851,7 @@
             { "val": "மாவட்டம்", "lbl": "ஆட்சியர்" }
           ],
           "paragraphs": [
-            "அரசாங்கத்தின் சிறப்பான அங்கீகாரமாக, அருண்குமார் பழனிசாமி அவர்கள் தமிழ்நாட்டின் மூத்த ஐஏஎஸ் அதிகாரிகளால் அதிகாரப்பூர்வமாக கௌரவிக்கப்பட்டார். இது வர்த்தகத்தைத் தாண்டி குடிமை மற்றும் வளர்ச்சி சார்ந்த தளங்களில் அவரது பரந்த பங்களிப்பிற்கு சான்றாகும்."
+            "அரசாங்கத்தின் சிறப்பான அங்கீகாரமாக, அருண்குமார் பாலுசாமி அவர்கள் தமிழ்நாட்டின் மூத்த ஐஏஎஸ் அதிகாரிகளால் அதிகாரப்பூர்வமாக கௌரவிக்கப்பட்டார். இது வர்த்தகத்தைத் தாண்டி குடிமை மற்றும் வளர்ச்சி சார்ந்த தளங்களில் அவரது பரந்த பங்களிப்பிற்கு சான்றாகும்."
           ],
           "points": [
             "தமிழ்நாடு நீர்ப்பாசன விவசாய நவீனமயமாக்கல் திட்டத்தின் (TNIAMP) அரசு சிறப்புச் செயலாளர் மதிப்பிற்குரிய டாக்டர் எஸ். பிரபாகர், ஐ.ஏ.எஸ். அவர்களால் சமூக தாக்கத்திற்காக கௌரவிக்கப்பட்டார்.",
@@ -2891,7 +2896,7 @@
             { "val": "85", "lbl": "பிஎன்ஐ உறுப்பினர்கள்" }
           ],
           "paragraphs": [
-            "நிறுவனத்தைத் தாண்டி, அருண்குமார் பழனிசாமி அவர்கள் எதிர்காலத்திற்காக ஆழமாக முதலீடு செய்துள்ளார் — வளர்ந்து வரும் வணிகர்களை நல்வாய்ப்புகளுடன் இணைக்கும் இளைஞர் மேம்பாடு, வர்த்தக சங்கங்கள் மற்றும் தேசிய நெட்வொர்க்குகளில் தனது ஆற்றலைச் செலுத்துகிறார்."
+            "நிறுவனத்தைத் தாண்டி, அருண்குமார் பாலுசாமி அவர்கள் எதிர்காலத்திற்காக ஆழமாக முதலீடு செய்துள்ளார் — வளர்ந்து வரும் வணிகர்களை நல்வாய்ப்புகளுடன் இணைக்கும் இளைஞர் மேம்பாடு, வர்த்தக சங்கங்கள் மற்றும் தேசிய நெட்வொர்க்குகளில் தனது ஆற்றலைச் செலுத்துகிறார்."
           ],
           "points": [
             "தனது தந்தையால் தொடங்கப்பட்ட இளம் வணிகர் நலம் நாடும் சங்கத்தின் (Young Merchants Welfare Association) அறங்காவலராகப் பொறுப்பேற்று, ஜவுளித்துறையில் இளைஞர்களை ஒருங்கிணைக்கும் பணியை மேற்கொள்கிறார்.",
@@ -2914,7 +2919,7 @@
             { "val": "2013", "lbl": "ஆண்டு" }
           ],
           "paragraphs": [
-            "2013 ஆம் ஆண்டில், அருண்குமார் பழனிசாமி குடிமைத் தலைமையில் ஒரு குறிப்பிடத்தக்க சாதனையை நிகழ்த்தினார் — ஈரோடு இந்து கல்வி நிறுவனம் மற்றும் பெருந்துறை சாலையில் உள்ள இந்து சர்வதேசப் பள்ளியில் 36 வெவ்வேறு பிரிவுகளில் உலக சாதனை போட்டிகளை ஒருங்கிணைத்து, பள்ளி மாணவர்கள் உலக அரங்கில் வரலாறு படைக்க வழிவகை செய்தார்."
+            "2013 ஆம் ஆண்டில், அருண்குமார் பாலுசாமி குடிமைத் தலைமையில் ஒரு குறிப்பிடத்தக்க சாதனையை நிகழ்த்தினார் — ஈரோடு இந்து கல்வி நிறுவனம் மற்றும் பெருந்துறை சாலையில் உள்ள இந்து சர்வதேசப் பள்ளியில் 36 வெவ்வேறு பிரிவுகளில் உலக சாதனை போட்டிகளை ஒருங்கிணைத்து, பள்ளி மாணவர்கள் உலக அரங்கில் வரலாறு படைக்க வழிவகை செய்தார்."
           ],
           "points": [
             "36 போட்டிப் பிரிவுகளில் பங்கேற்பை ஒருங்கிணைத்து, மாணவர்கள், கல்வியாளர்கள் மற்றும் சமூக உறுப்பினர்களை ஒரே மைல்கல் நிகழ்விற்காகத் திரட்டினார்.",
@@ -3182,42 +3187,42 @@
       "phone": "+91 00000 00000",
       "emailAddress": "info@kkbgroup.com"
     },
-  "footer": {
-    "quote": "பெருமை என்பது கல்லால் ஆன நினைவுச் சின்னங்களில் நிலைத்திருப்பதில்லை, ஒரு சிறிய சேவையால் உருமாறிய மனிதர்களின் வாழ்க்கையில் மட்டுமே வாழ்கிறது.",
-    "quoteAuthor": "அருண் குமார் பாலுசாமி",
-    "brandMain": "பாரம்பரியம் & மரபு",
-    "tagline": "சமூகம், வணிகம் மற்றும் உன்னதத்தை நோக்கிய காலமற்ற தேடலுக்காக அர்ப்பணிக்கப்பட்ட ஒரு வாழ்க்கை.",
-    "headings": {
-      "navigate": "வழிசெலுத்தல்",
-      "ventures": "நிறுவனங்கள்"
-    },
-    "navigation": {
-      "home": "முகப்பு",
-      "about": "பற்றி",
-      "business": "வணிகம்",
-      "political": "அரசியல்",
-      "gallery": "புகைப்படங்கள்",
-      "news": "செய்திகள்",
-      "contact": "தொடர்பு"
-    },
-    "ventures": {
-      "kkb": "பாரம்பரியத்துடன் நெய்யப்பட்டு, பெருமையுடன் அணியப்படுகிறது",
-      "hinduSchool": "மனங்களை வளர்ப்பது, எதிர்காலத்தை வடிவமைப்பது"
-    },
-    "stats": {
-      "leadership": "தலைமைத்துவ ஆண்டுகள்",
-      "lives": "மாற்றமடைந்த வாழ்வாதாரங்கள்",
-      "initiatives": "சமூக முயற்சிகள்",
-      "institutions": "உருவாக்கப்பட்ட நிறுவனங்கள்"
-    },
-    "closing": {
-      "line1": "பாரம்பரியம் என்பது நாம் விட்டுச் செல்வது அல்ல —",
-      "line2": "நாம் வாழ்ந்ததால் தொடர்ந்து நீடிப்பது மட்டுமே."
-    },
-    "copyright": "© 2026 அருண் குமார் பாலுசாமி. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
-    "privacyPolicy": "தனியுரிமைக் கொள்கை",
-    "termsOfUse": "பயன்பாட்டு விதிமுறைகள்",
-    "credit": "வடிவமைத்தவர்கள்"
-  }
+    "footer": {
+      "quote": "பெருமை என்பது கல்லால் ஆன நினைவுச் சின்னங்களில் நிலைத்திருப்பதில்லை, ஒரு சிறிய சேவையால் உருமாறிய மனிதர்களின் வாழ்க்கையில் மட்டுமே வாழ்கிறது.",
+      "quoteAuthor": "அருண் குமார் பாலுசாமி",
+      "brandMain": "பாரம்பரியம் & மரபு",
+      "tagline": "சமூகம், வணிகம் மற்றும் உன்னதத்தை நோக்கிய காலமற்ற தேடலுக்காக அர்ப்பணிக்கப்பட்ட ஒரு வாழ்க்கை.",
+      "headings": {
+        "navigate": "வழிசெலுத்தல்",
+        "ventures": "நிறுவனங்கள்"
+      },
+      "navigation": {
+        "home": "முகப்பு",
+        "about": "பற்றி",
+        "business": "வணிகம்",
+        "political": "அரசியல்",
+        "gallery": "புகைப்படங்கள்",
+        "news": "செய்திகள்",
+        "contact": "தொடர்பு"
+      },
+      "ventures": {
+        "kkb": "பாரம்பரியத்துடன் நெய்யப்பட்டு, பெருமையுடன் அணியப்படுகிறது",
+        "hinduSchool": "மனங்களை வளர்ப்பது, எதிர்காலத்தை வடிவமைப்பது"
+      },
+      "stats": {
+        "leadership": "தலைமைத்துவ ஆண்டுகள்",
+        "lives": "மாற்றமடைந்த வாழ்வாதாரங்கள்",
+        "initiatives": "சமூக முயற்சிகள்",
+        "institutions": "உருவாக்கப்பட்ட நிறுவனங்கள்"
+      },
+      "closing": {
+        "line1": "பாரம்பரியம் என்பது நாம் விட்டுச் செல்வது அல்ல —",
+        "line2": "நாம் வாழ்ந்ததால் தொடர்ந்து நீடிப்பது மட்டுமே."
+      },
+      "copyright": "© 2026 அருண் குமார் பாலுசாமி. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+      "privacyPolicy": "தனியுரிமைக் கொள்கை",
+      "termsOfUse": "பயன்பாட்டு விதிமுறைகள்",
+      "credit": "வடிவமைத்தவர்கள்"
+    }
   }
 }
